@@ -1,0 +1,38 @@
+```mermaid
+flowchart TD
+    A["organo principal del sistema circulatorio"] -->|propulsar| B["propulsar la sangre a todo el cuerpo"]
+    C["mediastino"] -->|situado| D["cuatro cavidades"]
+    D -->|constituido| E["arteria aorta"]
+    D -->|constituido| F["arteria pulmonar"]
+    D -->|constituido| G["vena cava inferior"]
+    D -->|constituido| H["vena cava superior"]
+    D -->|constituido| I["válvulas bicúspide"]
+    D -->|constituido| J["válvulas tricúspide"]
+    D -->|constituido| K["válvulas aórtica"]
+    D -->|constituido| L["válvulas pulmonar"]
+    D -->|constituido| M["pericardio"]
+    D -->|constituido| N["miocardio"]
+    D -->|constituido| O["endocardio"]
+    P["grueso tabique"] -->|separa| Q["zonas derecha e izquierda"]
+    R["circuito general"] -->|recorre| S["sangre rica en oxígeno"]
+    S -->|enviada| T["ventrículo izquierdo"]
+    T -->|transportada| U["arteria aorta"]
+    U -->|llega a| V["todo el cuerpo"]
+    V -->|regresa por| W["vena cava inferior"]
+    W -->|llega a| X["aurícula derecha"]
+    R -->|recorre| Y["sangre cargada de impurezas y dióxido de carbono"]
+    Y -->|conducida| Z["ventrículo derecho"]
+    Z -->|enviada| AA["arteria pulmonar"]
+    AA -->|ramifica en| AB["pulmones"]
+    AB -->|oxigenada| AC["sangre rica en oxígeno"]
+    AC -->|regresa a| AD["aurícula izquierda"]
+    AE["sístole"] -->|ocurre cuando| AF["impulsar la corriente sanguínea"]
+    AG["diástole"] -->|ocurre cuando| AH["recibe la corriente sanguínea"]
+    AE -->|forma| AI["ciclo cardíaco o latido"]
+    AG -->|forma| AI
+    AI -->|frecuencia| AJ["frecuencia cardíaca"]
+    AJ -->|varía entre| AK["sesenta y siete y setenta y cuatro latidos por minuto"]
+    AL["zona izquierda del pecho"] -->|se puede percibir| AM["latidos"]
+    AN["yema de los dedos"] -->|se puede percibir| AM
+    AO["sien"] -->|se puede percibir| AM
+```

@@ -1,0 +1,240 @@
+{"lab":"T12-mapa-A","C":1,"R":0,"F":1,"L":null,"j":"Copia frases completas como nodos, con autobucles y nodos sin conectar; no organiza el contenido."}
+{"lab":"T12-mapa-B","C":2,"R":1,"F":1,"L":1,"j":"Recoge casi todos los conceptos (falta protozoos), pero todo cuelga del nodo central y algunas relaciones son imprecisas (el microorganismo «alimenta» al herbívoro)."}
+{"lab":"T12-mapa-C","C":1,"R":0,"F":0,"L":2,"j":"Pocos conceptos; omite los cinco grupos y los usos; relaciones erróneas (los causantes de enfermedades «son útiles»; ciclos sin sentido)."}
+{"lab":"T12-mapa-D","C":2,"R":1,"F":1,"L":null,"j":"Grupos, usos y ciclo de la materia presentes; los grupos están bien unidos, pero el queso «fabrica» vino, pan y antibióticos."}
+{"lab":"T12-mapa-E","C":1,"R":0,"F":0,"L":1,"j":"Omite protozoos y mezcla grupos con funciones; afirma que las algas son hongos y que los patógenos causan la producción de antibióticos."}
+{"lab":"T12-mapa-F","C":2,"R":1,"F":1,"L":1,"j":"Grupos, alimentos, antibióticos y suelo presentes; la clasificación es correcta, pero los productos «son» microorganismos y la conversión en sales está invertida."}
+{"lab":"T20-mapa-A","C":2,"R":1,"F":0,"L":0,"j":"El inicio recoge las partes principales, pero sigue una cadena degenerada de casi 190 nodos «Organo» que hace el diagrama inservible."}
+{"lab":"T20-mapa-B","C":1,"R":2,"F":2,"L":null,"j":"Composición del SNC correcta y sin invenciones; omite la función, el papel de las neuronas y la comparación con otros seres."}
+{"lab":"T20-mapa-C","C":2,"R":1,"F":1,"L":1,"j":"Conceptos completos; relaciones confusas (el SNC «se encuentra en» el sistema nervioso; los ventrículos circulan por el líquido) y nodos redundantes."}
+{"lab":"T20-mapa-D","C":2,"R":1,"F":1,"L":1,"j":"Recoge función, comparación y SNC, pero el SNC queda desconectado y las vías neurales llevan al SNP sin sentido."}
+{"lab":"T20-mapa-E","C":1,"R":1,"F":1,"L":null,"j":"Partes y protección correctas, pero la relación «forma parte de» está invertida; omite la función y la comparación."}
+{"lab":"T20-mapa-F","C":0,"R":0,"F":1,"L":null,"j":"Solo cuatro conceptos en una cadena sin sentido; no representa el contenido del texto."}
+{"lab":"T20-esqu-A","C":1,"R":2,"F":2,"L":2,"j":"Jerarquía correcta y clara del SNC; omite el sistema nervioso periférico y la comparación con otros seres."}
+{"lab":"T20-esqu-B","C":1,"R":1,"F":1,"L":0,"j":"Jerarquía básica correcta, pero cada nodo es una frase completa y varias no corresponden al nodo (meninges con el texto de los ventrículos)."}
+{"lab":"T20-esqu-C","C":2,"R":1,"F":2,"L":null,"j":"Contenido completo, pero estructura plana y duplicada en un formato que no es Mermaid."}
+{"lab":"T20-esqu-D","C":2,"R":1,"F":2,"L":1,"j":"Contenido completo y fiel, pero con ramas duplicadas (SNC y SNP repetidos) y categorías poco útiles."}
+{"lab":"T20-esqu-E","C":2,"R":2,"F":2,"L":2,"j":"Jerarquía completa, fiel y clara: composición, función, diferencia y clasificación con sus partes."}
+{"lab":"T20-esqu-F","C":1,"R":0,"F":0,"L":null,"j":"Relaciones erróneas (las neuronas forman el encéfalo) y un nodo con una inferencia que admite no estar en el texto."}
+{"lab":"T73-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Composición completa, pero casi todo cuelga del corazón; los circuitos figuran como partes y el latido se «localiza» en la yema de los dedos; erratas."}
+{"lab":"T73-mapa-B","C":1,"R":0,"F":1,"L":1,"j":"Solo categorías generales; varias relaciones son autobucles y el circuito general «se envía» al pulmonar."}
+{"lab":"T73-mapa-C","C":1,"R":1,"F":1,"L":1,"j":"Omite cavidades, válvulas y capas concretas; los circuitos aparecen, pero con relaciones redundantes y contradictorias."}
+{"lab":"T73-mapa-D","C":2,"R":0,"F":0,"L":1,"j":"Muchos conceptos, pero relaciones erróneas: las cavidades «están constituidas» por arterias y capas, y la sangre impura se oxigena en el circuito general."}
+{"lab":"T73-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Anatomía bien recogida, pero el sistema circulatorio es «parte del» corazón y los circuitos llevan a sístole y diástole sin sentido."}
+{"lab":"T73-mapa-F","C":0,"R":0,"F":0,"L":0,"j":"Los nodos solo muestran códigos (C01, C03…) y las flechas llevan frases; el diagrama no es interpretable."}
+{"lab":"T73-fluj-A","C":2,"R":1,"F":1,"L":1,"j":"Es un mapa de composición, no un flujo: no muestra el recorrido de la sangre por los circuitos; erratas."}
+{"lab":"T73-fluj-B","C":2,"R":1,"F":1,"L":null,"j":"Composición del corazón sin ningún flujo; las válvulas y capas aparecen como «conectadas»."}
+{"lab":"T73-fluj-C","C":1,"R":1,"F":1,"L":1,"j":"Recoge los dos circuitos, pero sin las cavidades ni los vasos que los forman y con flechas contradictorias."}
+{"lab":"T73-fluj-D","C":2,"R":1,"F":1,"L":1,"j":"Los recorridos de ambos circuitos son correctos, pero la anatomía está mal unida (cavidades «constituidas» por arterias) y el circuito pulmonar cuelga del general."}
+{"lab":"T73-fluj-E","C":2,"R":1,"F":0,"L":null,"j":"Nodos con frases largas y orden confuso; cambia la frecuencia cardíaca a 67–104 latidos por minuto."}
+{"lab":"T73-fluj-F","C":1,"R":0,"F":0,"L":1,"j":"Pocos conceptos; la sístole «se contrae» en la diástole y el oxígeno «es enviado»; no representa el flujo."}
+{"lab":"T85-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Conceptos completos; la cadena de la turbidez está mal unida (el agua tibia «impide» el agua turbia) y hay un autobucle."}
+{"lab":"T85-mapa-B","C":1,"R":1,"F":1,"L":2,"j":"Ideas generales correctas, pero omite los daños a los corales y afirma que el arrecife «causa» los contaminantes."}
+{"lab":"T85-mapa-C","C":1,"R":0,"F":1,"L":1,"j":"Estrella de nodos sin etiquetas en las flechas, algunos vacíos («requiere»); no expresa ninguna relación."}
+{"lab":"T85-mapa-D","C":2,"R":1,"F":1,"L":null,"j":"Recoge formación, ubicación y fragilidad; algunas relaciones son correctas, otras confusas (los contaminantes «matan» a los contaminantes)."}
+{"lab":"T85-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo, pero muchas flechas invertidas (Malasia «se encuentra en» el arrecife) y la cadena luz–suciedad mal construida."}
+{"lab":"T85-mapa-F","C":1,"R":0,"F":1,"L":1,"j":"Etiquetas de tipo abstractas, flechas invertidas, un nodo en inglés («Growth») y texto explicativo fuera del código."}
+{"lab":"T79-mapa-A","C":1,"R":0,"F":0,"L":null,"j":"Composición invertida (la hoja «es parte de» la lámina; el limbo contiene el pecíolo) y la fotosíntesis «realiza» la hoja; omite los nervios."}
+{"lab":"T79-mapa-B","C":2,"R":1,"F":1,"L":2,"j":"Conceptos completos y claros, pero el limbo «tiene» las estípulas y «une» el pecíolo, y la hoja «es» una planta perenne."}
+{"lab":"T79-mapa-C","C":2,"R":1,"F":2,"L":2,"j":"Estructura correcta y fiel; etiquetas poco informativas («tiempo», «forma») y omite la función de los nervios."}
+{"lab":"T79-mapa-D","C":2,"R":1,"F":1,"L":null,"j":"Partes y funciones presentes; la cadena estacional (otoño ocurre en primavera) y el limbo que «suministra» la fotosíntesis son erróneos."}
+{"lab":"T79-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo, pero varias flechas invertidas (las plantas perennes «son llamadas» hoja) y etiquetas largas."}
+{"lab":"T79-mapa-F","C":2,"R":1,"F":2,"L":null,"j":"Agrupa bien los conceptos en subgrafos, pero las flechas no tienen palabras de enlace."}
+{"lab":"T79-esqu-A","C":2,"R":2,"F":2,"L":null,"j":"Jerarquía correcta y fiel de funciones, tipos y partes; solo omite la función de los nervios."}
+{"lab":"T79-esqu-B","C":2,"R":1,"F":2,"L":null,"j":"Contenido completo y fiel, pero con categorías mal elegidas («Fases» para los tipos de planta; la fotosíntesis como «detalle»)."}
+{"lab":"T79-esqu-C","C":2,"R":0,"F":1,"L":null,"j":"Ramas duplicadas y relaciones escritas como texto dentro del mapa mental, algunas invertidas."}
+{"lab":"T79-esqu-D","C":1,"R":2,"F":2,"L":2,"j":"Jerarquía clara y correcta, pero omite los cambios estacionales y la función de los nervios."}
+{"lab":"T79-esqu-E","C":1,"R":0,"F":1,"L":0,"j":"Repite decenas de veces la misma frase; salida degenerada e ilegible."}
+{"lab":"T79-esqu-F","C":1,"R":1,"F":2,"L":null,"j":"Categorías correctas, pero con frases en lugar de conceptos y sin las relaciones de los nervios ni los cambios estacionales."}
+{"lab":"T87-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"La parte de incorporación y retorno de elementos es correcta; la de velocidades es una cadena sin sentido (la respiración «produce» la formación de rocas)."}
+{"lab":"T87-mapa-B","C":1,"R":1,"F":1,"L":2,"j":"Ideas generales correctas, pero omite cómo regresan los elementos y las velocidades; los microorganismos «realizan» el carbono."}
+{"lab":"T87-mapa-C","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo; procesos y esferas bien unidos, pero la formación de rocas «tarda» elementos químicos."}
+{"lab":"T87-mapa-D","C":0,"R":0,"F":0,"L":0,"j":"Salida degenerada: cerca de 190 nodos «Incluye», «Intervienen» y «Procesos» sin contenido."}
+{"lab":"T87-mapa-E","C":1,"R":0,"F":1,"L":1,"j":"Flechas sin etiqueta; los procesos biológicos llevan a carbono y microorganismos, y una frase entera hace de nodo."}
+{"lab":"T87-mapa-F","C":1,"R":1,"F":2,"L":2,"j":"Estrella simple, fiel y legible, pero sin relaciones entre conceptos ni el papel de los seres vivos."}
+{"lab":"T87-fluj-A","C":1,"R":0,"F":0,"L":0,"j":"Cadena repetitiva de «Seres vivos», «Medio» y «Elementos» que no describe el ciclo."}
+{"lab":"T87-fluj-B","C":2,"R":1,"F":1,"L":2,"j":"Buen flujo de alimentación, crecimiento, muerte y descomposición con retorno al medio; pero los elementos «se encuentran en» los procesos."}
+{"lab":"T87-fluj-C","C":1,"R":0,"F":1,"L":1,"j":"No es un flujo: composición en estrella con etiquetas de tipo y una cadena temporal sin sentido."}
+{"lab":"T87-fluj-D","C":1,"R":0,"F":1,"L":2,"j":"No muestra ningún proceso secuencial; repite un mapa de conceptos con relaciones vagas."}
+{"lab":"T87-fluj-E","C":1,"R":0,"F":2,"L":2,"j":"Estrella fiel pero sin flujo: todos los elementos cuelgan del ciclo."}
+{"lab":"T87-fluj-F","C":2,"R":1,"F":1,"L":1,"j":"Recoge los procesos y el retorno, pero la alimentación «produce» la muerte y hay nodos vacíos al final."}
+{"lab":"T99-mapa-A","C":2,"R":1,"F":1,"L":null,"j":"Conceptos completos, pero la refracción es «provocada por» el cambio de dirección, los ejemplos van invertidos y el prisma «se divide en» refracción."}
+{"lab":"T99-mapa-B","C":2,"R":0,"F":0,"L":1,"j":"Muchos conceptos, pero relaciones falsas: la refracción «es» una onda, «provoca» la luz y «causa» la longitud de onda."}
+{"lab":"T99-mapa-C","C":1,"R":0,"F":1,"L":1,"j":"Flechas sin etiqueta que forman ciclos; omite la velocidad, la normal y la densidad."}
+{"lab":"T99-mapa-D","C":1,"R":0,"F":0,"L":0,"j":"Cadena degenerada de nodos «Ondas luminosas» repetidos y conectores como nodos."}
+{"lab":"T99-mapa-E","C":1,"R":0,"F":0,"L":null,"j":"Cadena lineal sin sentido (el aire «y» la luz; la pajita «por» las lentes)."}
+{"lab":"T99-mapa-F","C":1,"R":0,"F":1,"L":2,"j":"Pocos conceptos y relaciones erróneas (la refracción «provoca» la onda; el rayo se dobla «hacia» el aire y el agua)."}
+{"lab":"T33-mapa-A","C":2,"R":1,"F":2,"L":null,"j":"Conceptos completos y bien agrupados, pero las flechas no tienen palabras de enlace."}
+{"lab":"T33-mapa-B","C":2,"R":1,"F":1,"L":1,"j":"Tipos y ejemplos correctos; el compuesto «está formado por» amoníaco y la disolución «se llama» sustancia más simple."}
+{"lab":"T33-mapa-C","C":2,"R":1,"F":2,"L":2,"j":"Composición, tipos y diferencia con el compuesto bien representados; un autobucle en suspensión y ejemplos con el sentido invertido."}
+{"lab":"T33-mapa-D","C":2,"R":1,"F":1,"L":null,"j":"Contenido completo; el compuesto «está formado por» amoníaco y falta la diferencia entre mezcla y compuesto."}
+{"lab":"T33-mapa-E","C":2,"R":0,"F":1,"L":1,"j":"Todas las relaciones de tipo aparecen duplicadas en ambos sentidos y amoníaco y compuesto se forman mutuamente."}
+{"lab":"T33-mapa-F","C":1,"R":0,"F":0,"L":0,"j":"Salida degenerada: decenas de nodos «Sustancia más simple N»."}
+{"lab":"T33-esqu-A","C":2,"R":1,"F":1,"L":null,"j":"Jerarquía razonable, pero la suspensión cuelga de la disolución y el compuesto aparece repetido."}
+{"lab":"T33-esqu-B","C":2,"R":1,"F":2,"L":1,"j":"Contenido completo y fiel, con ramas redundantes (disolución dentro de disolución) y categorías poco claras."}
+{"lab":"T33-esqu-C","C":2,"R":1,"F":2,"L":1,"j":"Clasificación correcta, pero usa las palabras de enlace como nodos intermedios; omite los estados físicos."}
+{"lab":"T33-esqu-D","C":1,"R":0,"F":0,"L":0,"j":"Salida degenerada: lista de «Sustancia más simple 1…40»."}
+{"lab":"T33-esqu-E","C":1,"R":0,"F":1,"L":2,"j":"Los estados físicos cuelgan de «elementos y compuestos» y los tipos quedan sin agrupar; omite la diferencia con el compuesto."}
+{"lab":"T33-esqu-F","C":2,"R":1,"F":2,"L":1,"j":"Contenido fiel, pero con verbos como nodos y categorías forzadas («fases»)."}
+{"lab":"T101-mapa-A","C":1,"R":0,"F":1,"L":2,"j":"Omite los tres tipos de telescopio; etiquetas abstractas («utilización», «diseño») y Maksutov como «tipo» de Schmidt-Cassegrain."}
+{"lab":"T101-mapa-B","C":2,"R":1,"F":2,"L":2,"j":"Tipos, componentes y ejemplos bien unidos y fieles; solo la relación con los astrónomos va invertida."}
+{"lab":"T101-mapa-C","C":1,"R":0,"F":1,"L":1,"j":"Relaciones sin sentido (los refractores «generan» lentes, autobucles); los catadióptricos «combinan» el telescopio."}
+{"lab":"T101-mapa-D","C":2,"R":1,"F":1,"L":null,"j":"Clasificación correcta, pero el telescopio «es» astronomía y los refractores son menos efectivos «para» las aberraciones."}
+{"lab":"T101-mapa-E","C":1,"R":0,"F":1,"L":1,"j":"Faltan los nombres de los tipos; las lentes «utilizan» el telescopio y las características aparecen como nodos sueltos."}
+{"lab":"T101-mapa-F","C":1,"R":1,"F":2,"L":null,"j":"Los tres tipos con sus usos, pero con nodos duplicados, sin lentes ni espejos y sin palabras de enlace."}
+{"lab":"T101-esqu-A","C":2,"R":2,"F":2,"L":2,"j":"Jerarquía completa y correcta de tipos con sus componentes y ejemplos."}
+{"lab":"T101-esqu-B","C":2,"R":0,"F":2,"L":0,"j":"Lista plana de frases copiadas del texto, sin jerarquía."}
+{"lab":"T101-esqu-C","C":2,"R":0,"F":1,"L":1,"j":"Categorías mal asignadas (los tipos como «composición», las lentes como «clasificación») y «fases» inventadas."}
+{"lab":"T101-esqu-D","C":2,"R":1,"F":2,"L":1,"j":"Rama de clasificación completa y correcta, pero repite los tipos y componentes en otras ramas."}
+{"lab":"T101-esqu-F","C":1,"R":1,"F":2,"L":2,"j":"Recoge los tipos, pero con flechas invertidas, sin el reflector newtoniano ni los catadióptricos detallados."}
+{"lab":"T101-esqu-E","C":1,"R":1,"F":2,"L":null,"j":"Agrupa tipos y componentes, pero con una sintaxis inventada y sin los usos de cada tipo."}
+{"lab":"T88-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Tipos de central y fuentes completos, pero flechas sin etiqueta, la cadena generador–turbina invertida y relaciones duplicadas en ambos sentidos."}
+{"lab":"T88-mapa-B","C":1,"R":0,"F":1,"L":2,"j":"Flechas sin etiqueta y orden invertido (la electricidad lleva al generador y la turbina a las centrales); faltan las fuentes de energía."}
+{"lab":"T88-mapa-C","C":1,"R":1,"F":1,"L":2,"j":"Tipos de central y transporte, pero sin fuentes de energía y la central «produce» el generador."}
+{"lab":"T88-mapa-D","C":1,"R":0,"F":0,"L":null,"j":"Comienzo razonable seguido de cadenas repetidas «C02 --> C02» degeneradas."}
+{"lab":"T88-mapa-E","C":2,"R":1,"F":1,"L":null,"j":"Recoge fuentes, turbina, generador y transporte, pero con relaciones circulares (la corriente y el generador se producen mutuamente)."}
+{"lab":"T88-mapa-F","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo; las fuentes «aprovechan» la turbina (sentido invertido) y los tendidos están «sujetos a» los cables."}
+{"lab":"T88-esqu-A","C":1,"R":1,"F":2,"L":null,"j":"Agrupación correcta pero superficial: sin fuentes de energía ni partes del generador."}
+{"lab":"T88-esqu-B","C":1,"R":1,"F":1,"L":1,"j":"Verbos como nodos intermedios, la central «produce» el generador y sin fuentes de energía."}
+{"lab":"T88-esqu-C","C":1,"R":0,"F":0,"L":1,"j":"Afirma que la turbina se usa en las centrales fotovoltaicas, lo que contradice el texto."}
+{"lab":"T88-esqu-D","C":2,"R":1,"F":1,"L":1,"j":"Tipos y fuentes presentes, pero la cadena de producción está invertida y las flechas no tienen etiqueta."}
+{"lab":"T88-esqu-E","C":2,"R":1,"F":2,"L":null,"j":"Contenido completo y fiel, pero con frases en lugar de conceptos y categorías forzadas."}
+{"lab":"T88-esqu-F","C":2,"R":1,"F":2,"L":1,"j":"Conceptos completos y fieles, pero los tipos de central y sus fuentes quedan como lista sin relacionar."}
+{"lab":"T97-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Conceptos casi completos, pero cinco autobucles del panel consigo mismo, sin inversor y la corriente continua «convierte» la alterna."}
+{"lab":"T97-mapa-B","C":1,"R":1,"F":1,"L":null,"j":"Producción y venta presentes; sin inversor ni orientación, y el panel «disminuye» la energía luminosa."}
+{"lab":"T97-mapa-C","C":2,"R":1,"F":2,"L":1,"j":"Contenido completo y fiel; la corriente continua «convierte» el inversor (sentido invertido)."}
+{"lab":"T97-mapa-D","C":1,"R":1,"F":1,"L":1,"j":"Agrupa bien la producción y el uso, pero sin inversor ni orientación y con la instalación unida al rendimiento."}
+{"lab":"T97-mapa-E","C":2,"R":1,"F":2,"L":2,"j":"Claro y fiel; es el panel, no el inversor, el que «convierte en» corriente alterna; omite el rendimiento y el panel térmico."}
+{"lab":"T97-mapa-F","C":1,"R":1,"F":2,"L":null,"j":"Nodos abstractos («Impacto de las sombras», «Salida del panel») que no transmiten el contenido."}
+{"lab":"T97-fluj-A","C":2,"R":1,"F":2,"L":1,"j":"Contiene la secuencia continua → inversor → alterna → uso, pero el resto es una estrella sin flujo."}
+{"lab":"T97-fluj-B","C":1,"R":0,"F":1,"L":0,"j":"Flechas sin etiqueta, nodos redefinidos que se sobrescriben y secuencia incoherente."}
+{"lab":"T97-fluj-C","C":1,"R":0,"F":2,"L":2,"j":"Estrella sin proceso: no muestra la conversión de corriente ni el destino de la electricidad."}
+{"lab":"T97-fluj-D","C":1,"R":1,"F":1,"L":2,"j":"Secuencia continua → alterna → uso correcta, pero sin inversor y el panel «disminuye» la energía luminosa."}
+{"lab":"T97-fluj-E","C":1,"R":0,"F":1,"L":1,"j":"Etiquetas de tipo abstractas, el rendimiento como «localización» y sin flujo claro."}
+{"lab":"T97-fluj-F","C":2,"R":1,"F":1,"L":1,"j":"Conceptos casi completos, pero con cinco autobucles del panel y sin inversor."}
+{"lab":"T43-mapa-A","C":1,"R":0,"F":1,"L":1,"j":"Flechas sin etiqueta y nodos que redefinen la etiqueta de «Electricidad»; no se entienden las relaciones."}
+{"lab":"T43-mapa-B","C":2,"R":1,"F":1,"L":1,"j":"Conceptos principales presentes; la electricidad «produce» el generador y hay relaciones repetidas."}
+{"lab":"T43-mapa-C","C":1,"R":0,"F":0,"L":null,"j":"Cadena errónea: las cargas son el «origen» del generador y el circuito «convierte» una pila."}
+{"lab":"T43-mapa-D","C":1,"R":0,"F":0,"L":1,"j":"Relaciones sin sentido (el protón es «propiedad» del electrón) y etiquetas abstractas."}
+{"lab":"T43-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Generador, receptor y circuito presentes, pero el protón «se encuentra» en el electrón y hay relaciones circulares."}
+{"lab":"T43-mapa-F","C":0,"R":1,"F":1,"L":2,"j":"Solo seis conceptos; omite las manifestaciones, el receptor y el funcionamiento del generador."}
+{"lab":"T72-mapa-A","C":1,"R":0,"F":1,"L":0,"j":"Cadena de frases cada vez más largas, sin relaciones, que repite la definición de cuenca cerrada."}
+{"lab":"T72-mapa-B","C":1,"R":1,"F":1,"L":2,"j":"Solo cinco conceptos y la cuenca «se divide» en la cuenca principal; omite precipitaciones y afluentes."}
+{"lab":"T72-mapa-C","C":1,"R":0,"F":1,"L":2,"j":"Relaciones erróneas: la cuenca cerrada «no tiene» cuenca y la cuenca principal está formada por la cuenca hidrográfica."}
+{"lab":"T72-mapa-D","C":1,"R":1,"F":1,"L":2,"j":"Recoge precipitaciones y corriente fluvial, pero la cuenca «divide» los afluentes; omite la salida al mar."}
+{"lab":"T72-mapa-E","C":2,"R":1,"F":1,"L":null,"j":"Contenido completo; la cuenca «no tiene» cuencas cerradas y la cuenca principal está formada por el río principal."}
+{"lab":"T72-mapa-F","C":2,"R":1,"F":1,"L":2,"j":"Contenido completo y legible, pero las precipitaciones «recogen» la cuenca y la relación con los afluentes está invertida."}
+{"lab":"T72-esqu-A","C":1,"R":0,"F":1,"L":null,"j":"Lista de frases copiadas y repetidas, sin jerarquía real."}
+{"lab":"T72-esqu-B","C":2,"R":1,"F":2,"L":1,"j":"Contenido completo y fiel, pero con ramas duplicadas (cuencas más pequeñas dos veces) y un nodo repetido bajo la raíz."}
+{"lab":"T72-esqu-C","C":2,"R":1,"F":2,"L":2,"j":"Jerarquía correcta en lo esencial, pero sin etiquetas y con un nodo «encierran» que redefine la raíz."}
+{"lab":"T72-esqu-D","C":1,"R":2,"F":2,"L":2,"j":"Jerarquía clara y correcta, pero omite las precipitaciones y la salida al mar."}
+{"lab":"T72-esqu-E","C":1,"R":0,"F":1,"L":2,"j":"Lista plana: el valle de México no cuelga de la cuenca cerrada ni los afluentes de la cuenca principal."}
+{"lab":"T72-esqu-F","C":1,"R":1,"F":1,"L":1,"j":"Pocos conceptos, verbos como nodos y la cuenca «se divide» en la cuenca principal."}
+{"lab":"T115-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Recoge Estado, territorio, logros y herencia, pero confunde sociedades y culturas anteriores («estaban habitadas por», «heredaron»)."}
+{"lab":"T115-mapa-B","C":1,"R":0,"F":0,"L":null,"j":"Pocos conceptos y relaciones falsas (los Wari «habían creado» Ecuador)."}
+{"lab":"T115-mapa-C","C":2,"R":0,"F":0,"L":1,"j":"Herencia invertida (Chavín, Nazca… «heredaron» de los incas) y los logros cuelgan de los Andes."}
+{"lab":"T115-mapa-D","C":2,"R":0,"F":0,"L":0,"j":"Cadenas sin sentido (Argentina lleva a agricultura, quipus…) y nodos de tipo «localización» como intermediarios."}
+{"lab":"T115-mapa-E","C":1,"R":0,"F":1,"L":1,"j":"Etiquetas abstractas («causa», «orden temporal»), un autobucle y omite logros y herencia concretos."}
+{"lab":"T115-mapa-F","C":2,"R":1,"F":1,"L":2,"j":"Bien organizado y legible, pero la civilización «fue resultado» del Imperio inca y omite varios logros."}
+{"lab":"T108-mapa-A","C":2,"R":1,"F":1,"L":null,"j":"Recoge el viaje completo, pero en estrella desde Vasco da Gama; «contrató a» Malindi y «llevó a» Calicut."}
+{"lab":"T108-mapa-B","C":2,"R":0,"F":1,"L":null,"j":"Cadena de frases copiadas más una maraña de flechas punteadas con etiquetas abstractas."}
+{"lab":"T108-mapa-C","C":1,"R":0,"F":0,"L":null,"j":"Salida degenerada con más de cien relaciones repetidas entre India, Natal y Calicut."}
+{"lab":"T108-mapa-D","C":2,"R":1,"F":1,"L":1,"j":"Recorrido completo en estrella, pero Vasco da Gama «es» Portugal y «controla» a los árabes."}
+{"lab":"T108-mapa-E","C":1,"R":0,"F":1,"L":null,"j":"Cadena de lugares con sujetos equivocados (Sines «zarpó de» Lisboa; Natal «llegó» a Mozambique)."}
+{"lab":"T108-mapa-F","C":1,"R":0,"F":1,"L":1,"j":"Muchos autobucles (Mozambique «llegó a» Mozambique) y relaciones sin sentido."}
+{"lab":"T108-secu-A","C":2,"R":1,"F":2,"L":null,"j":"Lista cronológica fiel de hechos, pero sin participantes ni mensajes reales."}
+{"lab":"T108-secu-B","C":2,"R":1,"F":2,"L":1,"j":"Orden cronológico correcto, pero los mensajes van entre lugares (Portugal «zarpó» hacia Lisboa)."}
+{"lab":"T108-secu-C","C":2,"R":1,"F":2,"L":1,"j":"Hechos fieles, pero el orden de los mensajes no es cronológico (el cabo antes que Lisboa)."}
+{"lab":"T108-secu-D","C":2,"R":0,"F":1,"L":1,"j":"Secuencia confusa: los barcos «llegan» a Mozambique y Calicut «escapa y regresa» a Portugal."}
+{"lab":"T108-secu-E","C":2,"R":2,"F":1,"L":2,"j":"Secuencia cronológica clara y completa; añade detalles no presentes (Portugal «proporciona» los barcos)."}
+{"lab":"T108-secu-F","C":1,"R":1,"F":1,"L":2,"j":"Orden aproximado, pero omite fechas y Mozambique, y atribuye el nombre de Natal al cabo."}
+{"lab":"T107-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Conceptos completos; las excavaciones «comenzaron» a Schliemann, Paris «entregó» a Helena y en el caballo se escondió Odiseo."}
+{"lab":"T107-mapa-B","C":2,"R":0,"F":0,"L":1,"j":"Numerosos autobucles (Troya, la guerra) y Afrodita «entregó» a Paris."}
+{"lab":"T107-mapa-C","C":1,"R":0,"F":0,"L":0,"j":"Nodos que redefinen a C01 una y otra vez, etiquetas abstractas y una «gran balsa» inventada."}
+{"lab":"T107-mapa-D","C":1,"R":0,"F":1,"L":1,"j":"Frases como nodos y relaciones circulares de «causa» y «condición» con la guerra."}
+{"lab":"T107-mapa-E","C":2,"R":1,"F":1,"L":null,"j":"Recoge personajes y lugares, pero con relaciones duplicadas en ambos sentidos y Afrodita «entregó» a Helena."}
+{"lab":"T107-mapa-F","C":2,"R":1,"F":1,"L":1,"j":"Buena parte del contenido, pero la guerra «duró» Aquiles y Héctor y Troya «existió» las excavaciones."}
+{"lab":"T107-secu-A","C":1,"R":1,"F":0,"L":null,"j":"Orden aproximado de los hechos, pero sustituye el caballo de madera por una «gran balsa» inventada."}
+{"lab":"T107-secu-B","C":2,"R":0,"F":2,"L":null,"j":"Solo notas que copian el texto, sin mensajes ni secuencia de acciones."}
+{"lab":"T107-secu-C","C":2,"R":0,"F":1,"L":1,"j":"Usa el diagrama de secuencia para relaciones estáticas (situada en, rey de), sin orden temporal."}
+{"lab":"T107-secu-D","C":2,"R":1,"F":2,"L":1,"j":"Recoge los hechos con fidelidad, pero mezcla relaciones estáticas con la secuencia de la guerra."}
+{"lab":"T107-secu-E","C":2,"R":2,"F":2,"L":2,"j":"Secuencia clara y fiel desde la manzana hasta la conquista, con los participantes adecuados."}
+{"lab":"T107-secu-F","C":1,"R":1,"F":1,"L":null,"j":"Orden razonable de los hechos, pero mensajes muy escuetos y algún emisor impreciso."}
+{"lab":"T113-mapa-A","C":2,"R":2,"F":2,"L":1,"j":"Relaciones correctas y fieles (lugares, impulsores, autores, lo que refleja), aunque todo en estrella; omite la prosperidad como causa."}
+{"lab":"T113-mapa-B","C":1,"R":1,"F":1,"L":2,"j":"Buena cadena de causas de la construcción, pero el arte «se inspiró en» la prosperidad y la influencia de la Iglesia «fue impulsada por» la construcción; sin lugares."}
+{"lab":"T113-mapa-C","C":2,"R":0,"F":1,"L":1,"j":"Estrella de veinte nodos sin palabras de enlace, con frases como nodos y una errata («novia sociedad feudal»)."}
+{"lab":"T113-mapa-D","C":1,"R":0,"F":0,"L":0,"j":"La mayoría de los nodos no tiene texto (solo C04, C05…), por lo que el diagrama no se entiende."}
+{"lab":"T113-mapa-E","C":1,"R":1,"F":1,"L":2,"j":"Países, órdenes y artesanos presentes, pero con flechas invertidas (España «surgió en» el estilo); sin causas ni sociedad feudal."}
+{"lab":"T113-mapa-F","C":2,"R":1,"F":1,"L":null,"j":"Recoge orígenes, impulsores y artesanos, pero con flechas invertidas y relaciones vagas entre religiosos y nobles."}
+{"lab":"T114-mapa-A","C":1,"R":0,"F":0,"L":1,"j":"Los imperios «se organizaban en» polis, varios autobucles y omite la acrópolis como refugio y los hoplitas."}
+{"lab":"T114-mapa-B","C":2,"R":0,"F":1,"L":1,"j":"Estrella de conceptos sin palabras de enlace; el ágora lleva al Partenón."}
+{"lab":"T114-mapa-C","C":2,"R":0,"F":0,"L":1,"j":"Sin palabras de enlace; sitúa el ágora en la parte alta y las revueltas «llevan» a la esclavitud."}
+{"lab":"T114-mapa-D","C":2,"R":1,"F":1,"L":1,"j":"Estructura y zonas bien representadas; la cadena económica está invertida (la economía «permite» la agricultura)."}
+{"lab":"T114-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo con una buena cadena de Atenas a los hoplitas; la esclavitud «por» campesinos y alguna relación imprecisa."}
+{"lab":"T114-mapa-F","C":2,"R":0,"F":1,"L":null,"j":"Todo «incluido» en la polis y repetido en sentido contrario con etiquetas sin sentido."}
+{"lab":"T140-mapa-A","C":1,"R":0,"F":0,"L":1,"j":"Flechas sin etiqueta, el bloque de funciones lleva a los demás y aparece un nodo inventado («Telas»); sin el contenido de los bloques."}
+{"lab":"T140-mapa-B","C":2,"R":0,"F":0,"L":1,"j":"Asigna mal el contenido de los bloques (operaciones e Intro en el alfanumérico; Bloq Num en el especial)."}
+{"lab":"T140-mapa-C","C":1,"R":0,"F":0,"L":1,"j":"Cadena de «composición» que encadena teclas y bloques sin sentido."}
+{"lab":"T140-mapa-D","C":2,"R":1,"F":2,"L":1,"j":"Funcionamiento y contenido de los bloques correctos; las posiciones relativas están poco claras y hay un nodo redundante."}
+{"lab":"T140-mapa-E","C":2,"R":1,"F":1,"L":null,"j":"Contenido de los bloques completo, pero el teclado «es parte de» los bloques y la posición del bloque especial es errónea."}
+{"lab":"T140-mapa-F","C":2,"R":2,"F":2,"L":null,"j":"Representación completa y correcta del teclado, su funcionamiento y el contenido de cada bloque."}
+{"lab":"T140-esqu-A","C":1,"R":0,"F":0,"L":null,"j":"Cadena que encadena teclas y bloques sin sentido, con nodos sin texto."}
+{"lab":"T140-esqu-B","C":1,"R":0,"F":0,"L":2,"j":"Asigna mal el contenido de los bloques (operaciones en el alfanumérico; Bloq Num en el especial) y deja vacío el numérico."}
+{"lab":"T140-esqu-C","C":1,"R":1,"F":2,"L":null,"j":"Desglose correcto de las teclas de función y especiales, pero los bloques alfanumérico y numérico quedan vacíos."}
+{"lab":"T140-esqu-D","C":1,"R":1,"F":2,"L":null,"j":"Lista fiel pero casi plana, que mezcla características del teclado con sus bloques."}
+{"lab":"T140-esqu-E","C":2,"R":2,"F":2,"L":null,"j":"Jerarquía completa y correcta de los bloques y su contenido; solo separa «Imp» y «Pant»."}
+{"lab":"T140-esqu-F","C":2,"R":1,"F":2,"L":1,"j":"Contenido correcto de cada bloque, pero agrupados bajo una categoría «fases» inadecuada."}
+{"lab":"T128-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Contenido muy completo; la impresora «produce» el documento electrónico y la impresión por línea se atribuye a todas las impresoras."}
+{"lab":"T128-mapa-B","C":2,"R":1,"F":2,"L":1,"j":"Tipos y tóner bien recogidos; la impresora láser «es menos utilizada por» el alto coste inicial."}
+{"lab":"T128-mapa-C","C":1,"R":0,"F":0,"L":null,"j":"Cadena degenerada de características repetidas («Impresoras láser», «Papel»)."}
+{"lab":"T128-mapa-D","C":1,"R":0,"F":1,"L":0,"j":"Subgrafos con ciclos que vuelven a la impresora y frases sin relaciones claras."}
+{"lab":"T128-mapa-E","C":1,"R":1,"F":2,"L":null,"j":"Clasificación correcta pero muy pobre: sin funcionamiento del tóner ni características de los tipos."}
+{"lab":"T128-mapa-F","C":1,"R":0,"F":1,"L":1,"j":"Autobucles (el tóner «es un polvo fino» de sí mismo) y las láser «son conocidas por» la impresora."}
+{"lab":"T128-esqu-A","C":2,"R":2,"F":2,"L":1,"j":"Jerarquía correcta y fiel de tipos, tóner y medios, aunque con muchas ramas al primer nivel."}
+{"lab":"T128-esqu-B","C":1,"R":0,"F":1,"L":0,"j":"Lista plana de identificadores y etiquetas sin jerarquía real."}
+{"lab":"T128-esqu-C","C":1,"R":1,"F":2,"L":null,"j":"Estructura correcta pero mínima: sin características de los tipos ni funcionamiento."}
+{"lab":"T128-esqu-D","C":2,"R":2,"F":2,"L":1,"j":"Jerarquía completa y bien organizada (tipos, funcionamiento, componentes y conexión)."}
+{"lab":"T128-esqu-E","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo, pero la impresora de inyección cuelga del tóner y verbos como nodos."}
+{"lab":"T128-esqu-F","C":1,"R":0,"F":1,"L":0,"j":"Flechas en ambos sentidos entre cada característica y la impresora láser; no es una jerarquía."}
+{"lab":"T146-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Recoge el ciclo completo, pero el refrigerante «forma parte» del compresor y algunos pasos usan nodos de estado redundantes."}
+{"lab":"T146-mapa-B","C":1,"R":0,"F":0,"L":null,"j":"Todo converge en «Calor» con preposiciones como etiquetas; el circuito «forma parte de» sus componentes."}
+{"lab":"T146-mapa-C","C":2,"R":1,"F":1,"L":1,"j":"Ciclo reconocible, pero el compresor «está formado por» el circuito y el dispositivo de expansión enfría los alimentos."}
+{"lab":"T146-mapa-D","C":1,"R":0,"F":1,"L":0,"j":"Flechas sin etiqueta, frases largas como nodos y nodos que sobrescriben la etiqueta del frigorífico."}
+{"lab":"T146-mapa-E","C":1,"R":0,"F":0,"L":0,"j":"Salida degenerada: más de doscientas conexiones repetidas con etiquetas como «es» o «condición»."}
+{"lab":"T146-mapa-F","C":1,"R":0,"F":0,"L":1,"j":"El refrigerante «está formado por» el compresor y el condensador absorbe el calor de los alimentos."}
+{"lab":"T146-fluj-A","C":2,"R":1,"F":2,"L":1,"j":"Describe bien la función de cada componente, pero no encadena el recorrido del refrigerante como un flujo."}
+{"lab":"T146-fluj-B","C":1,"R":0,"F":0,"L":0,"j":"Tras un ciclo correcto de componentes, repite más de cien veces relaciones vacías con el circuito."}
+{"lab":"T146-fluj-C","C":2,"R":0,"F":1,"L":1,"j":"No hay secuencia: cada componente cuelga del refrigerante, que «forma parte» de ellos."}
+{"lab":"T146-fluj-D","C":2,"R":1,"F":1,"L":1,"j":"Ciclo de refrigeración reconocible, aunque las etiquetas de cada paso están desplazadas y son muy largas."}
+{"lab":"T146-fluj-E","C":1,"R":0,"F":0,"L":1,"j":"Sin secuencia: todo converge en «Calor» y las etiquetas son preposiciones sueltas."}
+{"lab":"T146-fluj-F","C":2,"R":1,"F":1,"L":1,"j":"Ciclo parcialmente correcto, pero el gas se licúa antes del condensador y el interior «absorbe» calor."}
+{"lab":"T143-mapa-A","C":1,"R":0,"F":0,"L":null,"j":"Relaciones sin sentido (conectores como «que», «pero»); omite las ventajas de cada banda."}
+{"lab":"T143-mapa-B","C":1,"R":1,"F":0,"L":2,"j":"Claro pero incompleto, y afirma que el Wi-Fi «causa» interferencias, cuando el texto atribuye la causa a otros aparatos."}
+{"lab":"T143-mapa-C","C":2,"R":0,"F":1,"L":0,"j":"Estrella sin etiquetas, autobucles y frases muy largas, con una «preferencia» que no está en el texto."}
+{"lab":"T143-mapa-D","C":1,"R":0,"F":0,"L":null,"j":"Subgrafos de un nodo cada uno y relaciones absurdas (la WLAN tiene como «propiedad» a la OMS)."}
+{"lab":"T143-mapa-E","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo, pero los dispositivos de distribución «incluyen» los terminales y la banda de 2,4 GHz es «utilizada por» las interferencias."}
+{"lab":"T143-mapa-F","C":2,"R":0,"F":1,"L":1,"j":"Recoge mucho contenido, pero gran parte en autobucles de la banda de 5 GHz y de los dispositivos."}
+{"lab":"T131-mapa-A","C":2,"R":0,"F":0,"L":0,"j":"Flechas sin etiqueta que unen fases con suciedad y tecnología sin sentido; varios autobucles con datos históricos."}
+{"lab":"T131-mapa-B","C":1,"R":0,"F":0,"L":1,"j":"La lavadora «pertenece» a Henry Sidgier, una relación repetida doce veces y la tecnología «permite» a Alva Fisher."}
+{"lab":"T131-mapa-C","C":2,"R":1,"F":1,"L":2,"j":"Partes, fases y avances presentes, pero en estrella y con «inventor de» invertido."}
+{"lab":"T131-mapa-D","C":1,"R":1,"F":1,"L":2,"j":"Partes e historia básica, pero sin las fases del lavado y con relaciones imprecisas («era capaz de» sí mismo)."}
+{"lab":"T131-mapa-E","C":1,"R":0,"F":1,"L":1,"j":"Etiquetas de tipo abstractas («condición», «etapa») que no expresan las relaciones; sin fases."}
+{"lab":"T131-mapa-F","C":2,"R":1,"F":1,"L":1,"j":"Contenido completo y bien organizado; atribuye la popularidad solo al llenado automático."}
+{"lab":"T131-fluj-A","C":1,"R":0,"F":1,"L":2,"j":"Todas las flechas apuntan a la lavadora; no hay flujo de lavado ni secuencia histórica."}
+{"lab":"T131-fluj-B","C":1,"R":0,"F":1,"L":0,"j":"Frases completas como nodos encadenadas con «transforma»; no es un flujo comprensible."}
+{"lab":"T131-fluj-C","C":1,"R":1,"F":1,"L":1,"j":"Esboza la evolución histórica, pero fusiona etapas y omite las fases del lavado."}
+{"lab":"T131-fluj-D","C":2,"R":0,"F":1,"L":1,"j":"Estrella sin secuencia: las fases del lavado no se encadenan."}
+{"lab":"T131-fluj-E","C":1,"R":0,"F":1,"L":2,"j":"Sin secuencia de proceso; repite un mapa de partes con relaciones imprecisas."}
+{"lab":"T131-fluj-F","C":2,"R":1,"F":1,"L":1,"j":"Encadena la evolución histórica, pero las fases del lavado no forman una secuencia."}
+{"lab":"T126-mapa-A","C":2,"R":1,"F":1,"L":1,"j":"Recorrido histórico reconocible, pero el Nobel «recibió» la investigación y la televisión comercial «comenzó» los receptores de radio."}
+{"lab":"T126-mapa-B","C":1,"R":0,"F":1,"L":2,"j":"Siete conceptos unidos a «Electrónica» con etiquetas vagas o sin etiqueta."}
+{"lab":"T126-mapa-C","C":2,"R":0,"F":0,"L":1,"j":"Todas las relaciones son «comenzó a principios del siglo XX», también el transistor y el chip."}
+{"lab":"T126-mapa-D","C":2,"R":0,"F":0,"L":null,"j":"«Científicos» es sujeto de todo (envió la telegrafía, nació en Pittsburgh, recibió el Nobel)."}
+{"lab":"T126-mapa-E","C":1,"R":0,"F":1,"L":null,"j":"Frases como nodos y relaciones circulares que redefinen etiquetas."}
+{"lab":"T126-mapa-F","C":1,"R":1,"F":1,"L":1,"j":"Algunas relaciones correctas (De Forest y la válvula; el transistor la sustituye), pero con autobucles y sin la cronología."}
+{"lab":"T126-fluj-A","C":1,"R":0,"F":0,"L":2,"j":"Cadena lineal sin sentido (el Nobel «sabían» cristales semiconductores) que salta del telégrafo al chip."}
+{"lab":"T126-fluj-B","C":2,"R":1,"F":1,"L":1,"j":"Hitos completos, pero sin orden cronológico y con autobucles (radio comercial, era de la electrónica)."}
+{"lab":"T126-fluj-C","C":1,"R":1,"F":1,"L":1,"j":"Algunos hitos bien unidos, pero sin secuencia temporal y con autobucles."}
+{"lab":"T126-fluj-D","C":0,"R":0,"F":1,"L":2,"j":"Solo ocho conceptos y una cadena sin sentido (la radio comercial lleva al transistor)."}
+{"lab":"T126-fluj-E","C":2,"R":1,"F":1,"L":1,"j":"Secuencia histórica reconocible, pero las válvulas «fabrican» el circuito integrado."}
+{"lab":"T126-fluj-F","C":2,"R":1,"F":1,"L":null,"j":"Cronología aproximada, pero con frases largas como nodos y un ciclo que vuelve a «Electrónica»."}

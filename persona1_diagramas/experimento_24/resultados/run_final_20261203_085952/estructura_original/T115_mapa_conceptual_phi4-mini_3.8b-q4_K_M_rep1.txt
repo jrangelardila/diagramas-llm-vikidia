@@ -1,0 +1,146 @@
+{
+  "conceptos":[{
+    "id":"C01",
+    "etiqueta":"Civilización incaica"
+  },{
+    "id":"C02",
+    "etiqueta":"civilización de la América precolombina"
+  },{
+    "id":"C03",
+    "etiqueta":"Andes"
+  },{
+    "id":"C04",
+    "etiqueta":"Cusco"
+  },{
+    "id":"C05",
+    "etiqueta":"Perú"
+  },{
+    "id":"C06",
+    "etiqueta":"Tahuantinsuyo"
+  },{
+    "id":"C07",
+    "etiqueta":"Tawantinsuyu"
+  },{
+    "id":"C08",
+    "etiqueta":"cordillera de los Andes"
+  },{
+    "id":"C09",
+    "etiqueta":"Colombia"
+  },{
+    "id":"C10",
+    "etiqueta":"Ecuador"
+  },{
+    "id":"C11",
+    "etiqueta":"Chile"
+  },{
+    "id":"C12",
+    "etiqueta":"Argentina"
+  },{
+    "id":"C13",
+    "etiqueta":"economía"
+  },{
+    "id":"C14",
+    "etiqueta":"agricultura"
+  },{
+    "id":"C15",
+    "etiqueta":"trabajo organizado"
+  },{
+    "id":"C16",
+    "etiqueta":"redes de caminos"
+  },{
+    "id":"C17",
+    "etiqueta":"obra de ingeniería"
+  },{
+    "id":"C18",
+    "etiqueta":"arquitectura de piedra"
+  },{
+    "id":"C19",
+    "etiqueta":"tejidos"
+  },{
+    "id":"C20",
+    "etiqueta":"metalurgia"
+  },{
+    "id":"C21",
+    "etiqueta":"quipus"
+  },{
+    "id":"C22",
+    "etiqueta":"Chavín"
+  },{
+    "id":"C23",
+    "etiqueta":"Nazca"
+  },{
+    "id":"C24",
+    "etiqueta":"Moche"
+  },{
+    "id":"C25",
+    "etiqueta":"Wari"
+  },{
+    "id":"C26",
+    "etiqueta":"Tiwanaku"
+  },{
+    "id":"C27",
+    "etiqueta":"Chimú"
+  }],
+  "relaciones":[{
+    "origen":"C01",
+    "tipo":"localización",
+    "destino":"C03",
+    "etiqueta":"se desarrolló en los Andes"
+  },{
+    "origen":"C01",
+    "tipo":"localización",
+    "destino":"C04",
+    "etiqueta":"tenía como centro político la ciudad de Cusco, en el actual Perú"
+  },{
+    "origen":"C01",
+    "tipo":"localización",
+    "destino":"C06",
+    "etiqueta":"su Estado, conocido como Tahuantinsuyo o Tawantinsuyu, llegó a controlar"
+  },{
+    "origen":"C06",
+    "tipo":"localización",
+    "destino":"C08",
+    "etiqueta":"desde el sur de Colombia y Ecuador hasta zonas de Chile y Argentina, pasando por Perú y Bolivia"
+  },{
+    "origen":"C01",
+    "tipo":"composición",
+    "destino":"C13",
+    "etiqueta":"su economía se basaba principalmente en la agricultura y el trabajo organizado por las comunidades"
+  },{
+    "origen":"C01",
+    "tipo":"composición",
+    "destino":"C14",
+    "etiqueta":"también desarrollaron una extensa red de caminos, grandes obras de ingeniería, arquitectura de piedra, tejidos, metalurgia y sistemas para registrar información mediante quipus"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C22",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Chavín"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C23",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Nazca"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C24",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Moche"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C25",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Wari"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C26",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Tiwanaku"
+  },{
+    "origen":"C01",
+    "tipo":"asociación",
+    "destino":"C27",
+    "etiqueta":"Los incas heredaron muchos conocimientos de las culturas anteriores, incluyendo Chimú"
+  }],
+  "etiquetas": ["localización", "composición", "asociación"]
+}

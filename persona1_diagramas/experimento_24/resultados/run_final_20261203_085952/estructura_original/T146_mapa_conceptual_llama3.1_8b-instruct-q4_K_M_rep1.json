@@ -1,0 +1,268 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Frigorífico",
+      "evidencia": "El frigorífico es un electrodoméstico que sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Termodinámica",
+      "evidencia": "Su funcionamiento se basa en principios de la termodinámica."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Circuito cerrado",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Compresor",
+      "evidencia": "El compresor aspira el refrigerante en forma de gas y lo comprime."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Condensador",
+      "evidencia": "El refrigerante caliente pasa por el condensador, situado normalmente en la parte trasera o inferior del frigorífico."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Dispositivo de expansión",
+      "evidencia": "El refrigerante líquido atraviesa un dispositivo de expansión que reduce rápidamente su presión."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Evaporador",
+      "evidencia": "El refrigerante frío llega al evaporador, situado en el interior del frigorífico."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Refrigerante",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Calor",
+      "evidencia": "El frigorífico no produce frío directamente, sino que extrae calor de su interior y lo expulsa al exterior."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Temperatura",
+      "evidencia": "Un frigorífico doméstico suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Aparato",
+      "evidencia": "La parte trasera de un frigorífico puede estar caliente porque el aparato está expulsando al exterior el calor que ha extraído de su interior."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Zona",
+      "evidencia": "La temperatura puede variar según el modelo y la zona del aparato."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Ambiente",
+      "evidencia": "El refrigerante caliente libera calor al ambiente y se transforma en líquido."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Aire",
+      "evidencia": "El refrigerante frío absorbe el calor del aire y de los alimentos."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Alimentos",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Bebidas",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C15",
+      "etiqueta": "conservar",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C16",
+      "etiqueta": "conservar",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "extraer",
+      "evidencia": "El frigorífico no produce frío directamente, sino que extrae calor de su interior y lo expulsa al exterior."
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "expulsar",
+      "evidencia": "El frigorífico no produce frío directamente, sino que extrae calor de su interior y lo expulsa al exterior."
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "basado en",
+      "evidencia": "Su funcionamiento se basa en principios de la termodinámica."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "forma parte de",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "forma parte de",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "forma parte de",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "forma parte de",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "forma parte de",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C04",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "aumentar",
+      "evidencia": "El compresor aspira el refrigerante en forma de gas y lo comprime."
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "liberar",
+      "evidencia": "El refrigerante caliente libera calor al ambiente y se transforma en líquido."
+    },
+    {
+      "origen": "C06",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "disminuir",
+      "evidencia": "El refrigerante líquido atraviesa un dispositivo de expansión que reduce rápidamente su presión."
+    },
+    {
+      "origen": "C07",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "absorber",
+      "evidencia": "El refrigerante frío absorbe el calor del aire y de los alimentos."
+    },
+    {
+      "origen": "C08",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "aumentar",
+      "evidencia": "El compresor aspira el refrigerante en forma de gas y lo comprime."
+    },
+    {
+      "origen": "C09",
+      "tipo": "localización",
+      "destino": "C10",
+      "etiqueta": "en",
+      "evidencia": "Un frigorífico doméstico suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C."
+    },
+    {
+      "origen": "C09",
+      "tipo": "localización",
+      "destino": "C11",
+      "etiqueta": "en",
+      "evidencia": "La parte trasera de un frigorífico puede estar caliente porque el aparato está expulsando al exterior el calor que ha extraído de su interior."
+    },
+    {
+      "origen": "C09",
+      "tipo": "localización",
+      "destino": "C13",
+      "etiqueta": "en",
+      "evidencia": "El refrigerante caliente libera calor al ambiente y se transforma en líquido."
+    },
+    {
+      "origen": "C10",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "entre",
+      "evidencia": "Un frigorífico doméstico suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C."
+    },
+    {
+      "origen": "C11",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "porque",
+      "evidencia": "La parte trasera de un frigorífico puede estar caliente porque el aparato está expulsando al exterior el calor que ha extraído de su interior."
+    },
+    {
+      "origen": "C12",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "según",
+      "evidencia": "La temperatura puede variar según el modelo y la zona del aparato."
+    },
+    {
+      "origen": "C13",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "en",
+      "evidencia": "El refrigerante caliente libera calor al ambiente y se transforma en líquido."
+    },
+    {
+      "origen": "C14",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "en",
+      "evidencia": "El refrigerante frío absorbe el calor del aire y de los alimentos."
+    },
+    {
+      "origen": "C14",
+      "tipo": "condición",
+      "destino": "C09",
+      "etiqueta": "del",
+      "evidencia": "El refrigerante frío absorbe el calor del aire y de los alimentos."
+    },
+    {
+      "origen": "C15",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "a",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "origen": "C16",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "a",
+      "evidencia": "El frigorífico sirve para conservar alimentos y bebidas a una temperatura baja."
+    }
+  ]
+}

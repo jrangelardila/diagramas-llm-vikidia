@@ -1,0 +1,15 @@
+```mermaid
+flowchart TD
+    C01["arrecife de coral"] -->|produce| C03["exoesqueleto de carbonato de calcio"]
+    C01["arrecife de coral"] -->|se forman en| C04["área tropical marina"]
+    C01["arrecife de coral"] -->|actúa como hogar de| C05["peces tropicales"]
+    C01["arrecife de coral"] -->|es una atracción turística| C06["sistema de arrecifes de coral"]
+    C01["arrecife de coral"] -->|se encuentra en| C07["Pulau Tioman"]
+    C01["arrecife de coral"] -->|se formaron después de| C08["última glaciación"]
+    C01["arrecife de coral"] -->|se forman en| C09["plataforma continental"]
+    C01["arrecife de coral"] -->|se encuentran en| C10["isla oceánica"]
+    C10["isla oceánica"] -->|son de| C11["isla oceánica de coral"]
+    C01["arrecife de coral"] -->|necesitan| C13["agua tibia y bien iluminada"]
+    C01["arrecife de coral"] -->|pueden causar| C14["contaminantes"]
+    C01["arrecife de coral"] -->|pueden causar| C15["suciedad"]
+```

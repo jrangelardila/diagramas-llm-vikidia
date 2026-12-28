@@ -1,0 +1,22 @@
+ ```
+graph TD
+    C01(Civilización incaica) -->|es una| C01(es una)
+    C01 -->|se desarrolló en| C04(Andes)
+    C02(Tahuantinsuyo o Tawantinsuyu) -->|es conocido como| C01
+    C03(Ciudad de Cusco) -->|se desarrolló en| C04
+    C04 -->|en| C05(Economía incaica)
+    C04 -->|en| C06(Caminos incas)
+    C04 -->|en| C07(Arquitectura de piedra incaica)
+    C04 -->|en| C08(Tejidos incas)
+    C04 -->|en| C09(Metalurgia incaica)
+    C04 -->|en| C10(Quipus)
+    C11(Sociedades anteriores) -->|estaban habitados por| C04
+    C12(Chavín) -->|heredaron muchos conocimientos de| C01
+    C13(Nazca) -->|heredaron muchos conocimientos de| C01
+    C14(Moche) -->|heredaron muchos conocimientos de| C01
+    C15(Wari) -->|heredaron muchos conocimientos de| C01
+    C16(Tiwanaku) -->|heredaron muchos conocimientos de| C01
+    C17(Chimú) -->|heredaron muchos conocimientos de| C01
+```
+
+Este mapa conceptual educativo en Mermaid representa la estructura de la civilización incaica y las sociedades anteriores que la influenciaron. Cada nodo representa un concepto y cada flecha debe tener una palabra o frase de enlace breve que indique el tipo de relación. Los incas heredaron muchos conocimientos de las sociedades anteriores y los incorporaron a su propio Estado. La civilización incaica se desarrolló en los Andes y tuvo como centro político la ciudad de Cusco. Su Estado, conocido como Tahuantinsuyo o Tawantinsuyu, llegó a controlar una enorme extensión de la cordillera de los Andes.

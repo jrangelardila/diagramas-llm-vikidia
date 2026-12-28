@@ -1,0 +1,13 @@
+graph LR
+    C01["Wi-Fi"] -->|utilizando|> C02["onda de radio"]
+    C01 -->|conectarse a|> C03["red informática"]
+    C04["red de área local inalámbrica"] -->|que|> C05["IEEE 802.11"]
+    C06["banda de radiofrecuencia"] -->|utilizan|> C01
+    C07["horno microondas"] -->|utilizar|> C06
+    C08["teléfono DECT"] -->|utilizar|> C06
+    C09["dispositivos inalámbricos"] -->|utilizar|> C06
+    C10["interferencia"] -->|que causan|> C11["transmisión"]
+    C12["banda de 5 GHz"] -->|tienen|> C06
+    C13["norma"] -->|pero|> C12
+    C14["OMS"] -->|afirma|> C01
+    C01 -->|se pueden dividir en|> C15["dispositivos Wi-Fi"]

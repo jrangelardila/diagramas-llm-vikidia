@@ -1,0 +1,18 @@
+A partir del texto fuente, extrae conceptos y relaciones explícitos y necesarios para representar su contenido. No añadas conocimiento externo. Cada concepto y relación debe tener una cita literal breve que lo respalde. Conserva el sentido de origen y destino. Clasifica cada relación con el tipo más adecuado entre: clasificación, composición, etapa, orden temporal, causa, producción, uso, propiedad, localización, transformación, intercambio, condición, asociación, otro. Si no hay evidencia suficiente, omite el elemento.
+
+FORMATO DE RESPUESTA OBLIGATORIO:
+- Devuelve un único objeto JSON válido, sin introducción, comentarios, Markdown ni texto después del objeto.
+- El objeto debe tener exactamente las claves "conceptos" y "relaciones", ambas con valor de tipo array. Si no hay elementos de un tipo, usa [].
+- Cada concepto debe tener exactamente "id", "etiqueta" y "evidencia", todos como cadenas. Usa IDs únicos C01, C02, C03...
+- Cada relación debe tener exactamente "origen", "tipo", "destino", "etiqueta" y "evidencia", todos como cadenas. "origen" y "destino" deben referir a IDs existentes.
+- Prioriza los conceptos centrales del texto; usa como máximo 16 conceptos y 20 relaciones. Mantén cada evidencia como cita literal breve (hasta 10 palabras) para no alargar innecesariamente la respuesta.
+- Escapa las comillas dobles y barras invertidas dentro de las cadenas conforme a JSON. No uses comillas tipográficas.
+- Antes de responder, comprueba que el JSON abre y cierra correctamente, que no hay comas finales y que puede analizarse como JSON.
+- No devuelvas el JSON dentro de un bloque Markdown.
+
+Ejemplo solo de formato (no reutilices su contenido):
+{"conceptos":[{"id":"C01","etiqueta":"Ejemplo","evidencia":"cita literal"}],"relaciones":[]}
+
+Título: {titulo}
+Texto fuente:
+{texto}

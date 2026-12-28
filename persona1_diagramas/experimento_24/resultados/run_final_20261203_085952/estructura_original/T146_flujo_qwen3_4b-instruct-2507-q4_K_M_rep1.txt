@@ -1,0 +1,191 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "frigorífico",
+      "evidencia": "El frigorífico es un electrodoméstico que sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "temperatura baja",
+      "evidencia": "El frigorífico es un electrodoméstico que sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "termodinámica",
+      "evidencia": "Su funcionamiento se basa en principios de la termodinámica"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "microorganismos",
+      "evidencia": "permite ralentizar el crecimiento de microorganismos y el deterioro de los alimentos."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "2 °C a 8 °C",
+      "evidencia": "Un frigorífico doméstico suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "circuito cerrado",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "compresor",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "condensador",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "dispositivo de expansión",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "evaporador",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "refrigerante",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "gas",
+      "evidencia": "El compresor aspira el refrigerante en forma de gas"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "líquido",
+      "evidencia": "Después, el refrigerante caliente pasa por el condensador... y se transforma en líquido."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "presión",
+      "evidencia": "Al aumentar su presión, también aumenta su temperatura."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "calor",
+      "evidencia": "El frigorífico no produce frío directamente, sino que extrae calor de su interior y lo expulsa al exterior."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "parte trasera",
+      "evidencia": "Después, el refrigerante caliente pasa por el condensador, situado normalmente en la parte trasera o inferior del frigorífico."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "interior del frigorífico",
+      "evidencia": "El refrigerante frío llega al evaporador, situado en el interior del frigorífico."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "aire y alimentos",
+      "evidencia": "Allí absorbe el calor del aire y de los alimentos."
+    },
+    {
+      "id": "C19",
+      "etiqueta": "ciclo",
+      "evidencia": "Después de absorber calor, el refrigerante vuelve a convertirse en gas y regresa al compresor, comenzando de nuevo el ciclo."
+    },
+    {
+      "id": "C20",
+      "etiqueta": "calor expulsado",
+      "evidencia": "La parte trasera de un frigorífico puede estar caliente porque el aparato está expulsando al exterior el calor que ha extraído de su interior."
+    },
+    {
+      "id": "C21",
+      "etiqueta": "compresor genera calor",
+      "evidencia": "Además, el compresor genera calor durante su funcionamiento. Por esta razón, es normal que algunas zonas exteriores del frigorífico estén más calientes que el ambiente."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C02",
+      "etiqueta": "conservar",
+      "evidencia": "El frigorífico es un electrodoméstico que sirve para conservar alimentos y bebidas a una temperatura baja."
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C03",
+      "etiqueta": "basado en",
+      "evidencia": "Su funcionamiento se basa en principios de la termodinámica"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C04",
+      "etiqueta": "permite",
+      "evidencia": "permite ralentizar el crecimiento de microorganismos y el deterioro de los alimentos."
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C05",
+      "etiqueta": "mantiene",
+      "evidencia": "Un frigorífico doméstico suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C15",
+      "etiqueta": "extrae",
+      "evidencia": "El frigorífico no produce frío directamente, sino que extrae calor de su interior y lo expulsa al exterior."
+    },
+    {
+      "origen": "C11",
+      "tipo": "circuito",
+      "destino": "C06",
+      "etiqueta": "circula en",
+      "evidencia": "Para realizar este proceso utiliza un circuito cerrado por el que circula un refrigerante."
+    },
+    {
+      "origen": "C07",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "formado por",
+      "evidencia": "El circuito está formado principalmente por un compresor, un condensador, un dispositivo de expansión y un evaporador."
+    },
+    {
+      "origen": "C08",
+      "tipo": "localización",
+      "destino": "C16",
+      "etiqueta": "situado en",
+      "evidencia": "Después, el refrigerante caliente pasa por el condensador, situado normalmente en la parte trasera o inferior del frigorífico."
+    },
+    {
+      "origen": "C10",
+      "tipo": "localización",
+      "destino": "C17",
+      "etiqueta": "situado en",
+      "evidencia": "El refrigerante frío llega al evaporador, situado en el interior del frigorífico."
+    },
+    {
+      "origen": "C11",
+      "tipo": "transformación",
+      "destino": "C13",
+      "etiqueta": "se transforma en",
+      "evidencia": "Después, el refrigerante caliente pasa por el condensador, situado normalmente en la parte trasera o inferior del frigorífico. Allí libera calor al ambiente y se transforma en líquido."
+    },
+    {
+      "origen": "C11",
+      "tipo": "transformación",
+      "destino": "C12",
+      "etiqueta": "aspira en forma de",
+      "evidencia": "El compresor aspira el refrigerante en forma de gas"
+    },
+    {
+      "origen": "C11",
+      "tipo": "transformación",
+      "destino": "C13",
+      "etiqueta": "se transforma en",

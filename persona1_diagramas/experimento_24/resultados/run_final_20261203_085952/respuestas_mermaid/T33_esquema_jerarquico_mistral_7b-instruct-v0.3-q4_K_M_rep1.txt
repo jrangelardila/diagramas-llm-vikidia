@@ -1,0 +1,18 @@
+ El esquema jerárquico educativo en Mermaid con `mindmap` basado en el texto proporcionado es el siguiente:
+
+```mermaid
+mindmap
+  "Mezcla"
+    ["Elementos químicos", "Compuestos"]
+      "Líquidos"
+      "Sólidos"
+      "Gases"
+    "Heterogénea"
+    "Homogénea"
+    "Disolución"
+    "Suspensión"
+    "Aleaciones"
+    "Rocas"
+```
+
+Este diagrama muestra la relación de composición entre la mezcla y sus componentes, así como la relación de asociación entre las mezclas heterogéneas y homogéneas, y las disoluciones y suspensiones. También muestra la relación de composición entre las aleaciones y las rocas y las mezclas.

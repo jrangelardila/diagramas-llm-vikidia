@@ -1,0 +1,15 @@
+```mermaid
+flowchart TD
+    C01["Panel fotovoltaico"] -->|está formado por| C02["Célula fotovoltaica"]
+    C01 -->|orientado hacia| C06["Orientación hacia el sur"]
+    C01 -->|instalado en| C04["Tejado"]
+    C01 -->|instalado en| C05["Suelo"]
+    C01 -->|produce| C07["Corriente continua"]
+    C01 -->|requiere| C08["Inversor"]
+    C01 -->|convierte en| C09["Corriente alterna"]
+    C01 -->|usa| C09["Corriente alterna"]
+    C01 -->|consume| C10["Autoconsumo"]
+    C01 -->|vende| C11["Distribuidor de electricidad"]
+    C01 -->|evita sombras de| C13["Vegetación circundante"]
+    C01 -->|evita sombras de| C14["Edificio cercano"]
+```

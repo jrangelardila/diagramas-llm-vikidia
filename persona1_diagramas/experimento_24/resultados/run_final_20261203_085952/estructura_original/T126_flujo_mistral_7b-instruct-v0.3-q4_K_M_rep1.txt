@@ -1,0 +1,41 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electrónica",
+      "evidencia": "La electrónica es la rama de la ciencia que estudia el flujo de los electrones y lo controla mediante circuitos electrónicos con el fin de transmitir y almacenar información."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Telegrafía inalámbrica",
+      "evidencia": "La electrónica es una ciencia reciente, comenzó a principios del siglo XX. En el año 1901 Guglielmo Marconi envió un mensaje desde Europa a América valiéndose de la telegrafía inalámbrica,"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Radio",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido: radio,"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Teléfono",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido: teléfono,"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Televisión",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido: televisión,"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Válvula de vacío",
+      "evidencia": "En 1906 el investigador Lee De Forest fabricó la primera válvula de vacío,"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Radio comercial",
+      "evidencia": "En 1920 nació la radio comercial en Pittsburgh, Pensilvania,"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Transistor",
+      "evidencia": "Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios componentes electrónicos en una base común o en un pequeño trozo de un mineral llamado silicio, fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad. Nos afecta tanto que decimos que vivimos en la era de la electrónica. Más adelante, los investigadores llegaron a combinar varios

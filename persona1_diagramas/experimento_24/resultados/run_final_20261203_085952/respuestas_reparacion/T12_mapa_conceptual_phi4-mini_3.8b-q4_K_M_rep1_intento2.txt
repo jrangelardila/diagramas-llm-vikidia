@@ -1,0 +1,23 @@
+```mermaid
+flowchart LR
+    C01("Microorganismo") --> C01("Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño.")
+    C01 --> C02("Virus")["contiene"]
+    C01 --> C03("Bacterias")["contiene"]
+    C01 --> C04("Algas")["contiene"]
+    C01 --> C05("Hongos")["contiene"]
+    C01 --> C06("Protozoos")["contiene"]
+    C01 --> C07("Microbios")
+    C01 --> C08("Beneficios")
+    C01 --> C09("Implicaciones Neutras")
+    C02 --> C02("En su mayoría son unicelulares y tienen múltiples formas y tamaños y aunque todos son muy pequeños.")
+    C03 --> C03("Les siguen las bacterias, siendo las algas y los hongos algo más grandes.")
+    C04 --> C04("Algunas más grandes.")
+    C05 --> C05("Algunas más grandes.")
+    C06 --> C06("Los cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas.")
+    C08 --> C08("utilizados")
+        Muestra("en la fabricación del queso, del vino, del pan o del yogurt o en la producción de antibióticos como la penicilina o la estreptomicina utilizados para curar enfermedades infecciosas.")
+    C09 --> C09("no son")
+        Muestra("La inmensa mayoría de los microbios no son en absoluto perjudiciales.")
+    C10 --> C10("convertir")
+        Muestra("Bastantes son muy importantes en la Tierra al descomponer la materia orgánica del suelo y convertirla en sales minerales que serán el alimento de las plantas para producir el alimento de los animales herbívoros completando el ciclo de la materia.")
+```

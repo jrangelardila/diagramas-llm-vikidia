@@ -1,0 +1,36 @@
+```mermaid
+flowchart LR
+    C01("Lavadora") --> C02("Electrodoméstico")
+    C01 --> C03("se utiliza para")
+    C03 --> C04("Llenado")
+    C03 --> C05("Agitación")
+    C03 --> C06("Drenaje")
+    C03 --> C07("Centrífuga")
+    C04 --> C08("Ropa")
+    C05 --> C09("Suciedad")
+    C06 --> C10("Manchas")
+    C07 --> C11("Sustitución de Suciedad")
+    C08 --> C09
+    C09 --> C12("Tiempo y Esfuerzo")
+    C10 --> C11
+    C11 --> C12
+    C07 --> C13("Avance en Tecnología")
+    C13 --> C14("Temporizadores")
+    C13 --> C15("Pantallas LCD")
+    C13 --> C16("Botones Programables")
+    C14 --> C17("Configuración de Programas")
+    C15 --> C17
+    C16 --> C17
+    C05 --> C18("Diseño Original")
+    C18 --> C05
+    C18 --> C06
+    C06 --> C19("Avance en Diseño")
+    C19 --> C06
+    C19 --> C20("Avance en Tecnología")
+    C20 --> C07
+    C20 --> C06
+    C06 --> C06
+    C06 --> C06("Patenteado por Henry Sidgier en 1782")
+    C06 --> C06("Diseño de Alva Fisher en 1908")
+    C06 --> C06("Popularidad en EE.UU. durante el siglo XX")
+```

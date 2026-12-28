@@ -1,0 +1,19 @@
+ ```
+graph TD
+    C01((telescopio))
+    C02((astrónomo))
+    C03((espejo curvo))
+    C04((lente))
+    C05((espejo principal))
+    C06((Schmidt-Cassegrain))
+    C07((Maksutov-Cassegrain))
+    C08((aberración cromática))
+
+    C01 -->|utilización| C02
+    C01 -->|funcionamiento| C03
+    C01 -->|enfocamiento| C04
+    C01 -->|captura de luz| C05
+    C01 -->|diseño| C06
+    C06 -->|tipo| C07
+    C04 -->|efectividad| C08
+```

@@ -1,0 +1,151 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "ciclo biogeoquímico",
+      "evidencia": "Ciclo biogeoquímico es el proceso por el que los elementos químicos y algunos compuestos circulan entre los seres vivos y las partes no vivas de la Tierra"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "elementos químicos",
+      "evidencia": "Los elementos químicos no permanecen siempre en un mismo lugar. Pueden encontrarse formando parte de los seres vivos, disueltos en el agua, presentes en la atmósfera o almacenados durante largos períodos en el suelo y las rocas."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "procesos biológicos",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos biológicos, realizados por los seres vivos"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "procesos geológicos",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de  de procesos que intervienen: los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "procesos químicos",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "biosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "atmósfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "hidrosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "litosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "alimentación",
+      "evidencia": "Los organismos incorporan estos elementos mediante procesos como la alimentación o la absorción de nutrientes."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "absorción de nutrientes",
+      "evidencia": "Los organismos incorporan estos elementos mediante procesos como la alimentación o la absorción de nutrientes."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "respiración",
+      "evidencia": "Cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "crecimiento",
+      "evidencia": "Cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "muerte",
+      "evidencia": "Cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "descomposición",
+      "evidencia": "Cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "microorganismos",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "transformaciones químicas",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "carbono",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."
+    },
+    {
+      "id": "C19",
+      "etiqueta": "nitrógeno",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."
+    },
+    {
+      "id": "C20",
+      "etiqueta": "azufre",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."
+    },
+    {
+      "id": "C21",
+      "etiqueta": "fotosíntesis",
+      "evidencia": "Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "id": "C22",
+      "etiqueta": "respiración",
+      "evidencia": "Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "id": "C23",
+      "etiqueta": "formación de rocas",
+      "evidencia": "Algunos procesos, como la formación y erosión de las rocas, pueden tardar miles o millones de años."
+    },
+    {
+      "id": "C24",
+      "etiqueta": "erosión de rocas",
+      "evidencia": "Algunos procesos, como la formación y erosión de las rocas, pueden tardar miles o millones de años."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C03",
+      "etiqueta": "incluye",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos biológicos, realizados por los seres vivos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "incluye",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C05",
+      "etiqueta": "incluye",
+      "evidencia": "la palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra"
+    },
+    {
+      "origen": "C01",
+      "tipo": "etapa",
+      "destino": "C02",
+      "etiqueta": "implica",
+      "evidencia": "Ciclo biogeoquím

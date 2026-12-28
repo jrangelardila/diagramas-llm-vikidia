@@ -1,0 +1,25 @@
+```mermaid
+graph LR
+    C01["Lavadora"] -->|utiliza| C04["Detergente"]
+    C01 -->|utiliza| C05["Agua"]
+    C01 -->|pertenece a| C06["Henry Sidgier"]
+    C01 -->|transforma| C07["Máquina para lavar ropa"]
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C01 -->|transforma| C07
+    C03["Tambor"] -->|contiene| C01
+    C08["Tecnología"] -->|permite| C09["Alva Fisher"]
+    C09 -->|inventó| C10["Modelo motorizado y autodirigido"]
+    C10 -->|incorpora| C11["Temporizadores"]
+    C11 -->|incorpora| C12["Pantallas LCD"]
+    C12 -->|incorpora| C13["Botones programables"]
+    C13 -->|permite| C14["Programas de lavado"]
+```

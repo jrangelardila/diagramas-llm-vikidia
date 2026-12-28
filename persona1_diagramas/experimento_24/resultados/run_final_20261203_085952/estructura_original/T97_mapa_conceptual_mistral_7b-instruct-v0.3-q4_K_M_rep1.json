@@ -1,0 +1,107 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Panel solar fotovoltaico",
+      "evidencia": "Un panel o - módulo - solar fotovoltaico es una instalación que permite producir electricidad gracias al Sol."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Células fotovoltaicas",
+      "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Panel solar térmico",
+      "evidencia": "No debe confundirse con el panel solar térmico, que calienta el agua con el calor del sol."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Corriente continua",
+      "evidencia": "El panel solar produce corriente continua."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Corriente alterna",
+      "evidencia": "Un inversor convierte la corriente continua en corriente alterna."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Autoconsumo",
+      "evidencia": "La corriente eléctrica producida de este modo se puede consumir enteramente por el productor ( autoconsumo )."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Distributor de electricidad",
+      "evidencia": "Sin embargo, la que sobra puede ser vendida a un distribuidor de electricidad."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Instalación eléctrica doméstica",
+      "evidencia": "Es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Rendimiento de corriente máxima",
+      "evidencia": "El rendimiento de corriente máxima de un panel fotovoltaico es aproximadamente del 20% de la energía luminosa recibida."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "está formado por",
+      "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "produce",
+      "evidencia": "El panel solar produce corriente continua."
+    },
+    {
+      "origen": "C04",
+      "tipo": "transformación",
+      "destino": "C05",
+      "etiqueta": "convierte",
+      "evidencia": "Un inversor convierte la corriente continua en corriente alterna."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C08",
+      "etiqueta": "se usa en",
+      "evidencia": "Es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C06",
+      "etiqueta": "puede ser consumido",
+      "evidencia": "La corriente eléctrica producida de este modo se puede consumir enteramente por el productor ( autoconsumo )."
+    },
+    {
+      "origen": "C06",
+      "tipo": "intercambio",
+      "destino": "C07",
+      "etiqueta": "puede ser vendido",
+      "evidencia": "Sin embargo, la que sobra puede ser vendida a un distribuidor de electricidad."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C09",
+      "etiqueta": "se puede instalar",
+      "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C09",
+      "etiqueta": "el rendimiento de corriente máxima es aproximadamente",
+      "evidencia": "El rendimiento de corriente máxima de un panel fotovoltaico es aproximadamente del 20% de la energía luminosa recibida."
+    }
+  ]
+}

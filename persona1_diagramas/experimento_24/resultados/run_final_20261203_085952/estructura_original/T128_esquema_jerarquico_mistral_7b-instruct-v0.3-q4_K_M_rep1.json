@@ -1,0 +1,83 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Impresora",
+      "evidencia": "Una impresora es un periférico de ordenador que permite producir una copia permanente de textos o gráficos de documentos almacenados en formato electrónico"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Periférico de ordenador",
+      "evidencia": "Una impresora es un periférico de ordenador"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Cable",
+      "evidencia": "Muchas impresoras son usadas como periféricos, y están permanentemente unidas al ordenador por un cable"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Impresora de red",
+      "evidencia": "Otras impresoras, llamadas impresoras de red, pueden servir como un dispositivo para imprimir en papel algún documento para cualquier usuario de la red"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Tóner",
+      "evidencia": "El tóner (del inglés, toner), también denominado tinta seca por analogía funcional con la tinta, es un polvo fino, normalmente de color negro, que se deposita en el papel que se pretende imprimir por medio de atracción electrostática"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Impresora láser",
+      "evidencia": "Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia; son las impresoras más comunes para muchas de las aplicaciones de oficina de propósito general"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Impresora de tinta",
+      "evidencia": "Las impresoras de inyección de tinta consisten en inyectores que producen burbujas muy pequeñas de tinta que se convierten en pequeñísimas gotitas de tinta"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "es un",
+      "evidencia": "Una impresora es un periférico de ordenador"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "están permanentemente unidas",
+      "evidencia": "Muchas impresoras son usadas como periféricos, y están permanentemente unidas al ordenador por un cable"
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "son",
+      "evidencia": "Otras impresoras, llamadas impresoras de red, pueden servir como un dispositivo para imprimir en papel algún documento para cualquier usuario de la red"
+    },
+    {
+      "origen": "C05",
+      "tipo": "propiedad",
+      "destino": "C01",
+      "etiqueta": "utiliza",
+      "evidencia": "El tóner (del inglés, toner), también denominado tinta seca por analogía funcional con la tinta, es un polvo fino, normalmente de color negro, que se deposita en el papel que se pretende imprimir por medio de atracción electrostática"
+    },
+    {
+      "origen": "C06",
+      "tipo": "clasificación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia; son las impresoras más comunes para muchas de las aplicaciones de oficina de propósito general"
+    },
+    {
+      "origen": "C07",
+      "tipo": "clasificación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Las impresoras de inyección de tinta consisten en inyectores que producen burbujas muy pequeñas de tinta que se convierten en pequeñísimas gotitas de tinta"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+ ```
+graph TD
+    C01((Cuenca hidrográfica))
+    C02((Área más elevada))
+    C03((Corriente fluvial))
+    C04((Cuenca principal))
+    C05((Cuenca cerrada))
+    C06((Valle de México))
+
+    C01 -->|se divide en| C04
+    C04 -->|formada por| C01
+    C01 -->|encierran| C02
+    C05 -->|no tienen| C01
+    C06 -->|es un ejemplo de| C05
+```

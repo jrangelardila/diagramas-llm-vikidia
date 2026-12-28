@@ -1,0 +1,184 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Refracción",
+      "evidencia": "cambio de dirección de una onda"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Onda",
+      "evidencia": "ejemplos de ondas sonoras y luminosas"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Medio transparente",
+      "evidencia": "aire y agua"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Velocidad de la onda",
+      "evidencia": "cambia de velocidad de la onda"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Luz",
+      "evidencia": "onda luminosa"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Pajita",
+      "evidencia": "ejemplo de refracción"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Vaso de agua",
+      "evidencia": "medio transparente"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Lentes",
+      "evidencia": "funcionan por refracción"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Prisma",
+      "evidencia": "divide en colores del arco iris"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Colores del arco iris",
+      "evidencia": "longitudes de onda curvan más"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Normal",
+      "evidencia": "rayo de luz se dobla hacia la normal"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Índice de refracción",
+      "evidencia": "menos denso"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Ángulo",
+      "evidencia": "ángulo de entrada y salida"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Superficie",
+      "evidencia": "aire y agua"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Densidad",
+      "evidencia": "cambio de densidad del medio"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Curvatura",
+      "evidencia": "curvatura de los rayos de luz"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C02",
+      "etiqueta": "provocado por",
+      "evidencia": "cambio de velocidad de la onda"
+    },
+    {
+      "origen": "C02",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "pasa de un medio transparente a otro",
+      "evidencia": "aire y agua"
+    },
+    {
+      "origen": "C03",
+      "tipo": "transformación",
+      "destino": "C04",
+      "etiqueta": "cambia de velocidad",
+      "evidencia": "cambia de velocidad de la onda"
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "ejemplo de refracción",
+      "evidencia": "pajita en un vaso de agua"
+    },
+    {
+      "origen": "C07",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "medio transparente",
+      "evidencia": "aire y agua"
+    },
+    {
+      "origen": "C08",
+      "tipo": "uso",
+      "destino": "C01",
+      "etiqueta": "funcionan por refracción",
+      "evidencia": "lentes"
+    },
+    {
+      "origen": "C09",
+      "tipo": "uso",
+      "destino": "C01",
+      "etiqueta": "divide en colores del arco iris",
+      "evidencia": "prisma"
+    },
+    {
+      "origen": "C10",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "longitudes de onda curvan más",
+      "evidencia": "colores del arco iris"
+    },
+    {
+      "origen": "C11",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "rayo de luz se dobla hacia la normal",
+      "evidencia": "normal"
+    },
+    {
+      "origen": "C12",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "menos denso",
+      "evidencia": "índice de refracción"
+    },
+    {
+      "origen": "C13",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "ángulo de entrada y salida",
+      "evidencia": "ángulo"
+    },
+    {
+      "origen": "C14",
+      "tipo": "localización",
+      "destino": "C03",
+      "etiqueta": "aire y agua",
+      "evidencia": "superficie"
+    },
+    {
+      "origen": "C15",
+      "tipo": "condición",
+      "destino": "C03",
+      "etiqueta": "cambio de densidad del medio",
+      "evidencia": "densidad"
+    },
+    {
+      "origen": "C16",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "curvatura de los rayos de luz",
+      "evidencia": "curvatura"
+    }
+  ]
+}

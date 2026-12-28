@@ -1,0 +1,35 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Ciclo biogeoquímico", "evidencia": "Ciclo biogeoquímico es el proceso por el que los elementos químicos y algunos compuestos circulan entre los seres vivos y las partes no vivas de la Tierra."},
+{"id": "C02", "etiqueta": "Biosfera", "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera."},
+{"id": "C03", "etiqueta": "Atmósfera", "evidencia": "Los elementos químicos pueden encontrarse presentes en la atmósfera."},
+{"id": "C04", "etiqueta": "Hidrosfera", "evidencia": "Los elementos químicos pueden encontrarse disueltos en el agua."},
+{"id": "C05", "etiqueta": "Litosfera", "evidencia": "Los elementos químicos pueden estar almacenados durante largos períodos en el suelo y las rocas."},
+{"id": "C06", "etiqueta": "Procesos biológicos", "evidencia": "Los organismos incorporan estos elementos mediante procesos como la alimentación o la absorción de nutrientes."},
+{"id": "C07", "etiqueta": "Procesos geológicos", "evidencia": "Los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua."},
+{"id": "C08", "etiqueta": "Procesos químicos", "evidencia": "Los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra."},
+{"id": "C09", "etiqueta": "Carbono", "evidencia": "Los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono pasen de unas formas a otras."},
+{"id": "C10", "etiqueta": "Nitrógeno", "evidencia": "Los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el nitrógeno pasen de unas formas a otras."},
+{"id": "C11", "etiqueta": "Azufre", "evidencia": "Los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el azufre pasen de unas formas a otras."},
+{"id": "C12", "etiqueta": "Microorganismos", "evidencia": "Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras."},
+{"id": "C13", "etiqueta": "Respiración", "evidencia": "Cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos."},
+{"id": "C14", "etiqueta": "Fotosíntesis", "evidencia": "Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente."},
+{"id": "C15", "etiqueta": "Formación y erosión de las rocas", "etiqueta": "Los procesos, como la formación y erosión de las rocas, pueden tardar miles o millones de años."}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "composición", "destino": "C02", "etiqueta": "el ciclo biogeoquímico conecta la biosfera con la atmósfera, la hidrosfera y la litosfera"},
+{"origen": "C01", "tipo": "composición", "destino": "C03", "etiqueta": "los elementos químicos pueden encontrarse presentes en la atmósfera"},
+{"origen": "C01", "tipo": "composición", "destino": "C04", "etiqueta": "los elementos químicos pueden encontrarse disueltos en el agua"},
+{"origen": "C01", "tipo": "composición", "destino": "C05", "etiqueta": "los elementos químicos pueden estar almacenados durante largos períodos en el suelo y las rocas"},
+{"origen": "C01", "tipo": "composición", "destino": "C06", "etiqueta": "los organismos incorporan estos elementos mediante procesos como la alimentación o la absorción de nutrientes"},
+{"origen": "C01", "tipo": "composición", "destino": "C07", "etiqueta": "los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua"},
+{"origen": "C01", "tipo": "composición", "destino": "C08", "etiqueta": "los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra"},
+{"origen": "C06", "tipo": "producción", "destino": "C09", "etiqueta": "los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono pasen de unas formas a otras"},
+{"origen": "C06", "tipo": "producción", "destino": "C10", "etiqueta": "los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el nitrógeno pasen de unas formas a otras"},
+{"origen": "C06", "tipo": "producción", "destino": "C11", "etiqueta": "los microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el azufre pasen de unas formas a otras"},
+{"origen": "C06", "tipo": "producción", "destino": "C12", "etiqueta": "Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras"},
+{"origen": "C13", "tipo": "transformación", "destino": "C01", "etiqueta": "cuando los seres vivos respiran, crecen, mueren y se descomponen, los elementos regresan al medio y pueden volver a ser utilizados por otros organismos"},
+{"origen": "C14", "tipo": "tiempo", "destino": "C13", "etiqueta": "algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"},
+{"origen": "C15", "tipo": "tiempo", "destino": "C14", "etiqueta": "los procesos, como la formación y erosión de las rocas, pueden tardar miles o millones de años"}
+]
+}

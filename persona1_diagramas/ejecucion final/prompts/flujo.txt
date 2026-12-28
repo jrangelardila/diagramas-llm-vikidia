@@ -1,0 +1,16 @@
+Genera un diagrama de flujo educativo en Mermaid `flowchart TD` sobre el texto y la estructura extraída. Usa solo ideas respaldadas y conserva el orden de los procesos.
+
+Reglas de sintaxis obligatorias:
+- La primera línea debe ser `flowchart TD`.
+- Usa IDs ASCII cortos y únicos (A, B, C...), sin espacios, tildes ni signos.
+- Define nodos como `A["Etiqueta breve"]`, siempre con la etiqueta entre comillas dobles.
+- Escribe cada flecha en su propia línea: `A -->|etiqueta breve| B`. No agregues dos puntos ni símbolos a la sintaxis de flecha.
+- Define nodos por separado y luego las relaciones; no unas sentencias en una línea.
+- Cierra cada par de corchetes y comillas. Evita comillas internas, o escápalas correctamente.
+- No añadas afirmaciones externas. Devuelve únicamente código Mermaid, sin Markdown ni explicación.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

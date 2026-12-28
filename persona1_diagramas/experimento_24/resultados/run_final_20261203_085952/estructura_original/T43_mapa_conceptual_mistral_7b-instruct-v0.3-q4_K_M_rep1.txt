@@ -1,0 +1,18 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Electricidad", "evidencia": "La electricidad es un fenómeno físico que está relacionado con las propiedades de la materia."},
+{"id": "C02", "etiqueta": "Cargas eléctricas", "evidencia": "Su origen son las cargas eléctricas."},
+{"id": "C03", "etiqueta": "Generador de electricidad", "evidencia": "Se produce en los generadores de electricidad o alternadores."},
+{"id": "C04", "etiqueta": "Circuito eléctrico", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor."},
+{"id": "C05", "etiqueta": "Corriente eléctrica", "evidencia": "Se produce la corriente eléctrica en los cables."},
+{"id": "C06", "etiqueta": "Protón", "evidencia": "El protón, que tiene una carga positiva, se encuentra dentro del núcleo de los átomos."},
+{"id": "C07", "etiqueta": "Electrón", "evidencia": "El electrón, que tiene una carga negativa (opuesta) y se encuentra alrededor del núcleo atómico."}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "producción", "destino": "C02", "etiqueta": "origen", "evidencia": "Su origen son las cargas eléctricas."},
+{"origen": "C02", "tipo": "localización", "destino": "C06", "etiqueta": "localización", "evidencia": "El protón se encuentra dentro del núcleo de los átomos."},
+{"origen": "C02", "tipo": "localización", "destino": "C07", "etiqueta": "localización", "evidencia": "El electrón se encuentra alrededor del núcleo atómico."},
+{"origen": "C03", "tipo": "transformación", "destino": "C05", "etiqueta": "transformación", "evidencia": "Se produce la corriente eléctrica en los cables."},
+{"origen": "C04", "tipo": "uso", "destino": "C05", "etiqueta": "uso", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía."}
+]
+}

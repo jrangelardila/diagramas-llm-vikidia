@@ -1,0 +1,7 @@
+Genera un diagrama de secuencia educativo en Mermaid `sequenceDiagram`. Usa conceptos como participantes solo cuando el texto describa actores o entidades que interactúan; representa los eventos y procesos del texto mediante mensajes etiquetados. No inventes interacciones. Los mensajes deben conservar el orden temporal y dirección descritos. Usa alias cortos y válidos para participantes. Devuelve únicamente código Mermaid, sin bloque Markdown ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

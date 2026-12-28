@@ -1,0 +1,151 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Mezcla",
+      "evidencia": "En química, una mezcla es una sustancia que se compone de dos o más sustancias más simples."
+    },
+    {
+      "C02": "Sustancia",
+      "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos."
+    },
+    {
+      "C03": "Sustancia",
+      "evidencia": "Estas sustancias pueden ser líquidos, sólidos o gases."
+    },
+    {
+      "C04": "Sustancia",
+      "evidencia": "Una mezcla no es lo mismo que un compuesto."
+    },
+    {
+      "C05": "Sustancia",
+      "evidencia": "Un compuesto está formado por dos o más clases de átomos conectados entre sí."
+    },
+    {
+      "C06": "Sustancia",
+      "evidencia": "Una mezcla de los gases hidrógeno y nitrógeno contiene hidrógeno y nitrógeno."
+    },
+    {
+      "C07": "Sustancia",
+      "evidencia": "No contiene el compuesto llamado amoníaco (NH3), que está formado por átomos de hidrógeno y nitrógeno unidos químicamente."
+    },
+    {
+      "C08": "Sustancia",
+      "evidencia": "Una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea."
+    },
+    {
+      "C09": "Sustancia",
+      "evidencia": "Una donde los componentes no se pueden distinguir uno de otro se llama homogénea."
+    },
+    {
+      "C010": "Sustancia",
+      "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución."
+    },
+    {
+      "C011": "Sustancia",
+      "evidencia": "Por ejemplo, si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve y entonces forma una disolución."
+    },
+    {
+      "C012": "Sustancia",
+      "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión."
+    },
+    {
+      "C013": "Sustancia",
+      "evidencia": "Los sólidos también pueden ser mezclas. Las aleaciones son mezclas."
+    },
+    {
+      "C014": "Sustancia",
+      "evidencia": "Muchas tipos de rocas son mezclas de diferentes minerales."
+    },
+    {
+      "C015": "Sustancia",
+      "evidencia": "Una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "La mezcla está formada por sustancia."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "La mezcla incluye sustancia más simple."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C03",
+      "etiqueta": "La mezcla puede contener sustancia más simple en diferentes estados."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "La mezcla se diferencia de un compuesto."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C05",
+      "etiqueta": "La mezcla no tiene átomos unidos químicamente."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C06",
+      "etiqueta": "La mezcla de los gases hidrógeno y nitrógeno no es un compuesto."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C08",
+      "etiqueta": "La mezcla heterogénea tiene partes distintas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C09",
+      "etiqueta": "La mezcla homogénea no tiene partes distintas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C010",
+      "etiqueta": "La mezcla puede convertirse en disolución con disolución."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C011",
+      "etiqueta": "Una mezcla con disolución es una solución."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C012",
+      "etiqueta": "Una mezcla con una sustancia no disuelta es una suspensión."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C013",
+      "etiqueta": "Las mezclas sólidas incluyen aleaciones."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C014",
+      "etiqueta": "Las mezclas rocas incluyen diferentes minerales."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C015",
+      "etiqueta": "La mezcla no combina elementos y compuestos químicamente."
+    }
+  ]
+}

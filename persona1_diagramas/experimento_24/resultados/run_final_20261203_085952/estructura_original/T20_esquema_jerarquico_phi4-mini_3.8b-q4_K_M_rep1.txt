@@ -1,0 +1,82 @@
+{
+  "conceptos":[{
+    "id":"C01",
+    "etiqueta":"Sistema Nervioso"
+  },{
+    "id":"C02",
+    "etiqueta":"Neuronas"
+  },{
+    "id":"C03",
+    "etiqueta":"Sistema Nervioso Central"
+  },{
+    "id":"C04",
+    "etiqueta":"Sistema Nervioso Periférico"
+  },{
+    "id":"C05",
+    "etiqueta":"Encéfalo"
+  },{
+    "id":"C06",
+    "etiqueta":"Médula Espinal"
+  },{
+    "id":"C07",
+    "etiqueta":"Meninges"
+  },{
+    "id":"C08",
+    "etiqueta":"Ventriculos"
+  },{
+    "id":"C09",
+    "etiqueta":"Liquido Cefalorraquídeo"
+  }]
+}
+{
+  "relaciones":[
+    {
+      "origen":"C03",
+      "tipo":"composición",
+      "destino":"C05",
+      "etiqueta":"involucra"
+    },
+    {
+      "origen":"C03",
+      "tipo":"composición",
+      "destino":"C06",
+      "etiqueta":"involucra"
+    },
+    {
+      "origen":"C03",
+      "tipo":"composición",
+      "destino":"C04",
+      "etiqueta":"se diferencia de"
+    },
+    {
+      "origen":"C01",
+      "tipo":"uso",
+      "destino":"C02",
+      "etiqueta":"carga de captar y procesar señales"
+    },
+    {
+      "origen":"C01",
+      "tipo":"uso",
+      "destino":"C02",
+      "etiqueta":"ejercer control y coordinación"
+    },
+    {
+      "origen":"C01",
+      "tipo":"uso",
+      "destino":"C03",
+      "etiqueta":"proporcionar rapidez de respuestas"
+    },
+    {
+      "origen":"C01",
+      "tipo":"comparación",
+      "destino":"C01",
+      "etiqueta":"diferencia de vegetales, hongos, mohos, algas"
+    },
+    {
+      "origen":"C02",
+      "tipo":"función",
+      "destino":"C01",
+      "etiqueta":"coordinan acciones de los animales"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "impresora",
+      "evidencia": "Una impresora es un periférico de ordenador"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "periférico",
+      "evidencia": "Una impresora es un periférico de ordenador"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "producción de copia permanente",
+      "evidencia": "permite producir una copia permanente de textos o gráficos"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "medios físicos",
+      "evidencia": "imprimiéndolos en medios físicos"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "papel",
+      "evidencia": "normalmente en papel o transparencias"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "transparencias",
+      "evidencia": "normalmente en papel o transparencias"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "cartuchos de tinta",
+      "evidencia": "utilizando cartuchos de tinta o tecnología láser"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "tecnología láser",
+      "evidencia": "utilizando cartuchos de tinta o tecnología láser"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "impresoras de red",
+      "evidencia": "Otras impresoras, llamadas impresoras de red"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "impresión de alta calidad",
+      "evidencia": "son conocidas por su impresión de alta calidad"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "alta velocidad de impresión",
+      "evidencia": "son conocidas por su impresión de alta calidad, buena velocidad de impresión"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "bajo costo por copia",
+      "evidencia": "son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "alto coste inicial",
+      "evidencia": "son menos utilizadas por el consumidor generalmente debido a su alto coste inicial"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "impresoras láser",
+      "evidencia": "Las impresoras láser son conocidas por su impresión de alta calidad"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "color",
+      "evidencia": "Las impresoras láser están disponibles tanto en color como en monocromo"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "monocromo",
+      "evidencia": "Las impresoras láser están disponibles tanto en color como en monocromo"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "tóner",
+      "evidencia": "El tóner (del inglés, toner), también denominado tinta seca"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "tinta seca",
+      "evidencia": "también denominado tinta seca por analogía funcional con la tinta"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "polvo fino",
+      "evidencia": "es un polvo fino, normalmente de color negro"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "atrayendo electrostáticamente",
+      "evidencia": "que se deposita en el papel que se pretende imprimir por medio de atracción electrostática"
+    },
+    {
+      "id": "C21",
+      "etiqueta": "fijación por presión o calor",
+      "evidencia": "Una vez adherido el pigmento, éste se fija en el papel por medio de presión o calor adecuados"
+    },
+    {
+      "id": "C22",
+      "etiqueta": "inyección de tinta",
+      "evidencia": "Las impresoras de inyección de tinta consisten en inyectores que producen burbujas muy pequeñas de tinta"
+    },
+    {
+      "id": "C23",
+      "etiqueta": "burbujas muy pequeñas de tinta",
+      "evidencia": "inyectores que producen burbujas muy pequeñas de tinta"
+    },
+    {
+      "id": "C24",
+      "etiqueta": "pequeñas gotitas de tinta",
+      "evidencia": "que se convierten en pequeñísimas gotitas de tinta"
+    },
+    {
+      "id": "C25",
+      "etiqueta": "tamaño de los pequeños pixels",
+      "evidencia": "Los puntos formados son el tamaño de los pequeños pixels"
+    },
+    {
+      "id": "C26",
+      "etiqueta": "alta calidad de impresión",
+      "evidencia": "pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa"
+    },
+    {
+      "id": "C27",
+      "etiqueta": "impresión silenciosa",
+      "evidencia": "pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "produce",
+      "evidencia": "permite producir una copia permanente de textos o gráficos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "Una impresora es un periférico de ordenador"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C04",
+      "etiqueta": "imprime",
+      "evidencia": "imprimiéndolos en medios físicos"
+    },
+    {
+      "origen": "C04",
+      "tipo": "asociación",
+      "destino": "C05",
+      "etiqueta": "incluye",
+      "evidencia": "normalmente en papel o transparencias"
+    },
+    {
+      "origen": "C04",
+      "tipo": "asociación",
+      "destino": "C06",
+      "etiqueta": "incluye",
+      "evidencia": "normalmente en papel o transparencias"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C07",
+      "etiqueta": "utiliza",
+      "evidencia": "utilizando cartuchos de tinta o tecnología láser"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C08",
+      "etiqueta": "utiliza",
+      "evidencia": "utilizando cartuchos de tinta o tecnología láser"
+    },
+    {
+      "origen": "C09",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "permite",
+      "evidencia": "pueden servir como un dispositivo para imprimir en papel algún documento para cualquier usuario de la red"
+    },
+    {
+      "origen": "C14",
+      "tipo": "propiedad",
+      "destino": "C10",
+      "etiqueta": "tiene",
+      "evidencia": "son conocidas por su impresión de alta calidad"
+    },
+    {
+      "origen": "C14",
+      "tipo": "propiedad",
+      "destino": "C11",
+      "etiqueta": "tiene",
+      "evidencia": "son conocidas por su impresión de alta calidad, buena velocidad de impresión"
+    },
+    {
+      "origen": "C14",
+      "tipo": "propiedad",
+      "destino": "C12",
+      "etiqueta": "tiene",
+      "evidencia": "son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia"
+    },
+    {
+      "origen": "C14",
+      "tipo": "condición",
+      "destino": "C13",
+      "etiqueta": "es menos utilizada por",
+      "evidencia": "son menos utiliz

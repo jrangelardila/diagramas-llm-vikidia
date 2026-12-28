@@ -1,0 +1,12 @@
+```mermaid
+flowchart TD
+    C01["sistema nervioso"] -->|está formado por| C02["neuronas"]
+    C01["sistema nervioso"] -->|tiene la función de| C03["función principal del sistema nervioso"]
+    C02["neuronas"] -->|coordinar| C03["función principal del sistema nervioso"]
+    C01["sistema nervioso"] -->|diferencia| C04["diferencia entre animales y otros seres pluricelulares"]
+    C05["sistema nervioso central"] -->|se encuentra en| C01["sistema nervioso"]
+    C06["sistema nervioso periférico"] -->|se agrupa en| C01["sistema nervioso"]
+    C05["sistema nervioso central"] -->|tiene| C07["ventrículos"]
+    C07["ventrículos"] -->|circula por| C08["líquido cefalorraquídeo"]
+    C05["sistema nervioso central"] -->|está protegido por| C09["meninges"]
+```

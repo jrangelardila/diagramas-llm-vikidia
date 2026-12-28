@@ -1,0 +1,13 @@
+```mermaid
+graph TD
+    Telescopio[Telescopio]
+    Astronomía[Astronomía] --> Telescopio
+    Lentes[Lentes] --> Telescopio
+    Espejos[Espejos] --> Telescopio
+    Telescopios_refractores[Telescopios refractores] --> Telescopio
+    Telescopios_reflectores[Telescopios reflectores] --> Telescopio
+    Telescopios_catadióptricos[Telescopios catadióptricos] --> Telescopio
+    Luna[Luna] --> Telescopios_refractores
+    Planetas[Planetas] --> Telescopios_refractores
+    Aberraciones_cromáticas[Aberraciones cromáticas] --> Telescopios_refractores
+```

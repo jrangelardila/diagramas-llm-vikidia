@@ -1,0 +1,41 @@
+{"conceptos":[{"id":"C01","etiqueta":"Impresora","evidencia":"Una impresora es un periférico de ordenador que permite producir una copia permanente de textos o gráficos de documentos almacenados en formato electrónico..."}],"relaciones":[{"origen":"C01","tipo":"uso","destino":"C02","etiqueta":"usadas","evidencia":"Muchas impresoras son usadas como periféricos..."}]}
+
+{"conceptos":[{"id":"C02","etiqueta":"Periférico","evidencia":"Una impresora es un periférico de ordenador que permite producir una copia permanente de textos o gráficos de documentos almacenados en formato electrónico..."}],"relaciones":[{"origen":"C02","tipo":"propiedad","destino":"C03","etiqueta":"tambor de impresión","evidencia":"Trabajan adhiriendo tóner a un tambor de impresión sensible a la luz..."}]}
+
+{"conceptos":[{"id":"C03","etiqueta":"Tambor de impresión","evidencia":"Trabajan adhiriendo tóner a un tambor de impresión sensible a la luz..."}],"relaciones":[{"origen":"C03","tipo":"transformación","destino":"C04","etiqueta":"transferir","evidencia":"y utilizando electricidad estática para transferir el tóner al medio de impresión..."}]}
+
+{"conceptos":[{"id":"C04","etiqueta":"Medio de impresión","evidencia":"y utilizando electricidad estática para transferir el tóner al medio de impresión..."}],"relaciones":[{"origen":"C04","tipo":"transformación","destino":"C05","etiqueta":"unirse","evidencia":"al cual se une gracias al calor y la presión..."}]}
+
+{"conceptos":[{"id":"C05","etiqueta":"Papel","evidencia":"al cual se une gracias al calor y la presión..."}],"relaciones":[{"origen":"C05","tipo":"uso","destino":"C06","etiqueta":"imprimir","evidencia":"Las impresoras imprimen una línea completa de caracteres a la vez..."}]}
+
+{"conceptos":[{"id":"C06","etiqueta":"Impresión","evidencia":"Las impresoras imprimen una línea completa de caracteres a la vez..."}],"relaciones":[{"origen":"C06","tipo":"característica","destino":"C07","etiqueta":"alta calidad","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad..."}]}
+
+{"conceptos":[{"id":"C07","etiqueta":"Impresión de alta calidad","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad..."}],"relaciones":[{"origen":"C07","tipo":"característica","destino":"C08","etiqueta":"buena velocidad de impresión","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión..."}]}
+
+{"conceptos":[{"id":"C08","etiqueta":"Buena velocidad de impresión","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión..."}],"relaciones":[{"origen":"C08","tipo":"característica","destino":"C09","etiqueta":"bajo costo por copia","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia..."}]}
+
+{"conceptos":[{"id":"C09","etiqueta":"Bajo costo por copia","evidencia":"Las impresoras láser son conocidas por su impresión de alta calidad, buena velocidad de impresión y su bajo costo por copia..."}],"relaciones":[{"origen":"C09","tipo":"característica","destino":"C10","etiqueta":"común","evidencia":"Las impresoras láser son las impresoras más comunes para muchas de las aplicaciones de oficina de propósito general..."}]}
+
+{"conceptos":[{"id":"C10","etiqueta":"Impresoras láser","evidencia":"Las impresoras láser son las impresoras más comunes para muchas de las aplicaciones de oficina de propósito general..."}],"relaciones":[{"origen":"C10","tipo":"condición","destino":"C11","etiqueta":"menos utilizadas","evidencia":"Son menos utilizadas por el consumidor generalmente debido a su alto coste inicial..."}]}
+
+{"conceptos":[{"id":"C11","etiqueta":"Impresoras láser","evidencia":"Son menos utilizadas por el consumidor generalmente debido a su alto coste inicial..."}],"relaciones":[{"origen":"C11","tipo":"condición","destino":"C12","etiqueta":"alto coste inicial","evidencia":"Son menos utilizadas por el consumidor generalmente debido a su alto coste inicial..."}]}
+
+{"conceptos":[{"id":"C12","etiqueta":"Alto coste inicial","evidencia":"Son menos utilizadas por el consumidor generalmente debido a su alto coste inicial..."}],"relaciones":[{"origen":"C12","tipo":"característica","destino":"C13","etiqueta":"disponibles en color","evidencia":"Las impresoras láser están disponibles tanto en color como en monocromo..."}]}
+
+{"conceptos":[{"id":"C13","etiqueta":"Impresoras láser","evidencia":"Las impresoras láser están disponibles tanto en color como en monocromo..."}],"relaciones":[{"origen":"C13","tipo":"característica","destino":"C14","etiqueta":"disponibles en monocromo","evidencia":"Las impresoras láser están disponibles tanto en color como en monocromo..."}]}
+
+{"conceptos":[{"id":"C14","etiqueta":"Impresoras láser","evidencia":"Las impresoras láser están disponibles tanto en color como en monocromo..."}],"relaciones":[{"origen":"C14","tipo":"característica","destino":"C15","etiqueta":"tóner","evidencia":"El tóner (del inglés, toner), también denominado tinta seca por analogía funcional con la tinta..."}]}
+
+{"conceptos":[{"id":"C15","etiqueta":"Tóner","evidencia":"El tóner (del inglés, toner), también denominado tinta seca por analogía funcional con la tinta..."}],"relaciones":[{"origen":"C15","tipo":"transformación","destino":"C16","etiqueta":"depositar","evidencia":"es un polvo fino, normalmente de color negro, que se deposita en el papel que se pretende imprimir..."}]}
+
+{"conceptos":[{"id":"C16","etiqueta":"Papel","evidencia":"es un polvo fino, normalmente de color negro, que se deposita en el papel que se pretende imprimir..."}],"relaciones":[{"origen":"C16","tipo":"transformación","destino":"C17","etiqueta":"adherirse","evidencia":"Una vez adherido el pigmento, éste se fija en el papel por medio de presión o calor adecuados..."}]}
+
+{"conceptos":[{"id":"C17","etiqueta":"Papel","evidencia":"Una vez adherido el pigmento, éste se fija en el papel por medio de presión o calor adecuados..."}],"relaciones":[{"origen":"C17","tipo":"transformación","destino":"C18","etiqueta":"fijarse","evidencia":"Una vez adherido el pigmento, éste se fija en el papel por medio de presión o calor adecuados..."}]}
+
+{"conceptos":[{"id":"C18","etiqueta":"Papel","evidencia":"Una vez adherido el pigmento, éste se fija en el papel por medio de presión o calor adecuados..."}],"relaciones":[{"origen":"C18","tipo":"característica","destino":"C19","etiqueta":"alta calidad","evidencia":"Las impresoras de inyección pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa..."}]}
+
+{"conceptos":[{"id":"C19","etiqueta":"Impresión de alta calidad","evidencia":"Las impresoras de inyección pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa..."}],"relaciones":[{"origen":"C19","tipo":"característica","destino":"C20","etiqueta":"casi silenciosa","evidencia":"Las impresoras de inyección pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa..."}]}
+
+{"conceptos":[{"id":"C20","etiqueta":"Impresoras de inyección","evidencia":"Las impresoras de inyección pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa..."}],"relaciones":[{"origen":"C20","tipo":"característica","destino":"C21","etiqueta":"alta calidad","evidencia":"Las impresoras de inyección pueden imprimir textos y gráficos de alta calidad de manera casi silenciosa..."}]}
+
+{"conceptos

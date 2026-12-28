@@ -1,0 +1,77 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "un fenómeno físico relacionado con las propiedades de la materia."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Cargas eléctricas",
+      "evidencia": "su origen son las cargas eléctricas."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Generadores de electricidad",
+      "evidencia": "se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "un medio de transportar la energía producida por un generador hacia un receptor."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Motor",
+      "evidencia": "energía mecánica (movimiento) a través de un motor."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Bombilla",
+      "evidencia": "fenómenos luminosos (bombilla)."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C02",
+      "etiqueta": "origen de la electricidad",
+      "evidencia": "su origen son las cargas eléctricas."
+    },
+    {
+      "origen": "C02",
+      "tipo": "transformación",
+      "destino": "C03",
+      "etiqueta": "producción de electricidad",
+      "evidencia": "se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "origen": "C03",
+      "tipo": "producción",
+      "destino": "C01",
+      "etiqueta": "producción de electricidad",
+      "evidencia": "se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "origen": "C03",
+      "tipo": "uso",
+      "destino": "C04",
+      "etiqueta": "uso de la electricidad",
+      "evidencia": "un medio de transportar la energía producida por un generador hacia un receptor."
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "uso de la electricidad",
+      "evidencia": "energía mecánica (movimiento) a través de un motor."
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "uso de la electricidad",
+      "evidencia": "fenómenos luminosos (bombilla)."
+    }
+  ]
+}

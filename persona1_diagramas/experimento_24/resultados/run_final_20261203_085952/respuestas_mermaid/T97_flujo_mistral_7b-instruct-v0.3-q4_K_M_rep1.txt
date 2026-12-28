@@ -1,0 +1,14 @@
+ ```
+flowchart TD
+
+C01("Panel solar fotovoltaico") -->|composición| C02("Células fotovoltaicas")
+C01 -->|producción| C04("Corriente continua")
+C04 -->|transformación| C05("Corriente alterna")
+C01 -->|uso| C08("Instalación eléctrica doméstica")
+C06("Autoconsumo") -->|intercambio| C07("Distributor de electricidad")
+C01 -->|condición| C06
+C06 -->|intercambio| C07
+C01 -->|localización| C09("Rendimiento de corriente máxima")
+C01 -->|asociación| C09("el rendimiento de corriente máxima es aproximadamente 20%")
+C03("Panel solar térmico") -->|no confundir| C01
+```

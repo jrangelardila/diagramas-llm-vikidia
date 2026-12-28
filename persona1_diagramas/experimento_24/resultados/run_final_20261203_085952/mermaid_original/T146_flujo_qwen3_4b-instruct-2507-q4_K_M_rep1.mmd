@@ -1,0 +1,28 @@
+flowchart TD
+    A["frigorífico"] -->|conservar| B["temperatura baja"]
+    A -->|basado en| C["termodinámica"]
+    A -->|permite| D["microorganismos"]
+    A -->|mantiene| E["2 °C a 8 °C"]
+    A -->|extrae| F["calor"]
+    B -->|permite| D
+    C -->|aplica| F
+    F -->|expulsa| G["parte trasera"]
+    H["refrigerante"] -->|circula en| I["circuito cerrado"]
+    I -->|formado por| J["compresor"]
+    I -->|formado por| K["condensador"]
+    I -->|formado por| L["dispositivo de expansión"]
+    I -->|formado por| M["evaporador"]
+    J -->|aspira en forma de| N["gas"]
+    N -->|se transforma en| O["líquido"]
+    O -->|pasa por| K
+    K -->|libera calor| G
+    L -->|reduce presión| P["presión"]
+    P -->|disminuye| Q["temperatura"]
+    M -->|situado en| R["interior del frigorífico"]
+    R -->|absorbe calor| S["aire y alimentos"]
+    S -->|calor absorvido| T["ciclo"]
+    T -->|regresa al| J
+    J -->|genera calor| U["compresor genera calor"]
+    U -->|causa| V["zonas exteriores calientes"]
+    G -->|expulsa calor| V
+    V -->|porque| W["calor expulsado"]

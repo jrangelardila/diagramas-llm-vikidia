@@ -1,0 +1,107 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Sistema nervioso",
+      "evidencia": "una red de tejidos cuya unidad básica son las neuronas"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Neurona",
+      "evidencia": "células especializadas cuya función es coordinar las acciones de los animales"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Sistema nervioso central",
+      "evidencia": "formado por el encéfalo y la médula espinal"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Encéfalo",
+      "evidencia": "parte del sistema nervioso central"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Médula espinal",
+      "evidencia": "parte del sistema nervioso central"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Meninges",
+      "evidencia": "membranas que protegen el sistema nervioso central"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Ventriculos",
+      "evidencia": "sistema de cavidades en el sistema nervioso central"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Líquido cefalorraquídeo",
+      "evidencia": "circula en los ventrículos"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Sistema nervioso periférico",
+      "evidencia": "órganos por donde pasan las vías neurales"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "componente",
+      "evidencia": "células especializadas cuya función es coordinar las acciones de los animales"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "parte",
+      "evidencia": "formado por el encéfalo y la médula espinal"
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "parte",
+      "evidencia": "parte del sistema nervioso central"
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "parte",
+      "evidencia": "parte del sistema nervioso central"
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C06",
+      "etiqueta": "protección",
+      "evidencia": "membranas que protegen el sistema nervioso central"
+    },
+    {
+      "origen": "C03",
+      "tipo": "propiedad",
+      "destino": "C07",
+      "etiqueta": "interior",
+      "evidencia": "sistema de cavidades en el sistema nervioso central"
+    },
+    {
+      "origen": "C07",
+      "tipo": "propiedad",
+      "destino": "C08",
+      "etiqueta": "circula",
+      "evidencia": "circula en los ventrículos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C09",
+      "etiqueta": "parte",
+      "evidencia": "órganos por donde pasan las vías neurales"
+    }
+  ]
+}

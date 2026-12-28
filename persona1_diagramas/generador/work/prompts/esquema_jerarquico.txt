@@ -1,0 +1,7 @@
+Genera un esquema jerárquico educativo en Mermaid con `mindmap`. Usa un único nodo raíz con el título y ramas anidadas para clasificaciones, composición, fases y detalles. Representa únicamente relaciones jerárquicas respaldadas por el texto; no conviertas relaciones causales o temporales en jerarquías. Mantén las etiquetas breves, evita duplicados y no agregues conocimiento externo. Devuelve únicamente código Mermaid, sin bloque Markdown ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

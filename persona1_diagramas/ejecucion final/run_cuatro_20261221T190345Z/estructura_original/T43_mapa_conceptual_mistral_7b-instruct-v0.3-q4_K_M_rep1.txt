@@ -1,0 +1,129 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "La electricidad es un fenómeno físico que está relacionado con las propiedades de la materia."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Energía eléctrica",
+      "evidencia": "Su energía se manifiesta en fenómenos mecánicos, térmicos, luminosos y químicos."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Generador de electricidad",
+      "evidencia": "Se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Corriente eléctrica",
+      "evidencia": "Se produce al moverse unos imanes alrededor de unas bobinas de cables conductores."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Circuito eléctrico",
+      "evidencia": "Es un medio de transportar la energía producida por un generador hacia un receptor."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Motor",
+      "evidencia": "Convierte la energía eléctrica en energía mecánica (movimiento)."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Tostadora",
+      "evidencia": "Convierte la energía eléctrica en energía térmica (calor)."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Bombilla",
+      "evidencia": "Convierte la energía eléctrica en energía luminosa."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Pila o batería",
+      "evidencia": "Convierte la energía eléctrica en energía química para el tratamiento de materiales."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Carga eléctrica",
+      "evidencia": "Están presentes en algunos componentes de la materia."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Protón",
+      "evidencia": "Tiene una carga positiva y se encuentra dentro del núcleo de los átomos."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Electrón",
+      "evidencia": "Tiene una carga negativa y se encuentra alrededor del núcleo atómico."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C02",
+      "etiqueta": "Origen de la energía eléctrica",
+      "evidencia": "Su origen son las cargas eléctricas."
+    },
+    {
+      "origen": "C03",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "Producción de corriente eléctrica",
+      "evidencia": "Se produce al moverse unos imanes alrededor de unas bobinas de cables conductores."
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "Uso de corriente eléctrica",
+      "evidencia": "Es un medio de transportar la energía producida por un generador hacia un receptor."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "Uso de energía eléctrica en un motor",
+      "evidencia": "Convierte la energía eléctrica en energía mecánica (movimiento)."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C07",
+      "etiqueta": "Uso de energía eléctrica en una tostadora",
+      "evidencia": "Convierte la energía eléctrica en energía térmica (calor)."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C08",
+      "etiqueta": "Uso de energía eléctrica en una bombilla",
+      "evidencia": "Convierte la energía eléctrica en energía luminosa."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C09",
+      "etiqueta": "Uso de energía eléctrica en una pila o batería",
+      "evidencia": "Convierte la energía eléctrica en energía química para el tratamiento de materiales."
+    },
+    {
+      "origen": "C10",
+      "tipo": "composición",
+      "destino": "C11",
+      "etiqueta": "Composición del protón",
+      "evidencia": "Tiene una carga positiva y se encuentra dentro del núcleo de los átomos."
+    },
+    {
+      "origen": "C10",
+      "tipo": "composición",
+      "destino": "C12",
+      "etiqueta": "Composición del electrón",
+      "evidencia": "Tiene una carga negativa y se encuentra alrededor del núcleo atómico."
+    }
+  ]
+}

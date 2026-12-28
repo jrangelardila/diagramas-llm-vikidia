@@ -1,0 +1,15 @@
+```mermaid
+graph LR
+    C01["Civilización incaica"] -->|Se desarrolló en|> C02["Andes"]
+    C01 -->|Tuvo como Estado|> C03["Tahuantinsuyo"]
+    C02 -->|Incluye|> C04["Ecuador"]
+    C02 -->|Incluye|> C05["Perú"]
+    C02 -->|Incluye|> C11["Bolivia"]
+    C03 -->|Controló|> C04
+    C03 -->|Controló|> C05
+    C07["Culturas andinas"] -->|Entre ellas destacaron|> C08["Chavín"]
+    C07 -->|Entre ellas destacaron|> C11["Wari"]
+    C09["Influencia de las culturas anteriores"] -->|Fue especialmente importante en|> C06["Economía incaica"]
+    C10["Imperio inca"] -->|Fue el resultado de|> C09
+    C11 -->|Ya habían creado|> C04
+```

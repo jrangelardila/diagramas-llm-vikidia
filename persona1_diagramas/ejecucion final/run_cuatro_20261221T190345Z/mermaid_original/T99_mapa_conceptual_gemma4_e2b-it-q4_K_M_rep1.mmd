@@ -1,0 +1,58 @@
+flowchart TD
+A["Refracción"]
+B["Cambio de dirección de una onda"]
+C["Cambio de velocidad de la onda"]
+D["Ejemplos de ondas"]
+E["Ondas sonoras y luminosas"]
+F["Observación frecuente"]
+G["Pasa de medio transparente a otro transparente"]
+H["Cambio de velocidad y dirección"]
+I["Luz viaja aire a agua"]
+J["Ralentización y cambio de dirección"]
+K["Rayo de luz se dobla hacia la normal"]
+L["Vuelve a doblarse con el mismo ángulo"]
+M["Pajita en agua"]
+N["Cambio de densidad del medio"]
+O["Curvatura de los rayos de luz"]
+P["Lentes funcionan por refracción"]
+Q["Luz se refracta en un prisma"]
+R["División en colores del arco iris"]
+
+A -->|es| B
+B -->|es provocado por| C
+C -->|causa| B
+D -->|incluye| E
+A -->|se observa con mayor frecuencia cuando| G
+G -->|implica| H
+H -->|resulta en| J
+I -->|ejemplo de| J
+K -->|ocurre cuando| Luz
+L -->|ocurre cuando| Luz
+M -->|se debe a| N
+N -->|causa| O
+O -->|implica| M
+P -->|se basa en| A
+Q -->|resulta en| R
+
+C01["Cambio de velocidad de la onda"]
+C06["La onda cambia de velocidad y dirección"]
+C03["Se observa con mayor frecuencia cuando una onda pasa de un medio transparente a otro medio transparente"]
+C07["La onda cambia de velocidad y dirección"]
+C05["Cuando una onda luminosa viaja a través del aire y luego pasa al agua"]
+C01_R["La onda cambia de velocidad y dirección"]
+C01_D["El rayo de luz se doble"]
+C04["Cambio de densidad del medio"]
+C08["Las lentes funcionan por refracción"]
+C09["Arco iris"]
+
+C01 -->|provocado por| C06
+C01 -->|condición| C03
+C07 -->|transformación| C01_R
+C07 -->|transformación| C01_D
+C07 -->|intercambio| C05
+C06 -->|transformación| C01_R
+C07 -->|transformación| C01_D
+C01 -->|asociación| C04
+C01 -->|asociación| C05
+C01 -->|uso| C08
+C09 -->|evidencia| R

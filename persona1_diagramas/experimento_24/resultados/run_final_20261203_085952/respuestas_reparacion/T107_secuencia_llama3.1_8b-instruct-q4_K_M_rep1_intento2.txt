@@ -1,0 +1,59 @@
+```mermaid
+sequenceDiagram
+    par Guerra de Troya
+        note La guerra de Troya fue un conflicto entre los griegos y los troyanos
+        note ocurrido posiblemente hacia el siglo XIII o XII a. C.
+    end
+
+    par Troya
+        note Troya era una antigua ciudad situada en Hisarlik
+        note en la actual Turquía, cerca del estrecho de los Dardanelos
+    end
+
+    par Ilíada y Odisea
+        note Su historia se conoce principalmente a través de la Ilíada y la Odisea
+        note dos poemas épicos atribuidos al poeta griego Homero
+    end
+
+    par Heinrich Schliemann
+        note En el siglo XIX, el arqueólogo Heinrich Schliemann comenzó las excavaciones
+        note que permitieron descubrir los restos de la antigua Troya
+    end
+
+    par Paris
+        note Según la mitología griega, la guerra comenzó cuando Paris, príncipe de Troya
+        note entregó una manzana de oro a la diosa Afrodita
+    end
+
+    par Afrodita
+        note que le había prometido el amor de la mujer más bella del mundo
+        note Helena, esposa del rey Menelao de Esparta
+    end
+
+    par Menelao
+        note que le había prometido el amor de la mujer más bella del mundo
+        note Helena, esposa del rey Menelao de Esparta
+    end
+
+    par Aquiles, Héctor y Paris
+        note Entre sus principales héroes destacaron Aquiles, Héctor y Paris
+    end
+
+    par Odiseo
+        note Finalmente, los griegos construyeron un enorme caballo de madera
+        note en cuyo interior escondieron soldados
+        note Los troyanos creyeron que era un regalo y lo introdujeron en la ciudad
+        note Durante la noche, los soldados salieron del caballo
+        note abrieron las puertas y permitieron la entrada del ejército griego
+        note que conquistó Troya
+        note Esta estrategia fue ideada por Odiseo, rey de Ítaca
+    end
+
+    par Troya
+        note Troya existió y que algunas de sus ciudades fueron destruidas violentamente
+    end
+
+    par Griegos
+        note No hay pruebas definitivas de que esa destrucción fuera causada por una guerra contra los griegos
+    end
+```

@@ -1,0 +1,23 @@
+```mermaid
+flowchart TD
+    A["flujo de los electrones"] -->|uso| B["circuitos electrónicos"]
+    B["circuitos electrónicos"] -->|permite| C["transmisión de información"]
+    D["ciencia reciente"] -->|comenzó| E["inicio del siglo XX"]
+    E["inicio del siglo XX"] -->|envió| F["mensaje de Marconi"]
+    F["mensaje de Marconi"] -->|valiéndose| G["telegrafía inalámbrica"]
+    G["telegrafía inalámbrica"] -->|daría lugar| H["radio"]
+    H["radio"] -->|trabajó sobre| I["investigación de Marconi"]
+    I["investigación de Marconi"] -->|trabajó sobre| J["radio y televisión"]
+    I["investigación de Marconi"] -->|recibió| K["premio Nobel de Física"]
+    L["válvula de vacío"] -->|permitió| M["amplificación de señales"]
+    M["amplificación de señales"] -->|sobre todo| N["radio y televisión"]
+    O["radio comercial en Pittsburgh"] -->|nació| P["emisora KDKA"]
+    P["emisora KDKA"] -->|apareciendo| Q["receptores de radio electrónicos"]
+    R["televisión comercial"] -->|comenzó| Q["receptores de radio electrónicos"]
+    S["aparatos electrónicos de válvulas"] -->|tenían| T["válvulas de vacío"]
+    U["cristales semiconductores"] -->|podían hacer| V["transistor"]
+    V["transistor"] -->|sustituyó| W["válvulas de vacío"]
+    W["válvulas de vacío"] -->|fabricando| X["circuito integrado o chip"]
+    X["circuito integrado o chip"] -->|produjo| Y["desarrollo espectacular de la electrónica"]
+    Y["desarrollo espectacular de la electrónica"] -->|afecta| Z["era de la electrónica"]
+```

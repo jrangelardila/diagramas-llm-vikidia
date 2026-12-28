@@ -1,0 +1,27 @@
+flowchart TD
+    A[Panel Fotovoltaico] --> B{Celdas Fotovoltaicas}
+    A --> C[Instalación del Panel Fotovoltaico]
+    A --> D[Orientación del Panel Fotovoltaico]
+    A --> E[Impacto de las Sombras]
+    A --> F[Salida del Panel Fotovoltaico]
+    A --> G[Inversor]
+    A --> H[Uso de la Energía Fotovoltaica]
+    A --> I[Rendimiento del Panel Fotovoltaico]
+
+    B --> |Producir| I[Producir]
+
+    C --> D{Orientar hacia el Sur}
+    C --> D{Orientar al Sureste o Suroeste}
+
+    D --> E[Evitar Sombras]
+
+    F --> |Convertir| G[Inversor]
+
+    H --> |Autoconsumo| I[Autoconsumo]
+    H --> |Vender| I[Vender]
+
+    I --> J[Corriente Continua]
+
+    J --> H[Corriente Alterna]
+
+    I --> K[20% de Energía Luminosa]

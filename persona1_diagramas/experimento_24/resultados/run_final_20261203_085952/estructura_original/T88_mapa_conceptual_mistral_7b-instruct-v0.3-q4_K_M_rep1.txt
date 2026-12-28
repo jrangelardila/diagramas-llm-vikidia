@@ -1,0 +1,152 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "La electricidad y energía eléctrica que consumimos a diario procede de las centrales eléctricas"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Generador",
+      "evidencia": "Un generador es una máquina en cuyo interior hay imanes y bobinas de hilos conductores que pueden girar"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Turbina",
+      "evidencia": "Las turbinas son hélices o ruedas que giran aprovechando la energía mecánica del agua corriente o de un chorro de vapor de agua o presión"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Central hidroeléctrica",
+      "evidencia": "Centrales hidroeléctricas: Utilizan la energía mecánica del agua para hacer girar una turbina"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Central eólica",
+      "evidencia": "Centrales eólicas: Emplean la energía mecánica del viento"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Central térmica",
+      "evidencia": "Centrales térmicas: Aprovechan la energía química almacenada en un combustible, como el carbón, petróleo o el gas natural para producir vapor"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Central nuclear",
+      "evidencia": "Centrales nucleares: Aprovechan el calor que genera la energía nuclear para producir vapor del agua que hace girar la turbina"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Central solar térmica",
+      "evidencia": "Centrales solares térmicas: Emplean el calor del sol para producir vapor de agua"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Central solar fotovoltaica",
+      "evidencia": "Centrales solares fotovoltaicas: Estas centrales no emplean turbinas y generadores,sino unas placas que producen corriente eléctrica cuando recibe la luz"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Central geotermoeléctrica",
+      "evidencia": "Centrales geotermoeléctricas: Utilizan el calor del interior de la Tierra para generar electricidad"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Energía producida en las centrales eléctricas",
+      "evidencia": "La energía producida en las centrales eléctricas no puede almacenarse"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Transporte de la energía eléctrica",
+      "evidencia": "Desde la centrales eléctricas se transporta hasta los lugares que se consume por medio de tendidos eléctricos"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Torres de alta tensión",
+      "evidencia": "Los cables por los que circula la corriente eléctrica suelen estar sujetos a torres elevadas llamadas torres de alta tensión"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C02",
+      "tipo": "producción",
+      "destino": "C01",
+      "etiqueta": "genera",
+      "evidencia": "Un generador es una máquina en cuyo interior hay imanes y bobinas de hilos conductores que pueden girar. Cuando se hacen girar las bobinas cerca de los imanes se produce una corriente eléctrica."
+    },
+    {
+      "origen": "C03",
+      "tipo": "transformación",
+      "destino": "C02",
+      "etiqueta": "gira",
+      "evidencia": "Las turbinas son hélices o ruedas que giran aprovechando la energía mecánica del agua corriente o de un chorro de vapor de agua o presión."
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales hidroeléctricas: Utilizan la energía mecánica del agua para hacer girar una turbina."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales eólicas: Emplean la energía mecánica del viento."
+    },
+    {
+      "origen": "C06",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales térmicas: Aprovechan la energía química almacenada en un combustible, como el carbón, petróleo o el gas natural para producir vapor."
+    },
+    {
+      "origen": "C07",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales nucleares: Aprovechan el calor que genera la energía nuclear para producir vapor del agua que hace girar la turbina."
+    },
+    {
+      "origen": "C08",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales solares térmicas: Emplean el calor del sol para producir vapor de agua."
+    },
+    {
+      "origen": "C09",
+      "tipo": "propiedad",
+      "destino": "C03",
+      "etiqueta": "no utiliza",
+      "evidencia": "Centrales solares fotovoltaicas: Estas centrales no emplean turbinas y generadores,sino unas placas que producen corriente eléctrica cuando recibe la luz."
+    },
+    {
+      "origen": "C10",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "Centrales geotermoeléctricas: Utilizan el calor del interior de la Tierra para generar electricidad."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C11",
+      "etiqueta": "no se puede almacenar",
+      "evidencia": "La energía producida en las centrales eléctricas no puede almacenarse."
+    },
+    {
+      "origen": "C11",
+      "tipo": "uso",
+      "destino": "C12",
+      "etiqueta": "se distribuye",
+      "evidencia": "Desde la centrales eléctricas se transporta hasta los lugares que se consume por medio de tendidos eléctricos."
+    },
+    {
+      "origen": "C12",
+      "tipo": "localización",
+      "destino": "C13",
+      "etiqueta": "se transporta por",
+      "

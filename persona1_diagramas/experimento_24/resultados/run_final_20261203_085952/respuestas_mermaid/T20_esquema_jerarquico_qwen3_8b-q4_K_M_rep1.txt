@@ -1,0 +1,11 @@
+```mermaid
+mindmap
+  "Sistema nervioso"
+    "Unidad básica: neurona"
+    "Función: captar y procesar señales"
+    "Sistema nervioso central"
+      "incluye: encéfalo"
+      "incluye: médula espinal"
+      "protegido por: meninges"
+      "contiene: líquido cefalorraquídeo"
+```

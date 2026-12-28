@@ -1,0 +1,182 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "conectarse a una red informática",
+      "evidencia": "Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "red de área local inalámbrica",
+      "evidencia": "Wi-Fi es cualquier \"red de área local inalámbrica\" (WLAN) que siga la especificación 80-11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "especificación 802.11",
+      "evidencia": "Wi-Fi es cualquier \"red de área local inalámbrica\" (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "juego de palabras con hi-fi",
+      "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "sustituir al nombre IEEE 802.11b Direct Sequence Spread Spectrum",
+      "evidencia": "se inventó para sustituir al nombre \"IEEE 802.11b Direct Sequence Spread Spectrum\"."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "banda de radiofrecuencia de 2,4 GHz",
+      "evidencia": "Una de las bandas está en torno a los 2,4 GHz"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "banda de radiofrecuencia de 5 GHz",
+      "evidencia": "la otra en los 5 GHz"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "interferencias por dispositivos como hornos microondas",
+      "evidencia": "Los hornos microondas, los teléfonos DECT y otros dispositivos inalámbricos también utilizan la banda de 2,4 GHz, y a veces causan interferencias que ralentizan las transmisiones."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "menos interferencias en la banda de 5 GHz",
+      "evidencia": "La banda de 5 GHz tiene más frecuencias y normalmente menos interferencias"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "más normas para utilizar la banda de 5 GHz",
+      "evidencia": "La banda de 5 GHz tiene más frecuencias y normalmente menos interferencias, pero hay más normas para utilizarla."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "no puede utilizarse en exteriores en algunos lugares",
+      "evidencia": "En algunos lugares, la banda de 5 GHz no puede utilizarse en exteriores."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "dispositivos de distribución o de red",
+      "evidencia": "existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "enrutadores, puntos de acceso y repetidores",
+      "evidencia": "entre los que destacan los enrutadores, puntos de acceso y repetidores"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "dispositivos terminales",
+      "evidencia": "y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "tarjetas receptoras internas (PCI)",
+      "evidencia": "ya sean internas (tarjetas PCI) o externas (USB)"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "tarjetas receptoras externas (USB)",
+      "evidencia": "ya sean internas (tarjetas PCI) o externas (USB)"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "Wi-Fi no es peligroso",
+      "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C02",
+      "etiqueta": "utiliza",
+      "evidencia": "Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+    },
+    {
+      "origen": "C02",
+      "tipo": "producción",
+      "destino": "C03",
+      "etiqueta": "sigue",
+      "evidencia": "Wi-Fi es cualquier \"red de área local inalámbrica\" (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."
+    },
+    {
+      "origen": "C04",
+      "tipo": "asociación",
+      "destino": "C05",
+      "etiqueta": "es",
+      "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi, y se inventó para sustituir al nombre \"IEEE 802.11b Direct Sequence Spread Spectrum\"."
+    },
+    {
+      "origen": "C06",
+      "tipo": "localización",
+      "destino": "C08",
+      "etiqueta": "es utilizada por",
+      "evidencia": "Los hornos microondas, los teléfonos DECT y otros dispositivos inalámbricos también utilizan la banda de 2,4 GHz"
+    },
+    {
+      "origen": "C07",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "tiene",
+      "evidencia": "La banda de 5 GHz tiene más frecuencias y normalmente menos interferencias"
+    },
+    {
+      "origen": "C07",
+      "tipo": "condición",
+      "destino": "C11",
+      "etiqueta": "puede no utilizarse",
+      "evidencia": "En algunos lugares, la banda de 5 GHz no puede utilizarse en exteriores."
+    },
+    {
+      "origen": "C12",
+      "tipo": "composición",
+      "destino": "C13",
+      "etiqueta": "incluye",
+      "evidencia": "entre los que destacan los enrutadores, puntos de acceso y repetidores"
+    },
+    {
+      "origen": "C12",
+      "tipo": "composición",
+      "destino": "C14",
+      "etiqueta": "incluye",
+      "evidencia": "y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal"
+    },
+    {
+      "origen": "C14",
+      "tipo": "asociación",
+      "destino": "C15",
+      "etiqueta": "son",
+      "evidencia": "ya sean internas (tarjetas PCI) o externas (USB)"
+    },
+    {
+      "origen": "C14",
+      "tipo": "asociación",
+      "destino": "C16",
+      "etiqueta": "son",
+      "evidencia": "ya sean internas (tarjetas PCI) o externas (USB)"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C02",
+      "etiqueta": "permite",
+      "evidencia": "Se inventó para conectar ordenadores que están cerca unos de otros"
+    },
+    {
+      "origen": "C02",
+      "tipo": "uso",
+      "destino": "C01",
+      "etiqueta": "permite",
+      "evidencia": "Se inventó para conectar ordenadores que están cerca unos de otros"
+    },
+    {
+      "origen": "C17",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "afirma",
+      "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+mindmap
+Mezcla
+  Sustancia
+    Elemento químico
+    Compuesto
+  Líquido
+  Sólido
+  Gas
+  Heterogénea
+  Homogénea
+  Disolución
+  Suspensión
+  Aleación
+  Roca
+  Mineral
+  Amoníaco
+  Hidrógeno
+  Nitrógeno
+  Agua
+  Azúcar
+  Solución

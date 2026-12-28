@@ -1,0 +1,13 @@
+```mermaid
+graph TD
+    C01[Cuenca hidrográfica] --> C02[precipitaciones]
+    C01 --> C03[corriente fluvial]
+    C01 --> C04[límites de la cuenca]
+    C04 --> C01[encierran]
+    C01 --> C05[cuenca principal]
+    C05 --> C06[afluentes]
+    C05 --> C07[río principal]
+    C01 --> C08[salida al mar]
+    C01 --> C09[cuencas cerradas]
+    C09 --> C10[Valle de México]
+```

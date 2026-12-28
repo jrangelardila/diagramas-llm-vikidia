@@ -1,0 +1,23 @@
+```mermaid
+flowchart TD
+    C01["microorganismo"] -->|ser| C02["ser vivo"]
+    C01 -->|observar| C03["microscopio"]
+    C01 -->|ser| C04["unicelular"]
+    C01 -->|contener| C05["virus"]
+    C01 -->|contener| C06["bacteria"]
+    C01 -->|contener| C07["alga"]
+    C01 -->|contener| C08["hongo"]
+    C01 -->|causar| C09["enfermedad"]
+    C01 -->|fabricar| C10["queso"]
+    C01 -->|fabricar| C11["vino"]
+    C01 -->|fabricar| C12["pan"]
+    C01 -->|fabricar| C13["yogurt"]
+    C01 -->|producir| C14["antibiótico"]
+    C01 -->|producir| C15["penicilina"]
+    C01 -->|producir| C16["estreptomicina"]
+    C01 -->|descomponer| C17["materia orgánica"]
+    C01 -->|convertir| C18["sales minerales"]
+    C01 -->|alimentar| C19["planta"]
+    C01 -->|alimentar| C20["animal herbívoro"]
+    C01 -->|completar| C21["ciclo de la materia"]
+```

@@ -1,0 +1,26 @@
+```mermaid
+sequenceDiagram
+    participant Vasco de Gamma as "Vasco de Gamma"
+    participant Portugal as "Portugal"
+    participant Lisboa as "Lisboa"
+    participant India as "India"
+    participant Cabo de Buena Esperanza as "Cabo de Buena Esperanza"
+    participant Natal as "Natal"
+    participant Mozambique as "Mozambique"
+    participant Kenia as "Kenia"
+    participant Malindi as "Malindi"
+    participant Calicut as "Calicut"
+
+    note right of Vasco de Gamma: Nació en Sines, Portugal
+    Vasco de Gamma->>Portugal: Zarpó de Lisboa con cuatro barcos el 4 de julio de 1497
+    Portugal->>Lisboa: Zarpó de Lisboa con cuatro barcos el 4 de julio de 1497
+    Lisboa->>Cabo de Buena Esperanza: Atravesó el Cabo de Buena Esperanza
+    Cabo de Buena Esperanza->>Natal: Dio a la costa sudafricana el nombre de Natal
+    Natal->>Mozambique: Llegó a la actual Mozambique en enero
+    Mozambique->>Kenia: Continuó hacia el norte hasta Kenia
+    Kenia->>Malindi: Contrató a un piloto de la India en Malindi
+    Malindi->>Calicut: Llevó a los portugueses a la ciudad de Calicut el 20 de mayo de 1498
+    Calicut->>Vasco de Gamma: Estuvo en peligro debido a un conflicto con el gobernante de Calicut
+    Vasco de Gamma->>Portugal: Regresó a Portugal en septiembre de 1499
+    Portugal->>Calicut: Algunos de sus marineros portugueses se quedaron en Calicut
+```

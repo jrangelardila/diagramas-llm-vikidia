@@ -1,0 +1,131 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Hoja (botánica)",
+      "evidencia": "La hoja es un órgano de las plantas."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Lámina",
+      "evidencia": "La hoja consta usualmente de una lámina plana llamada limbo."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Pecíolo",
+      "evidencia": "La hoja tiene, en su base, de un corto tallito llamado pecíolo."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Estípulas",
+      "evidencia": "La hoja tiene, en su base, de un par de apéndices similares a hojas — llamados estípulas."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Limbo",
+      "evidencia": "El limbo tiene unas venas ramificadas, llamadas nervios."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Nervios",
+      "evidencia": "Las nervios suministran el agua necesaria para la fotosíntesis."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Fotosíntesis",
+      "evidencia": "La hoja se especializa en realizar la fotosíntesis."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Plantas de hoja perennes",
+      "evidencia": "Las plantas con hojas durante todo el año son llamadas plantas de hoja perennes."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Plantas de hoja caduca",
+      "evidencia": "Las que pierden sus hojas son llamadas de hoja caduca."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Cambio de color de las hojas",
+      "evidencia": "Antes de que las hojas vuelvan a crecer, las hojas cambian de color."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Regeneración de hojas",
+      "evidencia": "Las hojas vuelven a crecer en primavera."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C02",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es parte de",
+      "evidencia": "La lámina es parte de la hoja."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es parte de",
+      "evidencia": "El pecíolo es parte de la hoja."
+    },
+    {
+      "origen": "C04",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es parte de",
+      "evidencia": "Las estípulas son parte de la hoja."
+    },
+    {
+      "origen": "C05",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "contiene",
+      "evidencia": "El limbo contiene nervios."
+    },
+    {
+      "origen": "C05",
+      "tipo": "función",
+      "destino": "C06",
+      "etiqueta": "suministra",
+      "evidencia": "Las nervios suministran el agua necesaria para la fotosíntesis."
+    },
+    {
+      "origen": "C07",
+      "tipo": "función",
+      "destino": "C01",
+      "etiqueta": "realiza",
+      "evidencia": "La hoja realiza la fotosíntesis."
+    },
+    {
+      "origen": "C08",
+      "tipo": "clasificación",
+      "destino": "C01",
+      "etiqueta": "es tipo de",
+      "evidencia": "Las plantas de hoja perennes son un tipo de hoja."
+    },
+    {
+      "origen": "C09",
+      "tipo": "clasificación",
+      "destino": "C01",
+      "etiqueta": "es tipo de",
+      "evidencia": "Las plantas de hoja caduca son otro tipo de hoja."
+    },
+    {
+      "origen": "C10",
+      "tipo": "transición",
+      "destino": "C01",
+      "etiqueta": "precede",
+      "evidencia": "El cambio de color de las hojas precede la regeneración de las hojas."
+    },
+    {
+      "origen": "C11",
+      "tipo": "transición",
+      "destino": "C01",
+      "etiqueta": "sigue",
+      "evidencia": "La regeneración de las hojas sigue el cambio de color de las hojas."
+    }
+  ]
+}

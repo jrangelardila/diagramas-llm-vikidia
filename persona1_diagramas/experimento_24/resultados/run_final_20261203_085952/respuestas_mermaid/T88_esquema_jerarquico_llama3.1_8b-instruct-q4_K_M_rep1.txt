@@ -1,0 +1,26 @@
+```mermaid
+graph TD
+    C01[Central eléctrica] --> C02[Generador]
+    C02 --> C03[Turbina]
+    C03 --> C04[Energía mecánica]
+    C04 --> C05[Energía eléctrica]
+    C05 --> C06[Corriente eléctrica]
+    C01 --> C07[Tendidos eléctricos]
+    C07 --> C08[Torres de alta tensión]
+    C01 --> C09[Central hidroeléctrica]
+    C01 --> C10[Central eólica]
+    C01 --> C11[Central térmica]
+    C01 --> C12[Central nuclear]
+    C01 --> C13[Central solar térmica]
+    C01 --> C14[Central solar fotovoltaica]
+    C01 --> C15[Central geotermoeléctrica]
+    C09 --> C04
+    C10 --> C04
+    C11 --> C16[Energía química]
+    C11 --> C17[Vapor]
+    C12 --> C24[Energía nuclear]
+    C13 --> C21[Calor del sol]
+    C14 --> C20[Luz]
+    C15 --> C22[Calor del interior de la Tierra]
+    C11 --> C23[Combustible]
+```

@@ -1,0 +1,44 @@
+```mermaid
+graph TD
+    Impresora[Impresora]
+    Periférico[Periférico]
+    Impresión[Impresión]
+    Papel[Papel]
+    Tóner[Tóner]
+    Impresoras_láser[Impresoras láser]
+    Impresoras_inyección[Impresoras de inyección]
+    
+    Impresora --> Periférico
+    Periférico --> Tambor_de_impresión[Tambor de impresión]
+    Tambor_de_impresión --> Transferir[Transferir]
+    Transferir --> Medio_de_impresión[Medio de impresión]
+    Medio_de_impresión --> Unirse[Unirse]
+    Unirse --> Papel
+    Papel --> Imprimir[Imprimir]
+    Imprimir --> Impresión
+    Impresión --> Alta_calidad[Alta calidad]
+    Alta_calidad --> Impresoras_láser
+    Impresoras_láser --> Buena_velocidad_de_impresión[Buena velocidad de impresión]
+    Buena_velocidad_de_impresión --> Impresoras_láser
+    Impresoras_láser --> Bajo_costo_por_copia[Bajo costo por copia]
+    Bajo_costo_por_copia --> Impresoras_láser
+    Impresoras_láser --> Común[Común]
+    Común --> Impresoras_láser
+    Impresoras_láser --> Alto_coste_inicial[Alto coste inicial]
+    Alto_coste_inicial --> Impresoras_láser
+    Impresoras_láser --> Disponibles_en_color[Disponibles en color]
+    Disponibles_en_color --> Impresoras_láser
+    Impresoras_láser --> Disponibles_en_monocromo[Disponibles en monocromo]
+    Disponibles_en_monocromo --> Impresoras_láser
+    Impresoras_láser --> Tóner
+    Tóner --> Depositar[Depositar]
+    Depositar --> Papel
+    Papel --> Adherirse[Adherirse]
+    Adherirse --> Papel
+    Papel --> Fijarse[Fijarse]
+    Fijarse --> Papel
+    Impresoras_inyección --> Alta_calidad
+    Alta_calidad --> Impresoras_inyección
+    Impresoras_inyección --> Casi_silenciosa[Casi silenciosa]
+    Casi_silenciosa --> Impresoras_inyección
+```

@@ -1,0 +1,21 @@
+```mermaid
+mindmap
+  "Hoja (botánica)"
+    "funciones"
+      "fotosíntesis"
+      "intercambio de gases"
+    "propiedades"
+      "forma de las hojas"
+        "clasificación de hojas"
+      "tiempo"
+        "planta de hoja perenne"
+        "planta de hoja caduca"
+          "otoño"
+            "cambio de color de las hojas"
+          "primavera"
+    "composición"
+      "limbo"
+        "venas ramificadas"
+      "pecíolo"
+      "estípulas"
+```

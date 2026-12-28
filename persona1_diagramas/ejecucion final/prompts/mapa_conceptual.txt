@@ -1,0 +1,17 @@
+Genera un mapa conceptual educativo en Mermaid usando `flowchart TD` sobre el texto y la estructura extraída.
+
+Reglas de sintaxis obligatorias:
+- La primera línea debe ser `flowchart TD`.
+- Usa IDs ASCII cortos y únicos, como A, B, C. No pongas espacios, tildes ni signos en los IDs.
+- Define cada nodo como `A["Etiqueta del concepto"]`. Pon siempre la etiqueta entre comillas dobles dentro de los corchetes. Escapa las comillas internas o reformula la etiqueta para no necesitarlas.
+- Escribe cada relación en su propia línea con sintaxis `A -->|verbo breve| B`. El texto de relación va solo entre un par de barras verticales; no añadas dos puntos ni otra flecha al final.
+- Define los nodos por separado y después escribe las relaciones. No pegues varias instrucciones Mermaid en una sola línea.
+- No uses etiquetas de nodos sin cerrar, paréntesis fuera de comillas, corchetes sin pareja ni caracteres de flecha alternativos.
+- Conserva origen, destino y dirección de la estructura cuando la relación tenga dirección causal, temporal, productiva o de transformación. No inventes relaciones.
+- Devuelve únicamente código Mermaid, sin bloque Markdown, comentarios ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

@@ -1,0 +1,29 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Mezcla", "evidencia": "En química, una mezcla es una sustancia que se compone de dos o más sustancias más simples."},
+{"id": "C02", "etiqueta": "Elementos químicos", "evidencia": "Estas sustancias pueden ser elementos químicos."},
+{"id": "C03", "etiqueta": "Compuestos", "evidencia": "Estas sustancias pueden ser compuestos."},
+{"id": "C04", "etiqueta": "Líquidos", "evidencia": "Una mezcla puede estar formada por líquidos."},
+{"id": "C05", "etiqueta": "Sólidos", "evidencia": "Una mezcla puede estar formada por sólidos."},
+{"id": "C06", "etiqueta": "Gases", "evidencia": "Una mezcla puede estar formada por gases."},
+{"id": "C07", "etiqueta": "Heterogénea", "evidencia": "Una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea."},
+{"id": "C08", "etiqueta": "Homogénea", "evidencia": "Una mezcla donde los componentes no se pueden distinguir uno de otro se llama homogénea."},
+{"id": "C09", "etiqueta": "Disolución", "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución."},
+{"id": "C10", "etiqueta": "Suspensión", "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión."},
+{"id": "C11", "etiqueta": "Aleaciones", "evidencia": "Los sólidos también pueden ser mezclas. Las aleaciones son mezclas."},
+{"id": "C12", "etiqueta": "Rocas", "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "composición", "destino": "C02", "etiqueta": "consta de", "evidencia": "una mezcla es una sustancia que se compone de dos o más sustancias más simples."},
+{"origen": "C01", "tipo": "composición", "destino": "C03", "etiqueta": "consta de", "evidencia": "Estas sustancias pueden ser compuestos."},
+{"origen": "C01", "tipo": "etapa", "destino": "C04", "etiqueta": "puede estar formada por", "evidencia": "Una mezcla puede estar formada por líquidos."},
+{"origen": "C01", "tipo": "etapa", "destino": "C05", "etiqueta": "puede estar formada por", "evidencia": "Una mezcla puede estar formada por sólidos."},
+{"origen": "C01", "tipo": "etapa", "destino": "C06", "etiqueta": "puede estar formada por", "evidencia": "Una mezcla puede estar formada por gases."},
+{"origen": "C07", "tipo": "asociación", "destino": "C01", "etiqueta": "es", "evidencia": "Una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea."},
+{"origen": "C08", "tipo": "asociación", "destino": "C01", "etiqueta": "es", "evidencia": "Una mezcla donde los componentes no se pueden distinguir uno de otro se llama homogénea."},
+{"origen": "C09", "tipo": "producción", "destino": "C01", "etiqueta": "se forma", "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución."},
+{"origen": "C10", "tipo": "producción", "destino": "C01", "etiqueta": "se forma", "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión."},
+{"origen": "C11", "tipo": "composición", "destino": "C01", "etiqueta": "son", "evidencia": "Los sólidos también pueden ser mezclas. Las aleaciones son mezclas."},
+{"origen": "C12", "tipo": "composición", "destino": "C01", "etiqueta": "consta de", "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."}
+]
+}

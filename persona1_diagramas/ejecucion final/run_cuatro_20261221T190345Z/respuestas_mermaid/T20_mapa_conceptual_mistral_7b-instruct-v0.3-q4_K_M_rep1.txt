@@ -1,0 +1,20 @@
+ flowchart TD
+
+A["Sistema nervioso"]
+B["Neurona"]
+C["Sistema nervioso central"]
+D["Encéfalo"]
+E["Médula espinal"]
+F["Meninges"]
+G["Ventriculos"]
+H["Líquido cefalorraquídeo"]
+I["Sistema nervioso periférico"]
+
+A -->|composición| B
+A -->|composición| C
+C -->|composición| D
+C -->|composición| E
+A -->|localización| F
+C -->|propiedad| G
+G -->|propiedad| H
+A -->|composición| I

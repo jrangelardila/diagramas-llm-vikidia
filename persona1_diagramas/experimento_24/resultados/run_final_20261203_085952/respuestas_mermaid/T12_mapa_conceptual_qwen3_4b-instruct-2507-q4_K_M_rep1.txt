@@ -1,0 +1,20 @@
+```mermaid
+flowchart TD
+    C01["microorganismo"] -->|tiene| C02["tamaño ínfimo"]
+    C01["microorganismo"] -->|es| C03["unicelular"]
+    C01["microorganismo"] -->|tiene| C04["formas y tamaños múltiples"]
+    C05["virus"] -->|siguen| C06["bacterias"]
+    C06["bacterias"] -->|siguen| C07["algas"]
+    C07["algas"] -->|son| C08["hongos"]
+    C09["grupos de microorganismos"] -->|incluye| C05["virus"]
+    C09["grupos de microorganismos"] -->|incluye| C06["bacterias"]
+    C09["grupos de microorganismos"] -->|incluye| C08["hongos"]
+    C09["grupos de microorganismos"] -->|incluye| C10["microorganismos que causan enfermedades"]
+    C09["grupos de microorganismos"] -->|incluye| C11["microorganismos útiles"]
+    C10["microorganismos que causan enfermedades"] -->|causan| C12["producción de antibióticos"]
+    C11["microorganismos útiles"] -->|están implicados en| C12["producción de antibióticos"]
+    C11["microorganismos útiles"] -->|están implicados en| C13["descomposición de materia orgánica"]
+    C13["descomposición de materia orgánica"] -->|convierte| C14["conversión en sales minerales"]
+    C14["conversión en sales minerales"] -->|es| C15["alimento de plantas"]
+    C15["alimento de plantas"] -->|completa| C16["ciclo de la materia"]
+```

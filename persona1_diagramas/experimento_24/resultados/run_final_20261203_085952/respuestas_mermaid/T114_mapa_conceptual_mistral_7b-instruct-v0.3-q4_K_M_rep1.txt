@@ -1,0 +1,20 @@
+ ```mermaid
+flowchart LR
+    A[Polis] --> B[Ciudad]
+    B --> C[Pueblos y campos]
+    B --> D[Muralla]
+    B --> E[Moneda]
+    B --> F[Ejército]
+    B --> G[Gobierno y leyes]
+    B --> H[Parte baja]
+    B --> I[Parte alta]
+    I --> J[Ágora]
+    I --> K[Acrópolis]
+    K --> L[Partéon]
+    B --> M[Gobierno aristocrático]
+    M --> N[Revueltas sociales]
+    N --> O[Esclavizar a los ciudadanos]
+    N --> P[Miseria]
+    P --> Q[Emigrar]
+    B --> R[Hoplitas]
+```

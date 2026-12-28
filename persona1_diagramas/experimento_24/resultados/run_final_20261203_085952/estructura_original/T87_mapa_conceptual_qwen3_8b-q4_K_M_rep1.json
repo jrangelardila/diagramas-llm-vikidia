@@ -1,0 +1,155 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Ciclo biogeoquímico",
+      "evidencia": "Ciclo biogeoquímico es el proceso por el que los elementos químicos y algunos compuestos circulan entre los seres vivos y las partes no vivas de la Tierra"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Elementos químicos",
+      "evidencia": "Ciclo biogeoquímico es el proceso por el que los elementos químicos y algunos compuestos circulan entre los seres vivos y las partes no vivas de la Tierra"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Biosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Atmósfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Hidrosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Litosfera",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Procesos biológicos",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos biológicos, realizados por los seres vivos"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Procesos geológicos",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Procesos químicos",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Microorganismos",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Respiración",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Fotosíntesis",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Formación y erosión de las rocas",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente, mientras que otros, como la formación y erosión de las rocas, pueden tardar miles o millones de años"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "incluye",
+      "evidencia": "Ciclo biogeoquímico es el proceso por el que los elementos químicos y algunos compuestos circulan entre los seres vivos y las partes no vivas de la Tierra"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "conecta",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "conecta",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "conecta",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "conecta",
+      "evidencia": "Los ciclos conectan la biosfera con la atmósfera, la hidrosfera y la litosfera"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "incluye",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos biológicos, realizados por los seres vivos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "incluye",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos geológicos, relacionados con las rocas, el suelo y el movimiento del agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C09",
+      "etiqueta": "incluye",
+      "evidencia": "La palabra biogeoquímico hace referencia a los tres grandes tipos de procesos que intervienen: los procesos químicos, mediante los cuales las sustancias cambian de una forma a otra"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C10",
+      "etiqueta": "involucra",
+      "evidencia": "Los microorganismos tienen una función especialmente importante. Bacterias y otros microorganismos realizan muchas de las transformaciones químicas que permiten que elementos como el carbono, el nitrógeno y el azufre pasen de unas formas a otras"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C11",
+      "etiqueta": "tiene etapa",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C12",
+      "etiqueta": "tiene etapa",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C13",
+      "etiqueta": "tiene etapa",
+      "evidencia": "Los ciclos pueden tener diferentes velocidades. Algunos procesos, como la respiración o la fotosíntesis, pueden producir cambios rápidamente, mientras que otros, como la formación y erosión de las rocas, pueden tardar miles o millones de años"
+    }
+  ]
+}

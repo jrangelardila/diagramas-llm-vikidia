@@ -1,0 +1,34 @@
+```mermaid
+sequenceDiagram
+    participant VascoDeGama
+    participant Sines
+    participant CaboDeBuenaEsperanza
+    participant India
+    participant Lisboa
+    participant SudAfrica
+    participant Natal
+    participant Mozambique
+    participant Arabes
+    participant Kenia
+    participant Malindi
+    participant Calicut
+    participant GobernanteDeCalicut
+    participant Portugal
+    participant RedDeComercioIndico
+
+    VascoDeGama ->> Sines: nació en
+    VascoDeGama ->> CaboDeBuenaEsperanza: llegó a
+    VascoDeGama ->> India: fue a (tres veces en barco)
+    VascoDeGama ->> Lisboa: zarpó de (4 de julio de 1497)
+    VascoDeGama ->> SudAfrica: navegó más allá de
+    VascoDeGama ->> Natal: dijo que la costa se llamaba
+    VascoDeGama ->> Mozambique: llegó a (enero)
+    Mozambique ->> Arabes: estaba controlado por
+    VascoDeGama ->> Kenia: continuó hacia
+    VascoDeGama ->> Malindi: contrató a un piloto de la India
+    Malindi ->> Calicut: llevó a los portugueses a
+    VascoDeGama ->> GobernanteDeCalicut: estuvo en peligro debido a
+    VascoDeGama ->> Portugal: regresó a (septiembre de 1499)
+    Mozambique ->> RedDeComercioIndico: formaba parte de
+    VascoDeGama ->> PresenciaComercialMilitarPortuguesa: estableció
+```

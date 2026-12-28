@@ -1,0 +1,18 @@
+flowchart TD
+    C01["Arrecife de coral"] -->|formada por| C02["Corales vivos y muertos"]
+    C02 -->|producen| C04["Exoesqueleto de carbonato de calcio"]
+    C01 -->|predominan| C03["Corales pétreos"]
+    C01 -->|se forman en| C05["Áreas tropicales marinas"]
+    C01 -->|actúa como el hogar de| C06["Peces tropicales y otros animales"]
+    C01 -->|son una atracción turística importante debido a| C07["Atracción turística importante"]
+    C08["Malasia en Pulau Tioman"] -->|se encuentra en| C01
+    C09["Última glaciación"] -->|se formaron después de| C01
+    C10["Nivel del mar subiera"] -->|hizo que| C09
+    C11["Comunidades de arrecifes de coral"] -->|construyen| C01
+    C01 -->|se encuentran en| C12["Islas oceánicas de coral"]
+    C12 -->|son de origen| C12
+    C13["Ecosistemas frágiles"] -->|son| C01
+    C14["Agua tibia y bien iluminada por el sol"] -->|necesitan| C01
+    C14 -->|hace que a menudo se vean dañados por| C15["Sustancias contaminantes"]
+    C16["Suciedad"] -->|disminuye la luz solar e impide vivir a los corales| C14
+    C17["Contaminantes"] -->|pueden blanquear y matar a los corales| C01

@@ -1,0 +1,39 @@
+flowchart LR
+
+Subgraph Teclado
+    Teclado("Teclado")
+    Funciones("Bloque de funciones")
+    Alfanumerico("Bloque alfanumérico")
+    Especial("Bloque especial")
+    Numérico("Bloque numérico")
+
+    Teclado --> Funciones
+    Teclado --> Alfanumerico
+    Teclado --> Especial
+    Teclado --> Numérico
+
+    Funciones --> Alfanumerico
+    Funciones --> Especial
+    Numérico --> Numérico
+
+    Funciones --> "F1_F4"
+    Funciones --> "F5_F8"
+    Funciones --> "F9_F12"
+
+    Alfanumerico --> "Numeros"
+    Alfanumerico --> "Alfabeto"
+
+    Especial --> "ImpPant"
+    Especial --> "BloqDeDesplazamiento"
+    Especial --> "Pausa"
+    Especial --> "Inicio"
+    Especial --> "Fin"
+    Especial --> "Insertar"
+    Especial --> "Suprimir"
+    Especial --> "RePag"
+    Especial --> "AvPag"
+    Especial --> "FlechasDireccionales"
+
+    Numérico --> "Numeros"
+    Numérico --> "OperacionesBasicas"
+    Numérico --> "Intro"

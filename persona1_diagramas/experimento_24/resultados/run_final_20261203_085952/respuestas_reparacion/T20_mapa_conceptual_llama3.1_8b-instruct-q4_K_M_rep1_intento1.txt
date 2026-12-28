@@ -1,0 +1,11 @@
+```mermaid
+graph LR
+    C01["Sistema nervioso"] -->|constituye|> C02["Neuronas"]
+    C01 -->|constituye|> C03["Sistema nervioso central"]
+    C01 -->|constituye|> C04["Sistema nervioso periférico"]
+    C03 -->|constituye|> C05["Encéfalo"]
+    C03 -->|constituye|> C06["Médula espinal"]
+    C03 -->|está protegido por|> C07["Meninges"]
+    C03 -->|contiene|> C08["Ventrículos"]
+    C03 -->|contiene|> C09["Líquido cefalorraquídeo"]
+```

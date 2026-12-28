@@ -1,0 +1,15 @@
+flowchart TD
+    C01["corazón"] -->|composición| C04["cavidades"];
+    C01 -->|incluye| C05["arterias"];
+    C01 -->|incluye| C06["venas"];
+    C01 -->|incluye| C07["válvulas"];
+    C01 -->|incluye| C08["capas protectoras"];
+    C09["tabique"] -->|impide| C09;
+    C10["flujo sanguíneo"] -->|debe recorrer| C11["circuito general"];
+    C11 -->|se envía| C12["circuito pulmonar"];
+    C12 -->|es conducida| C12;
+    C01 -->|se contrae| C13["sístole"];
+    C01 -->|se dilata| C14["diástole"];
+    C13 -->|son fundamentales| C15["ciclo cardíaco o latido"];
+    C15 -->|denominado| C15;
+    C16["frecuencia cardíaca"] -->|varía entre| C16;

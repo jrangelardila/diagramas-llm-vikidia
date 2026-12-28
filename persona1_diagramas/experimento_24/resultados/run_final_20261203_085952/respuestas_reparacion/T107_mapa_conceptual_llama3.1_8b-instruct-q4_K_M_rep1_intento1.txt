@@ -1,0 +1,19 @@
+graph LR
+    C01[Guerra de Troya] --> C06[Paris] : comenzó
+    C06 --> C07[Afrodita] : prometió
+    C07 --> C08[Helena] : entregó
+    C08 --> C09[Menelao] : esposa
+    C09 --> C08 : esposa
+    C01 --> C13[Odiseo] : ideada
+    C13 --> C01 : ideada
+    C01 --> C15[Troya] : destruidas
+    C15 --> C16[Griegos] : destrucción
+    C16 --> C15 : destrucción
+    C02[Troya] --> C17[Hisarlik] : situada
+    C03[Ilíada y Odisea] --> C01 : conoce
+    C04[Homero] --> C03 : atribuidos
+    C05[Heinrich Schliemann] --> C15 : descubrir
+    C10[Aquiles] --> C01 : destacaron
+    C11[Héctor] --> C01 : destacaron
+    C12[Paris] --> C01 : destacaron
+    C14[Ítaca] --> C13 : reinó

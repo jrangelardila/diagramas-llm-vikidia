@@ -1,0 +1,8 @@
+```mermaid
+mindmap
+  "Cuenca hidrográfica"
+    "tiene": "divisoria de aguas"
+    "se divide": "cuenca principal"
+    "tiene": "cuenca cerrada"
+      "ejemplo de": "valle de México"
+```

@@ -1,0 +1,28 @@
+flowchart TD
+    C02["Centrales eléctricas"] -->|producen| C03["Corriente eléctrica"]
+    C03 -->|gracias a| C04["Generador"]
+    C04 -->|produce| C03
+    C04 -->|emplean| C05["Turbinas"]
+    C05 -->|aprovechando la energía mecánica del| C06["Agua corriente"]
+    C02 -->|se transporta hasta| C15["Tendidos eléctricos"]
+    C16["Cables"] -->|suelen estar sujetos a| C17["Torres de alta tensión"]
+    C02 -->|asociación| C15
+
+    %% Centrales específicas
+    C02 -->|utilizan energía mecánica del agua| C06
+    C02 -->|emplean energía mecánica del viento| C07["Viento"]
+    C02 -->|aprovechan energía química (combustible)| C08["Combustible"]
+    C08 -->|producen| C09["Vapor"]
+    C02 -->|aprovechan calor nuclear| C10["Energía nuclear"]
+    C10 -->|producen vapor del agua que hace girar la turbina| C05
+    C02 -->|emplean calor del sol| C11["Calor del sol"]
+    C11 -->|producen vapor de agua| C05
+    C02 -->|aprovechan calor del interior de la Tierra| C13["Calor del interior de la Tierra"]
+    C13 -->|generar electricidad| C02
+    C02 -->|placas producen corriente eléctrica con luz| C12["Luz"]
+    C12 -->|producen corriente eléctrica| C14["Corriente eléctrica"]
+
+    %% Definiciones y conexiones finales
+    C01["Electricidad y energía eléctrica"] --> C02
+    C03 --> C01
+    C14 --> C03

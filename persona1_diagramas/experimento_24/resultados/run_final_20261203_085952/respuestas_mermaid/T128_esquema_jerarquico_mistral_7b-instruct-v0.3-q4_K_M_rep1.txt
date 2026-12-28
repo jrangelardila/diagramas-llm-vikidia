@@ -1,0 +1,14 @@
+ ```
+mindmap
+  root("Impresora")
+  subroot("Periférico de ordenador")
+    child("Cable")
+    child("Impresora de red")
+  subroot("Funcionamiento")
+    child("Tóner")
+  subroot("Tipos")
+    child("Impresora láser")
+    child("Impresora de tinta")
+```
+
+Este esquema jerárquico educativo en Mermaid representa las relaciones jerárquicas extraídas del texto proporcionado. Cada nodo representa un concepto y está etiquetado con su nombre. Las relaciones entre los nodos se han clasificado como "clasificación" o "composición".

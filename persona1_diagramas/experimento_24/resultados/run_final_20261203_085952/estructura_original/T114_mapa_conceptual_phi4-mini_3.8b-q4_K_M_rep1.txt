@@ -1,0 +1,79 @@
+{
+  "conceptos":[{
+    "id":"C01",
+    "etiqueta":"Polis",
+    "evidencia":"Una polis era una ciudad-Estado de la antigua Grecia."
+  },{
+    "id":"C02",
+    "etiqueta":"Ciudad-Estado",
+    "evidencia":"una polis era una ciudad-Estado de la antigua Grecia."
+  },{
+    "id":"C03",
+    "etiqueta":"Griego",
+    "evidencia":"el mundo griego se organizaba en pequeñas ciudades-Estados: las polis."
+  },{
+    "id":"C04",
+    "etiqueta":"Ciudad",
+    "evidence":"La polis incluía la ciudad propiamente dicha, una serie de pueblos y campos de alrededor y la muralla que la protegía."
+  },{
+    "id":"C05",
+    "etiqueta":"Moneda",
+    "evidencia":"tiene su propia moneda."
+  },{
+    "id":"C06",
+    "etiqueta":"Ejército",
+    "evidencia":"tiene su propio ejército."
+  },{
+    "id":"C07",
+    "etiqueta":"Gobierno",
+    "evidencia":"tiene su propio gobierno."
+  },{
+    "id":"C08",
+    "etiqueta":"Leyes",
+    "evidencia":"tiene su propia leyes."
+  },{
+    "id":"C09",
+    "etiqueta":"Ágora",
+    "evidencia":"se situaban alrededor de una gran plaza (ágora), que era el centro de la vida de la polis."
+  },{
+    "id":"C010",
+    "etiqueta":"Acrópolis",
+    "evidencia":"se situaban los principales edificios religiosos en la parte alta o acrópolis."
+  },{
+    "id":"C011",
+    "etiqueta":"Parteón",
+    "evidencia":"por ejemplo, en la acrópolis de Atenas, se sitúa el famoso Parteón, dedicado a la Diosa Atenea."
+  },{
+    "id":"C012",
+    "etiqueta":"Aristocracia",
+    "evidencia":"Al principio, todas las polis fueron aristocráticas, es decir, existía un gobierno oligárquico compuesto por la élite."
+  },{
+    "id":"C013",
+    "etiqueta":"Oligarca",
+    "evidencia":"Ellos eran los que gobernaban la ciudad y su autoridad era incontestable."
+  },{
+    "id":"C014",
+    "etiqueta":"Revuelta social",
+    "evidencia":"Se produjeron graves revueltas sociales en algunas polis contra el poder de los aristócratas."
+  },{
+    "id":"C015",
+    "etiqueta":"Esclavitud",
+    "evidencia":"especialmente por la costumbre de esclavizar a los ciudadanos que no podían pagar sus deudas."
+  },{
+    "id":"C016",
+    "etiqueta":"Campesinos",
+    "evidencia":"muchos campesinos, la posibilidad de ser esclavizados por deudas y la falta de tierras, obligó a muchos ciudadanos, entre los siglos VIII a VI a.C a emigrar a diferentes lugares de las costa mediterráneas y del mar Negro."
+  },{
+    "id":"C017",
+    "etiqueta":"Emigrar",
+    "evidencia":"a emigrar a diferentes lugares de las costa mediterráneas y del mar Negro."
+  },{
+    "id":"C018",
+    "etiqueta":"Atenas",
+    "evidencia":"En Atenas, el desarrollo de la economía, la agricultura, la artesanía y el comerció, permitió a muchos ciudadanos a disponer del dinero suficiente para poder comprar su propio equipo militar y participar en la defensa de la ciudad (hoplitas)."
+  },{
+    "id":"C019",
+    "etiqueta":"Participar en el gobierno",
+    "evidencia":"Exigieron participar en el gobierno."
+  }]
+}

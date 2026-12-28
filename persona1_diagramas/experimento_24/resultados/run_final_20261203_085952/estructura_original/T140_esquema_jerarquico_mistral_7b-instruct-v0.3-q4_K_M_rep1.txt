@@ -1,0 +1,22 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Teclado", "evidencia": "El teclado es un periférico de entrada que utiliza una disposición de botones o teclas, para que actúen como palancas mecánicas o interruptores electrónicos que envían información a la computadora."},
+{"id": "C02", "etiqueta": "Bloque de funciones", "evidencia": "Va desde la tecla F1 a F12, en tres bloques de cuatro: de F1 a F4, de F5 a F8 y de F9 a F12."},
+{"id": "C03", "etiqueta": "Bloque alfanumérico", "evidencia": "Está ubicado en la parte inferior del bloque de funciones, contiene los números arábigos del 1 al 0 y el alfabeto organizado como en una máquina de escribir."},
+{"id": "C04", "etiqueta": "Bloque especial", "evidencia": "Está ubicado a la derecha del bloque alfanumérico, contiene algunas teclas especiales como Imp Pant, Bloq de desplazamiento, pausa, inicio, fin, insertar, suprimir, RePag, AvPag, y las flechas direccionales."},
+{"id": "C05", "etiqueta": "Bloque numérico", "evidencia": "Está ubicado a la derecha del bloque especial, se activa al presionar la tecla Bloq Num, contiene los números arábigos organizados como en una calculadora."}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "composición", "destino": "C02", "etiqueta": "contiene", "evidencia": "El teclado tiene entre 99 y 127 teclas aproximadamente, y está dividido en cuatro bloques:"},
+{"origen": "C01", "tipo": "composición", "destino": "C03", "etiqueta": "contiene", "evidencia": "El teclado tiene entre 99 y 127 teclas aproximadamente, y está dividido en cuatro bloques:"},
+{"origen": "C01", "tipo": "composición", "destino": "C04", "etiqueta": "contiene", "evidencia": "El teclado tiene entre 99 y 127 teclas aproximadamente, y está dividido en cuatro bloques:"},
+{"origen": "C01", "tipo": "composición", "destino": "C05", "etiqueta": "contiene", "evidencia": "El teclado tiene entre 99 y 127 teclas aproximadamente, y está dividido en cuatro bloques:"},
+{"origen": "C02", "tipo": "etapa", "destino": "C03", "etiqueta": "se encuentra debajo", "evidencia": "Bloque alfanumérico: Está ubicado en la parte inferior del bloque de funciones,"},
+{"origen": "C02", "tipo": "etapa", "destino": "C04", "etiqueta": "se encuentra a la derecha", "evidencia": "Bloque especial: Está ubicado a la derecha del bloque alfanumérico,"},
+{"origen": "C02", "tipo": "etapa", "destino": "C05", "etiqueta": "se activa", "evidencia": "Bloque numérico: Está ubicado a la derecha del bloque especial, se activa al presionar la tecla Bloq Num,"},
+{"origen": "C03", "tipo": "asociación", "destino": "C01", "etiqueta": "es parte de", "evidencia": "El teclado es un periférico de entrada que utiliza una disposición de botones o teclas,"},
+{"origen": "C04", "tipo": "asociación", "destino": "C01", "etiqueta": "es parte de", "evidencia": "El teclado es un periférico de entrada que utiliza una disposición de botones o teclas,"},
+{"origen": "C05", "tipo": "asociación", "destino": "C01", "etiqueta": "es parte de", "evidencia": "El teclado es un periférico de entrada que utiliza una disposición de botones o teclas,"},
+{"origen": "C04", "tipo": "otro", "destino": "C06", "etiqueta": "permite", "evidencia": "Bloque especial: Está ubicado a la derecha del bloque alfanumérico, contiene algunas teclas especiales como Imp Pant, Bloq de desplazamiento, pausa, inicio, fin, insertar, suprimir, RePag, AvPag, y las flechas direccionales que permiten mover el punto de inserción en las cuatro direcciones."}
+]
+}

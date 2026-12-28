@@ -1,0 +1,27 @@
+flowchart TD
+    C01["Frigorífico"] -->|conservar| C15["Alimentos"]
+    C01 -->|conservar| C16["Bebidas"]
+    C01 -->|extraer| C09["Calor"]
+    C01 -->|expulsar| C09
+    C02["Termodinámica"] -->|basado en| C01
+    C03["Circuito cerrado"] -->|forma parte de| C04["Compresor"]
+    C03 -->|forma parte de| C05["Condensador"]
+    C03 -->|forma parte de| C06["Dispositivo de expansión"]
+    C03 -->|forma parte de| C07["Evaporador"]
+    C03 -->|forma parte de| C08["Refrigerante"]
+    C04 -->|aumentar| C09
+    C05 -->|liberar| C09
+    C06 -->|disminuir| C09
+    C07 -->|absorber| C09
+    C08 -->|aumentar| C09
+    C09 -->|en| C10["Temperatura"]
+    C09 -->|en| C11["Aparato"]
+    C09 -->|en| C13["Ambiente"]
+    C10 -->|entre| C01
+    C11 -->|porque| C01
+    C12 -->|según| C01
+    C13 -->|en| C01
+    C14 -->|en| C01
+    C14 -->|del| C09
+    C15 -->|a| C01
+    C16 -->|a| C01

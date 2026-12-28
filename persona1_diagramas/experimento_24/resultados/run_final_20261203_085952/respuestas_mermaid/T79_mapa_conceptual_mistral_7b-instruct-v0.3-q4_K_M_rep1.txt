@@ -1,0 +1,48 @@
+ El mapa conceptual educativo en Mermaid basado en el texto proporcionado es el siguiente:
+
+```mermaid
+flowchart LR
+
+Subgraph Hoja
+    Hoja(Hoja)
+    Fotosíntesis(Fotosíntesis)
+    Intercambio(Intercambio de gases)
+End
+
+Subgraph Clasificación
+    Clasificación(Clasificación de hojas)
+    Perenne(Plantas de hoja perenne)
+    Caduca(Plantas de hoja caduca)
+End
+
+Subgraph Árboles y arbustos
+    Árboles(Árboles y arbustos de hoja caduca)
+    Otoño(Otoño)
+    Cambio(Cambio de color)
+End
+
+Subgraph Partes de la hoja
+    Limbo(Limbo)
+    Pecíolo(Pecíolo)
+    Estípulas(Estípulas)
+End
+
+Subgraph Venas
+    Nervios(Nervios)
+End
+
+Hoja --> Fotosíntesis
+Hoja --> Intercambio
+Clasificación --> Hoja
+Perenne --> Hoja
+Caduca --> Hoja
+Árboles --> Caduca
+Árboles --> Otoño
+Árboles --> Cambio
+Limbo --> Hoja
+Pecíolo --> Limbo
+Estípulas --> Hoja
+Nervios --> Limbo
+```
+
+Este diagrama muestra las relaciones entre los conceptos extraídos del texto, incluyendo las propiedades, composición, condiciones y otros tipos de relaciones.

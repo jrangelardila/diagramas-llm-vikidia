@@ -1,0 +1,17 @@
+```mermaid
+flowchart TD
+    C01["Refracción"] -->|provocado por| C02["Onda"]
+    C02["Onda"] -->|pasa de un medio transparente a otro| C03["Medio transparente"]
+    C03["Medio transparente"] -->|cambia de velocidad| C04["Velocidad de la onda"]
+    C05["Luz"] -->|ejemplo de refracción| C06["Pajita"]
+    C07["Vaso de agua"] -->|medio transparente| C03["Medio transparente"]
+    C08["Lentes"] -->|funcionan por refracción| C01["Refracción"]
+    C09["Prisma"] -->|divide en colores del arco iris| C01["Refracción"]
+    C10["Colores del arco iris"] -->|longitudes de onda curvan más| C05["Luz"]
+    C11["Normal"] -->|rayo de luz se dobla hacia la normal| C05["Luz"]
+    C12["Índice de refracción"] -->|menos denso| C05["Luz"]
+    C13["Ángulo"] -->|ángulo de entrada y salida| C05["Luz"]
+    C14["Superficie"] -->|aire y agua| C03["Medio transparente"]
+    C15["Densidad"] -->|cambio de densidad del medio| C03["Medio transparente"]
+    C16["Curvatura"] -->|curvatura de los rayos de luz| C05["Luz"]
+```

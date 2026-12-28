@@ -1,0 +1,189 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Microorganismo",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Virus",
+      "evidencia": "En su mayoría son unicelulares y tienen múltiples formas y tamaños y aunque todos son muy pequeños. Al compararlos entre ellos se ve que los virus son los más pequeños."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Bacterias",
+      "evidencia": "Les siguen las bacterias, siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Algas",
+      "evidencia": "Algunas más grandes."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Hongos",
+      "evidencia": "Algunas más grandes."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Protozoos",
+      "evidencia": "Los cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Microbios",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Beneficios",
+      "evidencia": "Los que están implicados en la fabricación del queso, del vino, del pan o del yogurt o en la producción de antibióticos como la penicilina o la estreptomicina utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Implicaciones Neutras",
+      "evidencia": "La inmensa mayoría de los microbios no son en absoluto perjudiciales."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Importancia Ecológica",
+      "evidencia": "Bastantes son muy importantes en la Tierra al descomponer la materia orgánica del suelo y convertirla en sales minerales que serán el alimento de las plantas para producir el alimento de los animales herbívoros completando el ciclo de la materia."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C09",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C10",
+      "etiqueta": "contiene",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C02",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "En su mayoría son unicelulares y tienen múltiples formas y tamaños y aunque todos son muy pequeños."
+    },
+    {
+      "origen": "C03",
+      "tipo": "clasificación",
+      "destino": "C03",
+      "etiqueta": "es",
+      "evidencia": "Les siguen las bacterias, siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C04",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "es",
+      "evidencia": "Algunas más grandes."
+    },
+    {
+      "origen": "C05",
+      "tipo": "clasificación",
+      "destino": "C05",
+      "etiqueta": "es",
+      "evidencia": "Algunas más grandes."
+    },
+    {
+      "origen": "C06",
+      "tipo": "clasificación",
+      "destino": "C06",
+      "etiqueta": "es",
+      "evidencia": "Algunas más grandes."
+    },
+    {
+      "origen": "C07",
+      "tipo": "clasificación",
+      "destino": "C07",
+      "etiqueta": "es",
+      "evidencia": "Los cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas."
+    },
+    {
+      "origen": "C08",
+      "tipo": "uso",
+      "destino": "C08",
+      "etiqueta": "utilizados",
+      "evidencia": "Los que están implicados en la fabricación del queso, del vino, del pan o del yogurt o en la producción de antibióticos como la penicilina o la estreptomicina utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "origen": "C09",
+      "tipo": "condición",
+      "destino": "C09",
+      "etiqueta": "no son",
+      "evidencia": "La inmensa mayoría de los microbios no son en absoluto perjudiciales."
+    },
+    {
+      "origen": "C10",
+      "tipo": "uso",
+      "destino": "C10",
+      "etiqueta": "convertir",
+      "evidencia": "Bastantes son muy importantes en la Tierra al descomponer la materia orgánica del suelo y convertirla en sales minerales que serán el alimento de las plantas para producir el alimento de los animales herbívoros completando el ciclo de la materia."
+    }
+  ]
+}

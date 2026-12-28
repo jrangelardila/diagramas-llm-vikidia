@@ -1,0 +1,205 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "microorganismo",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "tamaño ínfimo",
+      "evidencia": "solo se puede ver con el microscopio a causa de su ínfimo tamaño"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "unicelular",
+      "evidencia": "En su mayoría son unicelulares"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "formas y tamaños múltiples",
+      "evidencia": "tienen múltiples formas y tamaños"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "virus",
+      "evidencia": "los virus son los más pequeños"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "bacterias",
+      "evidencia": "les siguen las bacterias"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "algas",
+      "evidencia": "siendo las algas y los hongos algo más grandes"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "hongos",
+      "evidencia": "siendo las algas y los hongos algo más grandes"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "grupos de microorganismos",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "microorganismos que causan enfermedades",
+      "evidencia": "Hay microorganismos que causan enfermedades"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "microorganismos útiles",
+      "evidencia": "otros que son útiles al hombre como los que están implicados en la fabricación del queso, del vino, del pan o del yogurt"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "producción de antibióticos",
+      "evidencia": "en la producción de antibióticos como la penicilina o la estreptomicina"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "descomposición de materia orgánica",
+      "evidencia": "la inmensa mayoría de los microbios no son en absoluto perjudiciales y bastantes son muy importantes en la Tierra al descomponer la materia orgánica del suelo"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "conversión en sales minerales",
+      "evidencia": "convertirla en sales minerales que serán el alimento de las plantas"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "alimento de plantas",
+      "evidencia": "que serán el alimento de las plantas para producir el alimento de los animales herbívoros"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "ciclo de la materia",
+      "evidencia": "completando el ciclo de la materia"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C02",
+      "etiqueta": "tiene",
+      "evidencia": "a causa de su ínfimo tamaño"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C03",
+      "etiqueta": "es",
+      "evidencia": "En su mayoría son unicelulares"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C04",
+      "etiqueta": "tiene",
+      "evidencia": "tienen múltiples formas y tamaños"
+    },
+    {
+      "origen": "C05",
+      "tipo": "orden temporal",
+      "destino": "C06",
+      "etiqueta": "siguen",
+      "evidencia": "los virus son los más pequeños y les siguen las bacterias"
+    },
+    {
+      "origen": "C06",
+      "tipo": "orden temporal",
+      "destino": "C07",
+      "etiqueta": "siguen",
+      "evidencia": "les siguen las bacterias, siendo las algas y los hongos algo más grandes"
+    },
+    {
+      "origen": "C07",
+      "tipo": "orden temporal",
+      "destino": "C08",
+      "etiqueta": "son",
+      "evidencia": "siendo las algas y los hongos algo más grandes"
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "incluye",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "incluye",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "incluye",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C10",
+      "etiqueta": "incluye",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C11",
+      "etiqueta": "incluye",
+      "evidencia": "Existen cinco grupos de seres considerados microorganismos: los virus, las bacterias, los protozoos, los hongos y las algas"
+    },
+    {
+      "origen": "C10",
+      "tipo": "causa",
+      "destino": "C12",
+      "etiqueta": "causan",
+      "evidencia": "Hay microorganismos que causan enfermedades"
+    },
+    {
+      "origen": "C11",
+      "tipo": "uso",
+      "destino": "C12",
+      "etiqueta": "están implicados en",
+      "evidencia": "como los que están implicados en la fabricación del queso, del vino, del pan o del yogurt"
+    },
+    {
+      "origen": "C11",
+      "tipo": "producción",
+      "destino": "C12",
+      "etiqueta": "están implicados en",
+      "evidencia": "en la producción de antibióticos como la penicilina o la estreptomicina"
+    },
+    {
+      "origen": "C13",
+      "tipo": "transformación",
+      "destino": "C14",
+      "etiqueta": "convierte",
+      "evidencia": "al descomponer la materia orgánica del suelo y convertirla en sales minerales"
+    },
+    {
+      "origen": "C14",
+      "tipo": "uso",
+      "destino": "C15",
+      "etiqueta": "es",
+      "evidencia": "que serán el alimento de las plantas para producir el alimento de los animales herbívoros"
+    },
+    {
+      "origen": "C15",
+      "tipo": "etapa",
+      "destino": "C16",
+      "etiqueta": "completa",
+      "evidencia": "completando el ciclo de la materia"
+    }
+  ]
+}

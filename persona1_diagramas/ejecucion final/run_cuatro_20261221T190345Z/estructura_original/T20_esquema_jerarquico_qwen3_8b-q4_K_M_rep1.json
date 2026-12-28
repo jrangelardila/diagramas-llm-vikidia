@@ -1,0 +1,126 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Sistema nervioso",
+      "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Neuronas",
+      "evidencia": "Su principal función es la de captar y procesar rápidamente las señales ejerciendo control y coordinación sobre los demás órganos."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Señales químicas y eléctricas",
+      "evidencia": "Las neuronas son células especializadas cuya función es coordinar las acciones de los animales por medio de señales químicas y eléctricas."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Sistema nervioso central",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Encéfalo",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Médula espinal",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Meninges",
+      "evidencia": "El sistema nervioso central está protegido por tres membranas, las meninges."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Ventrículos",
+      "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos."
+    },
+    {
+      "id": "C09",
+      "etquierda": "Líquido cefalorraquídeo",
+      "evidencia": "por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Sistema nervioso periférico",
+      "evidencia": "se pueden agrupar estos órganos, según su ubicación, en dos partes: sistema nervioso central y sistema nervioso periférico."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "unidad básica",
+      "evidencia": "unidad básica son las neuronas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "función",
+      "destino": "C02",
+      "etiqueta": "función",
+      "evidencia": "captar y procesar rápidamente las señales ejerciendo control y coordinación sobre los demás órganos."
+    },
+    {
+      "origen": "C01",
+      "tipo": "función",
+      "destino": "C03",
+      "etiqueta": "señales",
+      "evidencia": "coordinar las acciones de los animales por medio de señales químicas y eléctricas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "parte",
+      "evidencia": "se pueden agrupar estos órganos, según su ubicación, en dos partes: sistema nervioso central y sistema nervioso periférico."
+    },
+    {
+      "origen": "C04",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "parte",
+      "evidencia": "formado por el encéfalo y la médula espinal."
+    },
+    {
+      "origen": "C04",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "parte",
+      "evidencia": "formado por el encéfalo y la médula espinal."
+    },
+    {
+      "origen": "C04",
+      "tipo": "propiedad",
+      "destino": "C07",
+      "etiqueta": "protección",
+      "evidencia": "protegido por tres membranas, las meninges."
+    },
+    {
+      "origen": "C04",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "estructura",
+      "evidencia": "en su interior existe un sistema de cavidades conocidas como ventrículos."
+    },
+    {
+      "origen": "C08",
+      "tipo": "contenido",
+      "destino": "C09",
+      "etiqueta": "circulación",
+      "evidencia": "por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C10",
+      "etiqueta": "parte",
+      "evidencia": "se pueden agrupar estos órganos, según su ubicación, en dos partes: sistema nervioso central y sistema nervioso periférico."
+    }
+  ]
+}

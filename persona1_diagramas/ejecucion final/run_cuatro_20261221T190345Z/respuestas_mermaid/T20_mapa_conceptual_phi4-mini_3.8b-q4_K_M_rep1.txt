@@ -1,0 +1,13 @@
+flowchart TD
+C01["Sistema nervioso"] -->|composición| C02["Neuronas"]
+C01["Sistema nervioso"] -->|propósito| C03["Captar y procesar señales"]
+C01["Sistema nervioso"] -->|propósito| C04["Control y coordinación"]
+C01["Sistema nervioso"] -->|propósito| C05["Interacción con el medio ambiente"]
+C01["Sistema nervioso"] -->|comparación| C06["Más rápido que vegetales, hongos, mohos o algas"]
+C07["Neuronas"] -->|composición| C01["Sistema nervioso"]
+C07["Neuronas"] -->|función| C03["Captar y procesar señales"]
+C07["Neuronas"] -->|acción| C04["Control y coordinación"]
+C11["Sistema nervioso central"] -->|composición| C01["Sistema nervioso"]
+C11["Sistema nervioso central"] -->|protección| C12["Meninges"]
+C11["Sistema nervioso central"] -->|composición| C13["Ventrículos"]
+C13["Ventrículos"] -->|contienen| C14["Líquido cefalorraquídeo"]

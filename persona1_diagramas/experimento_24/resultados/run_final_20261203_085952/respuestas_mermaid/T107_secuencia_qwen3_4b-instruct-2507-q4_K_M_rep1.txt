@@ -1,0 +1,54 @@
+```mermaid
+sequenceDiagram
+    participant GuerraDeTroya
+    participant SigloXIIIoXII
+    participant Ilíada
+    participant Odisea
+    participant Troya
+    participant Hisarlik
+    participant Turquía
+    participant EstrechoDeDardanelos
+    participant Comercio
+    participant PosicionEstrategica
+    participant HeinrichSchliemann
+    participant Paris
+    participant Afrodita
+    participant Helena
+    participant Menelao
+    participant DiezAños
+    participant Aquiles
+    participant Héctor
+    participant CaballoDeMadera
+    participant Odiseo
+    participant DestruccionViolenta
+    participant GuerraContraGriegos
+
+    GuerraDeTroya -> SigloXIIIoXII: ocurrió posiblemente hacia el siglo XIII o XII a. C.
+    GuerraDeTroya -> Ilíada: se conoce principalmente a través de la Ilíada
+    GuerraDeTroya -> Odisea: se conoce principalmente a través de la Odisea
+    Troya -> Hisarlik: estaba situada en Hisarlik
+    Troya -> Turquía: estaba situada en la actual Turquía
+    Troya -> EstrechoDeDardanelos: estaba cerca del estrecho de los Dardanelos
+    Troya -> Comercio: era importante por su comercio
+    Troya -> PosicionEstrategica: era importante por su posición estratégica
+    Troya -> PosicionEstrategica: se construyeron diferentes ciudades unas sobre otras
+    HeinrichSchliemann -> Excavaciones: comenzó las excavaciones
+    Paris -> Afrodita: entregó una manzana de oro
+    Afrodita -> Helena: prometió el amor de la mujer más bella del mundo
+    Paris -> Helena: se llevó a Helena a Troya
+    Menelao -> GuerraDeTroya: declaró la guerra para recuperarla
+    GuerraDeTroya -> DiezAños: duró diez años
+    Aquiles -> GuerraDeTroya: fue uno de los principales héroes
+    Héctor -> GuerraDeTroya: fue uno de los principales héroes
+    Paris -> GuerraDeTroya: fue uno de los principales héroes
+    CaballoDeMadera -> Odiseo: fue ideada por Odiseo
+    Odiseo -> CaballoDeMadera: ideó el caballo de madera
+    CaballoDeMadera -> Troya: los troyanos lo introdujeron en la ciudad
+    Troya -> CaballoDeMadera: creyeron que era un regalo
+    CaballoDeMadera -> Noche: durante la noche, los soldados salieron
+    CaballoDeMadera -> Puertas: abrieron las puertas
+    Puertas -> EjercitoGriego: permitieron la entrada del ejército griego
+    EjercitoGriego -> Troya: conquistó Troya
+    DestruccionViolenta -> GuerraDeTroya: algunas ciudades fueron destruidas violentamente
+    GuerraContraGriegos -> DestruccionViolenta: no hay pruebas definitivas de que fuera causada por una guerra contra los griegos
+```

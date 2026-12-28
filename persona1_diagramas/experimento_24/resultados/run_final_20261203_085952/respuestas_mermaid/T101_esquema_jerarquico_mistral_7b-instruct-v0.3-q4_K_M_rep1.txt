@@ -1,0 +1,24 @@
+ El siguiente esquema jerárquico educativo en Mermaid utilizando el formato `mindmap` se basa en la estructura extraída proporcionada:
+
+```mermaid
+mindmap
+  root("Telescopio")
+  subdiagram("Funcionamiento")
+    "Utilización" : "astrónomo"
+    "Captura de luz" : "espejo curvo"
+  end
+  subdiagram("Diseño")
+    "Enfocamiento" : "lente"
+    "Captura y enfocamiento" : "espejo principal"
+  end
+  subdiagram("Tipos")
+    "Refractores" : "lente"
+    "Reflectores" : "espejo principal"
+    "Catadióptricos" : "lente" & "espejo principal"
+      "Schmidt-Cassegrain" : "lente" & "espejo principal"
+      "Maksutov-Cassegrain" : "lente" & "espejo principal"
+  end
+  "Aberración cromática" : "lente"
+```
+
+Este diagrama muestra el telescopio como el concepto raíz, con sus diferentes aspectos de funcionamiento, diseño y tipos. Los tipos de telescopios se dividen en refractores, reflectores y catadióptricos, y los dos últimos se dividen en Schmidt-Cassegrain y Maksutov-Cassegrain. Además, se muestra la aberración cromática como un problema relacionado con los lentes.

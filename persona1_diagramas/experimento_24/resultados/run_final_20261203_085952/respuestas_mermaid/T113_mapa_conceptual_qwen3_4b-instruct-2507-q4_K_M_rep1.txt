@@ -1,0 +1,13 @@
+flowchart TD
+    C01["estilo románico"] -->|es| C02["arte románico"]
+    C02["arte románico"] -->|se inspiró en| C03["prosperidad material"]
+    C02["arte románico"] -->|se inspiró en| C04["renovación espiritual"]
+    C03["prosperidad material"] -->|provocó| C05["construcción de iglesias"]
+    C06["expansión de órdenes religiosas"] -->|construyó| C05["construcción de iglesias"]
+    C07["peregrinaciones"] -->|introdujo| C05["construcción de iglesias"]
+    C08["influencia de la iglesia"] -->|fue impulsada por| C05["construcción de iglesias"]
+    C09["relaciones entre religiosos y nobles"] -->|impulsó| C05["construcción de iglesias"]
+    C10["artesanos especializados"] -->|realizaron| C05["construcción de iglesias"]
+    C02["arte románico"] -->|fue| C11["arte religioso"]
+    C11["arte religioso"] -->|reflejaba| C12["sociedad feudal"]
+    C13["región de origen del estilo románico"] -->|surgió en| C01["estilo románico"]

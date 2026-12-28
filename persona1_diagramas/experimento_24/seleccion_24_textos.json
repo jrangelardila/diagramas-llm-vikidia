@@ -1,0 +1,264 @@
+{
+  "criterio": "Muestra estratificada fijada: 24 textos del conjunto de evaluación, seis por materia; se excluye el conjunto de desarrollo/piloto.",
+  "ids": [
+    "T12",
+    "T20",
+    "T73",
+    "T85",
+    "T79",
+    "T87",
+    "T99",
+    "T33",
+    "T101",
+    "T88",
+    "T97",
+    "T43",
+    "T72",
+    "T115",
+    "T108",
+    "T107",
+    "T113",
+    "T114",
+    "T140",
+    "T128",
+    "T146",
+    "T143",
+    "T131",
+    "T126"
+  ],
+  "textos": [
+    {
+      "id": "T12",
+      "titulo": "Microorganismo",
+      "materia": "Biología y Geología",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T20",
+      "titulo": "Sistema nervioso",
+      "materia": "Biología y Geología",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T73",
+      "titulo": "Corazón",
+      "materia": "Biología y Geología",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    },
+    {
+      "id": "T85",
+      "titulo": "Arrecife de coral",
+      "materia": "Biología y Geología",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T79",
+      "titulo": "Hoja (botánica)",
+      "materia": "Biología y Geología",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T87",
+      "titulo": "Ciclo biogeoquímico",
+      "materia": "Biología y Geología",
+      "curso": "4.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    },
+    {
+      "id": "T99",
+      "titulo": "Refracción",
+      "materia": "Física y Química",
+      "curso": "2.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T33",
+      "titulo": "Mezcla",
+      "materia": "Física y Química",
+      "curso": "2.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T101",
+      "titulo": "Telescopio",
+      "materia": "Física y Química",
+      "curso": "2.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T88",
+      "titulo": "Central eléctrica",
+      "materia": "Física y Química",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T97",
+      "titulo": "Panel fotovoltaico",
+      "materia": "Física y Química",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    },
+    {
+      "id": "T43",
+      "titulo": "Electricidad",
+      "materia": "Física y Química",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T72",
+      "titulo": "Cuenca hidrográfica",
+      "materia": "Geografía e Historia",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T115",
+      "titulo": "Civilización incaica",
+      "materia": "Geografía e Historia",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T108",
+      "titulo": "Vasco da Gamma",
+      "materia": "Geografía e Historia",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "secuencia"
+      ]
+    },
+    {
+      "id": "T107",
+      "titulo": "Guerra de Troya",
+      "materia": "Geografía e Historia",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "secuencia"
+      ]
+    },
+    {
+      "id": "T113",
+      "titulo": "Estilo románico",
+      "materia": "Geografía e Historia",
+      "curso": "2.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T114",
+      "titulo": "Polis",
+      "materia": "Geografía e Historia",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T140",
+      "titulo": "Teclado",
+      "materia": "Tecnología y Digitalización",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T128",
+      "titulo": "Impresora",
+      "materia": "Tecnología y Digitalización",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    {
+      "id": "T146",
+      "titulo": "Frigorífico",
+      "materia": "Tecnología y Digitalización",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    },
+    {
+      "id": "T143",
+      "titulo": "Wi-Fi",
+      "materia": "Tecnología y Digitalización",
+      "curso": "2.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual"
+      ]
+    },
+    {
+      "id": "T131",
+      "titulo": "Lavadora",
+      "materia": "Tecnología y Digitalización",
+      "curso": "1.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    },
+    {
+      "id": "T126",
+      "titulo": "Electrónica",
+      "materia": "Tecnología y Digitalización",
+      "curso": "3.º ESO",
+      "diagramas_esperados": [
+        "mapa_conceptual",
+        "flujo"
+      ]
+    }
+  ],
+  "reproducibilidad": "La lista fija de IDs de este manifiesto es la definición del muestreo. La generación usa semilla 1 (una repetición)."
+}

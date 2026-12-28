@@ -1,0 +1,177 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Corazón",
+      "evidencia": "El corazón es el órgano principal del sistema circulatorio."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Sistema circulatorio",
+      "evidencia": "Su función es propulsar la sangre a todo el cuerpo."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Aurículas",
+      "evidencia": "Situado en el mediastino, está constituido por cuatro cavidades —dos aurículas en la región superior y dos ventrículos en la inferior—,"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Ventrículos",
+      "evidencia": "Situado en el mediastino, está constituido por cuatro cavidades —dos aurículas en la región superior y dos ventrículos en la inferior—,"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Arteria aorta",
+      "evidencia": "Las arterias aorta y pulmonar,"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Arteria pulmonar",
+      "evidencia": "Las arterias aorta y pulmonar,"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Venas cavas inferior y superior",
+      "evidencia": "las venas cavas inferior y superior,"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Válvulas bicúspide, tricúspide, aórtica y pulmonar",
+      "evidencia": "Válvulas bicúspide, tricúspide, aórtica y pulmonar,"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Pericardio",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Miocardio",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Endocardio",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Tabique",
+      "evidencia": "Un grueso tabique que separa las zonas derecha e izquierda impide que la sangre pase directamente de un lado al otro."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Circuito general",
+      "evidencia": "En el general, la sangre, rica en oxígeno,"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Circuito pulmonar",
+      "evidencia": "En cambio, en el circuito pulmonar,"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Sístole",
+      "evidencia": "Al impulsar la corriente sanguínea se contrae,"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Diástole",
+      "evidencia": "y cuando la recibe, se dilata."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "Ciclo cardíaco o latido",
+      "evidencia": "Estos movimientos son la sístole y la diástole y su conjunto es denominado ciclo cardíaco o latido."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "Frecuencia cardíaca",
+      "evidencia": "En condiciones normales, la frecuencia cardíaca de los seres humanos varía entre sesenta y siete y setenta y cuatro latidos por minuto."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C02",
+      "etiqueta": "es parte de",
+      "evidencia": "Su función es propulsar la sangre a todo el cuerpo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "constituido por",
+      "evidencia": "Situado en el mediastino, está constituido por cuatro cavidades —dos aurículas en la región superior y dos ventrículos en la inferior—,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "constituido por",
+      "evidencia": "Situado en el mediastino, está constituido por cuatro cavidades —dos aurículas en la región superior y dos ventrículos en la inferior—,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "conectado a",
+      "evidencia": "Las arterias aorta y pulmonar,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C06",
+      "etiqueta": "conectado a",
+      "evidencia": "Las arterias aorta y pulmonar,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C07",
+      "etiqueta": "conectado a",
+      "evidencia": "las venas cavas inferior y superior,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C08",
+      "etiqueta": "conectado a",
+      "evidencia": "Válvulas bicúspide, tricúspide, aórtica y pulmonar,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C09",
+      "etiqueta": "protegido por",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C10",
+      "etiqueta": "protegido por",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C11",
+      "etiqueta": "protegido por",
+      "evidencia": "El pericardio, el miocardio y el endocardio."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C12",
+      "etiqueta": "separado por",
+      "evidencia": "Un grueso tabique que separa las zonas derecha e izquierda impide que la sangre pase directamente de un lado al otro."
+    },
+    {
+      "origen": "C01",
+      "tipo": "etapa",
+      "destino": "C13",
+      "etiqueta": "parte de",
+      "evidencia":

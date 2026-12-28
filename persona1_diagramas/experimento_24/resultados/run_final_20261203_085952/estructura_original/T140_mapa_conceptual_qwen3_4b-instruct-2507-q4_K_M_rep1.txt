@@ -1,0 +1,220 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "teclado",
+      "evidencia": "El teclado es un periférico de entrada o dispositivo"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "dispositivo de entrada",
+      "evidencia": "El teclado es un periférico de entrada o dispositivo"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "teclas",
+      "evidencia": "utiliza una disposición de botones o teclas"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "palancas mecánicas",
+      "evidencia": "actúan como palancas mecánicas"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "interruptores electrónicos",
+      "evidencia": "actúan como palancas mecánicas o interruptores electrónicos"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "información",
+      "evidencia": "envían información a la computadora"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "principal medio de entrada",
+      "evidencia": "Es el principal medio de entrada para las computadoras"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "99 a 127 teclas",
+      "evidencia": "Tiene entre 99 y 127 teclas aproximadamente"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "bloque de funciones",
+      "evidencia": "Bloque de funciones: Va desde la tecla F1 a F12"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "bloque alfanumérico",
+      "evidencia": "Está ubicado en la parte inferior del bloque de funciones"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "bloque especial",
+      "evidencia": "Está ubicado a la derecha del bloque alfanumérico"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "bloque numérico",
+      "evidencia": "Está ubicado a la derecha del bloque especial"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "teclas especiales",
+      "evidencia": "contiene algunas teclas especiales como Imp Pant, Bloq de desplazamiento, pausa, inicio, fin, insertar, suprimir, RePag, AvPag"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "flechas direccionales",
+      "evidencia": "contiene las flechas direccionales que permiten mover el punto de inserción"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "números arábigos",
+      "evidencia": "contiene los números arábigos del 1 al 0"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "alfabeto",
+      "evidencia": "el alfabeto organizado como en una máquina de escribir"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "signos de operaciones",
+      "evidencia": "contiene los signos de las cuatro operaciones básicas: suma +, resta -, multiplicación * y división /"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "tecla de Intro o Enter",
+      "evidencia": "contiene una tecla de Intro o Enter"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "activación del bloque numérico",
+      "evidencia": "se activa al presionar la tecla Bloq Num"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "funcionan según el programa",
+      "evidencia": "Funcionan de acuerdo al programa que esté abierto"
+    },
+    {
+      "id": "C21",
+      "etiqueta": "acceso a ayuda",
+      "evidencia": "en muchos programas al presionar la tecla F1 se accede a la ayuda asociada a ese programa"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "El teclado es un periférico de entrada o dispositivo"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "utiliza",
+      "evidencia": "utiliza una disposición de botones o teclas"
+    },
+    {
+      "origen": "C03",
+      "tipo": "transformación",
+      "destino": "C04",
+      "etiqueta": "actúan como",
+      "evidencia": "actúan como palancas mecánicas"
+    },
+    {
+      "origen": "C03",
+      "tipo": "transformación",
+      "destino": "C05",
+      "etiqueta": "actúan como",
+      "evidencia": "actúan como palancas mecánicas o interruptores electrónicos"
+    },
+    {
+      "origen": "C05",
+      "tipo": "producción",
+      "destino": "C06",
+      "etiqueta": "envían",
+      "evidencia": "envían información a la computadora"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C07",
+      "etiqueta": "es",
+      "evidencia": "Es el principal medio de entrada para las computadoras"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C08",
+      "etiqueta": "tiene",
+      "evidencia": "Tiene entre 99 y 127 teclas aproximadamente"
+    },
+    {
+      "origen": "C09",
+      "tipo": "etapa",
+      "destino": "C10",
+      "etiqueta": "está ubicado",
+      "evidencia": "Está ubicado en la parte inferior del bloque de funciones"
+    },
+    {
+      "origen": "C11",
+      "tipo": "localización",
+      "destino": "C12",
+      "etiqueta": "está ubicado",
+      "evidencia": "Está ubicado a la derecha del bloque alfanumérico"
+    },
+    {
+      "origen": "C12",
+      "tipo": "localización",
+      "destino": "C13",
+      "etiqueta": "contiene",
+      "evidencia": "contiene algunas teclas especiales como Imp Pant, Bloq de desplazamiento, pausa, inicio, fin, insertar, suprimir, RePag, AvPag"
+    },
+    {
+      "origen": "C11",
+      "tipo": "asociación",
+      "destino": "C14",
+      "etiqueta": "contiene",
+      "evidencia": "contiene las flechas direccionales que permiten mover el punto de inserción"
+    },
+    {
+      "origen": "C10",
+      "tipo": "asociación",
+      "destino": "C15",
+      "etiqueta": "contiene",
+      "evidencia": "contiene los números arábigos del 1 al 0"
+    },
+    {
+      "origen": "C10",
+      "tipo": "asociación",
+      "destino": "C16",
+      "etiqueta": "contiene",
+      "evidencia": "el alfabeto organizado como en una máquina de escribir"
+    },
+    {
+      "origen": "C12",
+      "tipo": "asociación",
+      "destino": "C17",
+      "etiqueta": "contiene",
+      "evidencia": "contiene los signos de las cuatro operaciones básicas: suma +, resta -, multiplicación * y división /"
+    },
+    {
+      "origen": "C12",
+      "tipo": "asociación",
+      "destino": "C18",
+      "etiqueta": "contiene",
+      "evidencia": "contiene una tecla de Intro o Enter"
+    },
+    {
+      "origen": "C12",
+      "tipo": "condición",
+      "destino": "C19",
+      "etiqueta": "se activa al presionar",
+      "evidencia": "se activa al presionar la tecla Bloq

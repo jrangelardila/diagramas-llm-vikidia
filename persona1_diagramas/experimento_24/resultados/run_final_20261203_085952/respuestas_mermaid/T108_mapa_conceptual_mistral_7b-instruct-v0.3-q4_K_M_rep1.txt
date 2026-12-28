@@ -1,0 +1,12 @@
+ ```
+flowchart LR
+
+    A[Vasco de Gama] -->|nació en| B[Sines (Portugal)]
+    B -->|zarpó de| C[Lisboa]
+    C -->|atravesó| D[Cabo de Buena Esperanza]
+    D -->|nombró| E[Natal]
+    E -->|llegó| F[Mozambique]
+    F -->|contrató a| G[un piloto de la India]
+    G -->|llegó| H[Calicut]
+    H -->|estableció| I[presencia comercial y militar portuguesa]
+```

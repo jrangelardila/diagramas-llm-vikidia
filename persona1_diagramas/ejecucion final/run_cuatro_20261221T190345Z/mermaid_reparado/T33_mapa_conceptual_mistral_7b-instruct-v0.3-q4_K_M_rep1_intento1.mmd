@@ -1,0 +1,26 @@
+flowchart TD;
+A["Mezcla"]
+B["Elemento químico"]
+C["Compuesto"]
+D["Hidrógeno"]
+E["Nitrógeno"]
+F["Amoníaco"]
+G["Heterogénea"]
+H["Homogénea"]
+I["Disolución"]
+J["Suspensión"]
+K["Aleación"]
+L["Roca"]
+
+A -->|constituido de| B
+A -->|no constituye| C
+D -->|coexiste con| E
+F -->|constituido por| D & E
+A -->|es heterogénea si| G
+A -->|es homogénea si| H
+I -->|se convierte en| A
+I -->|produce| J
+K -->|es una| A
+L -->|es una| A
+
+El error que se presentaba era que en la relación F -->|constituido por| D, E, estaba usando comas para separar los elementos en lugar de espacios. Además, se eliminó el texto suelto que estaba después del enlace y se ajustó la forma de las flechas para que sean correctas.

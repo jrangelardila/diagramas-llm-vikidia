@@ -1,0 +1,42 @@
+```mermaid
+mindmap
+    title Impresora
+        id1
+            label Impresora
+            - Es un periférico de ordenador
+            - Permite producir una copia permanente de documentos electrónicos
+            - Produce en medios físicos (papel, transparencias)
+            - Utiliza cartuchos de tinta o tecnología láser
+            - Algunas son impresoras de papel, otras de red
+            - Las impresoras láser son comunes en oficina
+            - Las impresoras de inyección de tinta son silenciosas
+            - El tóner es un polvo fino, normalmente negro
+        id2
+            label Periférico de ordenador
+        id3
+            label Copia permanente
+        id4
+            label Medios físicos
+        id5
+            label Documentos electrónicos
+        id6
+            label Cartuchos de tinta
+        id7
+            label Tecnología láser
+        id8
+            label Impresora de papel
+        id9
+            label Impresora de red
+        id10
+            label Impresión de línea completa de caracteres
+        id11
+            label Impresión sensible a la luz
+        id12
+            label Impresora láser
+        id13
+            label Impresora de inyección de tinta
+        id14
+            label Impresora de puntos
+        id15
+            label Tóner
+```

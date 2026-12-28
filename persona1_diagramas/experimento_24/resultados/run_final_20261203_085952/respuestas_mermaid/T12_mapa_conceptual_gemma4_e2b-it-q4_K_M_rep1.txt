@@ -1,0 +1,11 @@
+flowchart TD
+    C01["Microorganismo/Microbio"] -->|tiene| C02["Tamaño"];
+    C01 -->|son| C03["Unicelulares"];
+    C01 -->|son más pequeños que| C04["Virus"];
+    C04 -->|les siguen| C05["Bacterias"];
+    C05 -->|son algo más grandes que| C06["Algas"];
+    C05 -->|son algo más grandes que| C07["Hongos"];
+    C08["Grupos de microorganismos"] -->|son| C01;
+    C09["Microorganismos causantes de enfermedades"] -->|son útiles al hombre como| C10["Microorganismos útiles"];
+    C10 -->|utilizados para curar| C09;
+    C01 -->|son importantes en la Tierra al| C10;

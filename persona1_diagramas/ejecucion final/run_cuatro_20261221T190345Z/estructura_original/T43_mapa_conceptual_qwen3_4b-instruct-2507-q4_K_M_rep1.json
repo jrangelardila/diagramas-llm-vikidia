@@ -1,0 +1,156 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "fenómeno físico que está relacionado con las propiedades de la materia"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Cargas eléctricas",
+      "evidencia": "origen son las cargas eléctricas"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Energía eléctrica",
+      "evidencia": "su energía se manifiesta en fenómenos mecánicos"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Motor",
+      "evidencia": "energía mecánica (movimiento) a través de un motor"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Tostadora",
+      "evidencia": "energía térmica (calor) o energía química"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Bombilla",
+      "evidencia": "energía luminosa (bombilla)"
+    },
+    {
+      "id": "C07",
+      "et-than": "Pila o batería",
+      "evidencia": "energía química para el tratamiento de materiales"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Generador",
+      "evidencia": "se produce en los generadores de electricidad o alternadores"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Imanes y bobinas",
+      "evidencia": "al moverse unos imanes alrededor de unas bobinas de cables conductores"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Movimiento rotatorio",
+      "evidencia": "lo importante es el movimiento rotatorio del generador"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Circuito eléctrico",
+      "evidencia": "medio de transportar la energía producida por un generador"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Receptor",
+      "evidencia": "convierte la energía eléctrica en otra forma de energía"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Protón",
+      "evidencia": "partícula cargada con carga positiva"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Electrón",
+      "evidencia": "partícula cargada con carga negativa"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Flujo de electrones",
+      "evidencia": "algunos electrones pueden fluir libremente"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Material conductor",
+      "evidencia": "dependiendo del material (en los metales o el agua, por ejemplo)"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C08",
+      "etiqueta": "producción de electricidad",
+      "evidencia": "Se produce en los generadores de electricidad o alternadores"
+    },
+    {
+      "origen": "C08",
+      "tipo": "transformación",
+      "destino": "C01",
+      "etiqueta": "transformación de energía",
+      "evidencia": "transforma una forma cualquiera de energía en energía eléctrica"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C04",
+      "etiqueta": "transformación de energía",
+      "evidencia": "se manifiesta en fenómenos mecánicos (motor)"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C05",
+      "etiqueta": "transformación de energía",
+      "evidencia": "se manifiesta en fenómenos térmicos (tostadora)"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C06",
+      "etiqueta": "transformación de energía",
+      "evidencia": "se manifiesta en fenómenos luminosos (bombilla)"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C07",
+      "etiqueta": "transformación de energía",
+      "evidencia": "se manifiesta en fenómenos químicos (pila o batería)"
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C13",
+      "etiqueta": "partículas cargadas",
+      "evidencia": "el protón tiene una carga positiva"
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C14",
+      "etiqueta": "partículas cargadas",
+      "evidencia": "el electrón tiene una carga negativa"
+    },
+    {
+      "origen": "C14",
+      "tipo": "flujo",
+      "destino": "C15",
+      "etiqueta": "flujo de electrones",
+      "evidencia": "algunos electrones pueden fluir libremente"
+    },
+    {
+      "origen": "C15",
+      "tipo": "condición",
+      "destino": "C16",
+      "etiqueta": "condición de flujo",
+      "evidencia": "dependiendo del material (en los metales o el agua, por ejemplo)"
+    }
+  ]
+}

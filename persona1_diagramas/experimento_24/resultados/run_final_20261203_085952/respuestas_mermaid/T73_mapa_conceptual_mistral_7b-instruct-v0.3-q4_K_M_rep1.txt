@@ -1,0 +1,52 @@
+ ```mermaid
+flowchart LR
+    SubSistemaCirculatorio((Sistema Circulatorio))
+    Corazon((Corazón))
+    AuriculaSuperior((Aurículas))
+    VentriculoSuperior((Ventrículos))
+    ArteriaAorta((Arteria aorta))
+    ArteriaPulmonar((Arteria pulmonar))
+    VenaCavaInferior((Venas cavas inferior))
+    VenaCavaSuperior((Venas cavas superior))
+    ValvulaBicuspide((Válvulas bicúspide))
+    ValvulaTricuspide((Válvulas tricúspide))
+    ValvulaAortica((Válvula aórtica))
+    ValvulaPulmonar((Válvula pulmonar))
+    Pericardio((Pericardio))
+    Miocardio((Miocardio))
+    Endocardio((Endocardio))
+    Tabique((Tabique))
+    CircuitoGeneral((Circuito general))
+    CircuitoPulmonar((Circuito pulmonar))
+    Sistole((Sístole))
+    Diastole((Diástole))
+    CicloCardiaco((Ciclo cardíaco o latido))
+    FrecuenciaCardiaca((Frecuencia cardíaca))
+
+    SubSistemaCirculatorio -->|parte de| Corazon
+    Corazon -->|constituido por| AuriculaSuperior
+    Corazon -->|constituido por| VentriculoSuperior
+    Corazon -->|conectado a| ArteriaAorta
+    Corazon -->|conectado a| ArteriaPulmonar
+    Corazon -->|conectado a| VenaCavaInferior
+    Corazon -->|conectado a| VenaCavaSuperior
+    Corazon -->|conectado a| ValvulaBicuspide
+    Corazon -->|conectado a| ValvulaTricuspide
+    Corazon -->|conectado a| ValvulaAortica
+    Corazon -->|conectado a| ValvulaPulmonar
+    Corazon -->|protegido por| Pericardio
+    Corazon -->|protegido por| Miocardio
+    Corazon -->|protegido por| Endocardio
+    Corazon -->|separado por| Tabique
+    Corazon -->|parte de| CircuitoGeneral
+    Corazon -->|parte de| CircuitoPulmonar
+    CircuitoGeneral -->|rica en oxígeno| Sistole
+    CircuitoGeneral -->|rica en oxígeno| Diastole
+    CircuitoGeneral -->|rica en oxígeno| CicloCardiaco
+    CircuitoPulmonar -->|cargada de impurezas| Sistole
+    CircuitoPulmonar -->|cargada de impurezas| Diastole
+    CircuitoPulmonar -->|cargada de impurezas| CicloCardiaco
+    Sistole -->|impulsa| FrecuenciaCardiaca
+    Diastole -->|recibe| FrecuenciaCardiaca
+    CicloCardiaco -->|fundamental| FrecuenciaCardiaca
+```

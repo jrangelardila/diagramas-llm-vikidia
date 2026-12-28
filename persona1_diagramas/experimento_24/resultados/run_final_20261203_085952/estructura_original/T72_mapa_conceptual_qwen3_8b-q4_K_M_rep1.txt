@@ -1,0 +1,15 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "cuenca hidrográfica", "evidencia": "Se llama cuenca hidrográfica al área o superficie que recoge las precipitaciones (lluvia, nieve...) que alimentan una corriente fluvial: arroyo, río, lago, o glaciar."},
+    {"id": "C02", "etiqueta": "divisoria de aguas", "evidencia": "Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río."},
+    {"id": "C03", "etiqueta": "cuenca principal", "evidencia": "La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal."},
+    {"id": "C04", "etiqueta": "cuenca cerrada", "evidencia": "Casi todas las cuencas hidrográficas de la Tierra tienen salida al mar, aunque hay algunas excepciones de cuencas que no tienen salida, se llaman cuencas cerradas o endorréicas."},
+    {"id": "C05", "etiqueta": "valle de México", "evidencia": "Un ejemplo de cuenca cerrada es el valle de México"}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "definición", "destino": "C02", "etiqueta": "tiene", "evidencia": "Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río."},
+    {"origen": "C01", "tipo": "composición", "destino": "C03", "etiqueta": "se divide", "evidencia": "La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "tiene", "evidencia": "Casi todas las cuencas hidroográficas de la Tierra tienen salida al mar, aunque hay algunas excepciones de cuencas que no tienen salida, se llaman cuencas cerradas o endorréicas."},
+    {"origen": "C04", "tipo": "ejemplo", "destino": "C05", "etiqueta": "ejemplo de", "evidencia": "Un ejemplo de cuenca cerrada es el valle de México"}
+  ]
+}

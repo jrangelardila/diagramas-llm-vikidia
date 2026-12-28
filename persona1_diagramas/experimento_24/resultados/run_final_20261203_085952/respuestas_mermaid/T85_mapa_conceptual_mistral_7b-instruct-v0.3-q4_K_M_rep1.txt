@@ -1,0 +1,19 @@
+ flowchart TD;
+    C01("Arrecife de coral") -->|composición| C02("Corales pétreos")
+    C02 -->|producción| C03("Exoesqueleto de carbonato de calcio")
+    C04("Áreas tropicales marinas") -->|localización| C01
+    C01 -->|asociación| C05("Peces tropicales y otros animales")
+    C06("Turismo") -->|uso| C01
+    C07("Buceo") -->|uso| C01
+    C08("Pulau Tioman") -->|localización| C01
+    C09("Glaciación") -->|etapa| C01
+    C09 -->|orden temporal| C10("Plataformas continentales")
+    C10 -->|condición| C01
+    C11("Growth") -->|transformación| C01
+    C12("Profundidades del mar") -->|localización| C01
+    C13("Islas oceánicas") -->|localización| C01
+    C14("Ecosistemas frágiles") -->|condición| C01
+    C15("Agua tibia y bien iluminada") -->|necesidad| C16("Contaminantes")
+    C16 -->|impacto| C15
+
+Este mapa conceptual educativo en Mermaid representa un arrecife de coral, sus componentes y relaciones. Cada nodo representa un concepto y cada flecha debe tener una palabra o frase de enlace breve que indique el tipo de relación. Los arrecifes se forman en áreas tropicales marinas y están compuestos por corales pétreos que producen un exoesqueleto de carbonato de calcio. Los arrecifes son hogar de muchos peces tropicales y otros animales y son una atracción turística importante. La gente los mira mientras bucea. Un ejemplo de un arrecife de coral se encuentra en Malasia en Pulau Tioman. La mayoría de los arrecifes de coral actuales se formaron después de la última glaciación, cuando el hielo derretido hizo que el nivel del mar subiera e inundara las plataformas continentales. A medida que las comunidades de arrecifes de coral se establecen, construyen arrecifes que crecen hacia arriba. Los arrecifes de coral también se encuentran en las profundidades del mar, lejos de las plataformas continentales, alrededor de las islas oceánicas y como atolones. La gran mayoría de estas islas oceánicas de coral son de origen volcánico. Los arrecifes de coral son ecosistemas frágiles. Debido a que los corales necesitan agua tibia y bien iluminada por el sol para vivir, a menudo crecen cerca de la parte superior del agua. Estar tan cerca de la tierra hace que a menudo se vean dañados por las sustancias contaminantes y la suciedad que pueden venir de los barcos y de la tierra cercana. La suciedad hace que el agua sea más turbia, lo que disminuye la luz solar e impide vivir a los corales. Los contaminantes pueden blanquear y matar a los corales.

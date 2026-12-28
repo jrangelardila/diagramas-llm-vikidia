@@ -1,0 +1,32 @@
+```mermaid
+mindmap
+  root((Mezcla))
+    Sustancia
+      Elementos químicos
+      Compuestos
+    Composición
+      Dos o más sustancias
+      Elementos y/o compuestos
+    Forma
+      Líquidos
+      Sólidos
+      Gases
+    Diferencia con Compuesto
+      Compuesto átomos unidos químicamente
+    Clasificación
+      Heterogénea
+        Partes distinguibles
+      Homogénea
+        Componentes indistinguibles
+    Interacciones
+      Disolución
+        Sustancia se disuelve
+        Solución
+          Forma disolución
+      Suspensión
+        Sustancia no se disuelve
+    Tipos de Mezclas
+      Aleaciones
+      Rocas
+        Mezcla de minerales
+```

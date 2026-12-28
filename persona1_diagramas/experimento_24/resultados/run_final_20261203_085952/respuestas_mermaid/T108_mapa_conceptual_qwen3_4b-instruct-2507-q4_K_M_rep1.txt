@@ -1,0 +1,18 @@
+```mermaid
+flowchart TD
+    C01[Vasco de Gama] -->|nació en| C02[Sines (Portugal)]
+    C01 -->|llegó a| C03[cabo de Buena Esperanza]
+    C01 -->|fue a| C04[India]
+    C01 -->|zarpó de| C05[Lisboa]
+    C01 -->|navegó más allá de| C06[Sudáfrica]
+    C01 -->|dijo que la costa se llamaba| C07[Natal]
+    C01 -->|llegó a| C08[Mozambique]
+    C08 -->|estaba controlado por| C09[árabes]
+    C01 -->|continuó hacia| C10[Kenia]
+    C01 -->|contrató a| C11[Malindi]
+    C01 -->|llevó a| C12[Calicut]
+    C01 -->|estuvo en peligro debido a| C13[gobernante de Calicut]
+    C01 -->|regresó a| C14[Portugal]
+    C08 -->|formaba parte de| C15[red de comercio del océano Índico]
+    C01 -->|estableció| C16[presencia comercial y militar portuguesa]
+```

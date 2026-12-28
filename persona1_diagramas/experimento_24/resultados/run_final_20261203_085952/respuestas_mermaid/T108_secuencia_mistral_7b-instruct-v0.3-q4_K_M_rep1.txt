@@ -1,0 +1,25 @@
+ ```
+sequenceDiagram
+participant Vasco as Vasco de Gama
+participant Sines as Sines (Portugal)
+participant Lisboa as Lisboa
+participant Cape as Cabo de Buena Esperanza
+participant Natal as Natal
+participant Mozambique as Mozambique
+participant Kenya as Kenia
+participant Malindi as Malindi
+participant Calicut as Calicut
+participant India as India
+
+Vasco->>Sines: nació en
+Lisboa->>Vasco: zarpó de
+Vasco->>Cape: atravesó
+Cape->>Vasco: nombró Natal
+Vasco->>Mozambique: llegó
+Vasco->>Kenya: contrató a
+Kenya->>Vasco: un piloto de la India
+Vasco->>Calicut: llegó
+Calicut->>Vasco: en peligro
+Vasco->>Calicut: escapó
+Vasco->>India: estableció
+```

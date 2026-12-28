@@ -1,0 +1,21 @@
+mindmap
+  root((Hoja (botánica)))
+    Clasificación
+      Forma de las hojas
+      Sistema de clasificación de hojas
+    Composición
+      Limbo
+        Nervios
+      Pecíolo
+      Estípulas
+    Fases
+      Planta de hoja perenne
+      Planta de hoja caduca
+        Pérdida de hojas en otoño
+        Cambio de color de las hojas
+        Recrecimiento de hojas en primavera
+    Detalles
+      Fotosíntesis
+      Intercambio de gases
+      Suministro de agua
+      Transporte de azúcares

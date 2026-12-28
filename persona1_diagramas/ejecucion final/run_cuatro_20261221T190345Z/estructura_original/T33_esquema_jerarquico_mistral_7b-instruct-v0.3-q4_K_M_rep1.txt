@@ -1,0 +1,136 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Mezcla",
+      "evidencia": "una sustancia que se compone de dos o más sustancias más simples"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Elemento químico",
+      "evidencia": "sustancias más simples"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Compuesto",
+      "evidencia": "formado por dos o más clases de átomos conectados entre sí"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Hidrógeno",
+      "evidencia": "hidrógeno y nitrógeno"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Nitrógeno",
+      "evidencia": "hidrógeno y nitrógeno"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Amoníaco",
+      "evidencia": "el compuesto llamado amoníaco (NH3)"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Heterogénea",
+      "evidencia": "diferentes partes se pueden distinguir fácilmente"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Homogénea",
+      "evidencia": "los componentes no se pueden distinguir uno de otro"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Disolución",
+      "evidencia": "si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Suspensión",
+      "evidencia": "si la sustancia no se disuelve, la mezcla se llama una suspensión"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Aleación",
+      "evidencia": "sólidos también pueden ser mezclas. Las aleaciones son mezclas"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Roca",
+      "evidencia": "muchos tipos de rocas son mezclas de diferentes minerales"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "constituido de",
+      "evidencia": "una sustancia que se compone de dos o más sustancias más simples"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "no constituye",
+      "evidencia": "un compuesto está formado por dos o más clases de átomos conectados entre sí"
+    },
+    {
+      "origen": "C04",
+      "tipo": "intercambio",
+      "destino": "C05",
+      "etiqueta": "coexiste con",
+      "evidencia": "hidrógeno y nitrógeno contiene"
+    },
+    {
+      "origen": "C06",
+      "tipo": "producción",
+      "destino": "C04, C05",
+      "etiqueta": "constituido por",
+      "evidencia": "el compuesto llamado amoníaco (NH3) está formado por átomos de hidrógeno y nitrógeno unidos químicamente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C07",
+      "etiqueta": "es heterogénea si",
+      "evidencia": "diferentes partes se pueden distinguir fácilmente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C08",
+      "etiqueta": "es homogénea si",
+      "evidencia": "los componentes no se pueden distinguir uno de otro"
+    },
+    {
+      "origen": "C09",
+      "tipo": "transformación",
+      "destino": "C01",
+      "etiqueta": "se convierte en",
+      "evidencia": "si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve"
+    },
+    {
+      "origen": "C09",
+      "tipo": "producción",
+      "destino": "C10",
+      "etiqueta": "produce",
+      "evidencia": "si la sustancia no se disuelve, la mezcla se llama una suspensión"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es una",
+      "evidencia": "sólidos también pueden ser mezclas. Las aleaciones son mezclas"
+    },
+    {
+      "origen": "C12",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "es una",
+      "evidencia": "muchos tipos de rocas son mezclas de diferentes minerales"
+    }
+  ]
+}

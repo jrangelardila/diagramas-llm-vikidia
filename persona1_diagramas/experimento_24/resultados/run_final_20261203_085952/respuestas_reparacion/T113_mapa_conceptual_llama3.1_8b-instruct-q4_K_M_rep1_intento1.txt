@@ -1,0 +1,22 @@
+```mermaid
+graph LR
+    C01["Estilo románico"] --> C02["Arte románico"] : fue
+    C02 --> C03["Edad Media"] : agrupó
+    C04["Europa Occidental"] --> C01 : se encontró
+    C01 --> C05["Iglesias"] : inspiró
+    C05 --> C06["Edificios religiosos"] : transformó
+    C07["Lombardía"] --> C01 : fue
+    C08["Borgoña"] --> C01 : fue
+    C09["Normandía"] --> C01 : fue
+    C10["Cluny"] --> C12["Monasterios"] : construyeron
+    C13["Camino de Santiago"] --> C01 : se introdujo
+    C14["Iglesia"] --> C01 : aumentó
+    C15["Religiosos"] --> C16["Nobles"] : relacionados
+    C15 --> C17["Reyes"] : relacionados
+    C15 --> C18["Obispos"] : relacionados
+    C15 --> C19["Abades"] : relacionados
+    C20["Artesanos"] --> C01 : realizaron
+    C21["Arquitectos"] --> C01 : realizaron
+    C22["Picapedreros"] --> C01 : realizaron
+    C23["Pintores"] --> C01 : realizaron
+```

@@ -1,0 +1,13 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Sistema nervioso", "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."},
+{"id": "C02", "etiqueta": "Neuronas", "evidencia": "Las neuronas son células especializadas cuya función es coordinar las acciones de los animales por medio de señales químicas y eléctricas enviadas de un extremo al otro del organismo."},
+{"id": "C03", "etiqueta": "Sistema nervioso central", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal."},
+{"id": "C04", "etiqueta": "Sistema nervioso periférico", "evidencia": "No se menciona explícitamente, pero se puede inferir que es cualquier otra parte del sistema nervioso que no sea el sistema nervioso central."}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "propiedad", "destino": "C02", "etiqueta": "es formado por", "evidencia": "Su unidad básica son las neuronas."},
+{"origen": "C02", "tipo": "propiedad", "destino": "C03", "etiqueta": "forma", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal."},
+{"origen": "C03", "tipo": "localización", "destino": "C04", "etiqueta": "no es", "evidencia": "No se menciona explícitamente, pero se puede inferir que es cualquier otra parte del sistema nervioso que no sea el sistema nervioso central."}
+]
+}

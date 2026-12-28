@@ -1,0 +1,142 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Panel o módulo solar fotovoltaico",
+      "evidencia": "Un panel o - módulo - solar fotovoltaico es una instalación que permite producir electricidad gracias al Sol."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Celdas (células fotovoltaicas)",
+      "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Panel solar térmico",
+      "evidencia": "No debe confundirse con el panel solar térmico, que calienta el agua con el calor del sol."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Corriente continua",
+      "evidencia": "El panel solar produce corriente continua."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Corriente alterna",
+      "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Instalaciones eléctricas domésticas de las casa y ciudades",
+      "evidencia": "...corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Productor",
+      "evidencia": "Se puede consumir enteramente por el productor ( autoconsumo )."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Distribuidor de electricidad",
+      "evidencia": "...la que sobra puede ser vendida a un distribuidor de electricidad."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Rendimiento de corriente máxima",
+      "evidencia": "El rendimiento de corriente máxima de un panel fotovoltaico es aproximadamente del 20% de la energía luminosa recibida."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "está formado por",
+      "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C01",
+      "etiqueta": "permite producir electricidad gracias al",
+      "evidencia": "...permite producir electricidad gracias al Sol."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "se puede instalar en",
+      "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "es más rentable si está orientado hacia el sur",
+      "evidencia": "Es más rentable si está orientado hacia el sur, pero también puede ser al sureste o suroeste."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "el rendimiento disminuye en aproximadamente un 10 %",
+      "evidencia": "( el rendimiento disminuye en aproximadamente un 10 % )."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "cuidando de que no le den las sombras",
+      "evidencia": "Cuidando de que no le den las sombras de la vegetación circundante o de otro edificio cercano."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "produce",
+      "evidencia": "El panel solar produce corriente continua."
+    },
+    {
+      "origen": "C04",
+      "tipo": "transformación",
+      "destino": "C05",
+      "etiqueta": "convierte",
+      "evidencia": "Un inversor convierte la corriente continua en corriente alterna."
+    },
+    {
+      "origen": "C05",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "es la que se usa en",
+      "evidencia": "...corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C07",
+      "etiqueta": "puede ser consumida enteramente por",
+      "evidencia": "Se puede consumir enteramente por el productor ( autoconsumo )."
+    },
+    {
+      "origen": "C01",
+      "tipo": "intercambio",
+      "destino": "C08",
+      "etiqueta": "puede ser vendida a",
+      "evidencia": "...la que sobra puede ser vendida a un distribuidor de electricidad."
+    },
+    {
+      "origen": "C01",
+      "tipo": "intercambio",
+      "destino": "C08",
+      "etiqueta": "puede optar por vender toda la electricidad producida",
+      "evidencia": "También se puede optar por vender toda la electricidad producida por la instalación."
+    },
+    {
+      "origen": "C09",
+      "tipo": "propiedad",
+      "destino": "C09",
+      "etiqueta": "es aproximadamente del",
+      "evidencia": "El rendimiento de corriente máxima de un panel fotovoltaico es aproximadamente del 20% de la energía luminosa recibida."
+    }
+  ]
+}

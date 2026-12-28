@@ -1,0 +1,30 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "electricidad", "evidencia": "La electricidad (del griego ήλεκτρον elektron, cuyo significado es ámbar) es un fenómeno físico que está relacionado con las propiedades de la materia."},
+    {"id": "C02", "etiqueta": "cargas eléctricas", "evidencia": "Su origen son las cargas eléctricas y su energía se manifiesta en fenómenos mecánicos (motor), térmicos (tostadora), luminosos (bombilla) y químicos (pila o batería), entre otros."},
+    {"id": "C03", "etiqueta": "generador de electricidad", "evidencia": "Se produce en los generadores de electricidad o alternadores."},
+    {"id": "C04", "etiqueta": "circuito eléctrico", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía."},
+    {"id": "C05", "etiqueta": "protón", "evidencia": "El protón, que tiene una carga positiva, se encuentra dentro del núcleo de los átomos."},
+    {"id": "C06", "etiqueta": "electrón", "evidencia": "El electrón, que tiene una carga negativa (opuesta) y se encuentra alrededor del núcleo atómico."},
+    {"id": "C07", "etiqueta": "corriente eléctrica", "evidencia": "En ellos, al moverse unos imanes alrededor de unas bobinas de cables conductores, se produce la corriente eléctrica en los cables."},
+    {"id": "C08", "etiqueta": "energía mecánica", "evidencia": "energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"id": "C09", "etiqueta": "energía térmica", "evidencia": "energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"id": "C10", "etiqueta": "energía química", "evidencia": "energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"id": "C11", "etiqueta": "energía solar", "evidencia": "un generador hace lo contrario: es un objeto que transforma una forma cualquiera de energía (solar, química, térmica, etc.) en energía eléctrica."},
+    {"id": "C12", "etiqueta": "energía térmica", "evidencia": "un generador hace lo contrario: es un objeto que transforma una forma cualquiera de energía (solar, química, térmica, etc.) en energía eléctrica."},
+    {"id": "C13", "etiqueta": "movimiento de electrones", "evidencia": "Dependiendo del material (en los metales o el agua, por ejemplo), algunos de los electrones pueden fluir libremente, lo que permite que haya un movimiento de electrones, es decir, una corriente eléctrica."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "clasificación", "destino": "C02", "etiqueta": "origen", "evidencia": "Su origen son las cargas eléctricas y su energía se manifiesta en fenómenos mecánicos (motor), térmicos (tostadora), luminosos (bombilla) y químicos (pila o batería), entre otros."},
+    {"origen": "C01", "tipo": "producción", "destino": "C03", "etiqueta": "produce", "evidencia": "Se produce en los generadores de electricidad o alternadores."},
+    {"origen": "C01", "tipo": "uso", "destino": "C04", "etiqueta": "transporta", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía."},
+    {"origen": "C03", "tipo": "transformación", "destino": "C04", "etiqueta": "transforma", "evidencia": "un generador hace lo contrario: es un objeto que transforma una forma cualquiera de energía (solar, química, térmica, etc.) en energía eléctrica."},
+    {"origen": "C04", "tipo": "transformación", "destino": "C08", "etiqueta": "convierte", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía: energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"origen": "C04", "tipo": "transformación", "destino": "C09", "etiqueta": "convierte", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía: energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"origen": "C04", "tipo": "transformación", "destino": "C10", "etiqueta": "convierte", "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor, que convierte la energía eléctrica en otra forma de energía: energía mecánica (movimiento) a través de un motor, energía térmica (calor) o energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."},
+    {"origen": "C03", "tipo": "transformación", "destino": "C01", "etiqueta": "transforma", "evidencia": "un generador hace lo contrario: es un objeto que transforma una forma cualquiera de energía (solar, química, térmica, etc.) en energía eléctrica."},
+    {"origen": "C05", "tipo": "propiedad", "destino": "C01", "etiqueta": "tiene", "evidencia": "El protón, que tiene una carga positiva, se encuentra dentro del núcleo de los átomos."},
+    {"origen": "C06", "tipo": "propiedad", "destino": "C01", "etiqueta": "tiene", "evidencia": "El electrón, que tiene una carga negativa (opuesta) y se encuentra alrededor del núcleo atómico."},
+    {"origen": "C06", "tipo": "propiedad", "destino": "C07", "etiqueta": "permite", "evidencia": "Dependiendo del material (en los metales o el agua, por ejemplo), algunos de los electrones pueden fluir libremente, lo que permite que haya un movimiento de electrones, es decir, una corriente eléctrica."}
+  ]
+}

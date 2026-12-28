@@ -1,0 +1,15 @@
+```mermaid
+flowchart TD
+    C01["hoja"] -->|realizar| C02["fotosíntesis"]
+    C01["hoja"] -->|intercambio| C03["intercambio de gases"]
+    C01["hoja"] -->|forma| C04["forma de las hojas"]
+    C04["forma de las hojas"] -->|clasificación| C05["clasificación de hojas"]
+    C01["hoja"] -->|tiempo| C06["planta de hoja perenne"]
+    C01["hoja"] -->|tiempo| C07["planta de hoja caduca"]
+    C07["planta de hoja caduca"] -->|pierden hojas| C08["otoño"]
+    C07["planta de hoja caduca"] -->|vuelven a crecer| C10["primavera"]
+    C01["hoja"] -->|consta| C11["limbo"]
+    C01["hoja"] -->|consta| C12["pecíolo"]
+    C01["hoja"] -->|consta| C13["estípulas"]
+    C11["limbo"] -->|tiene| C14["venas ramificadas"]
+```

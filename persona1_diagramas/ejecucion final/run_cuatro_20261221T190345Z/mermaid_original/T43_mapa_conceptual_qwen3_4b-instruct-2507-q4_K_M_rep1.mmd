@@ -1,0 +1,22 @@
+flowchart TD
+C01["Electricidad"] -->|producción| C08
+C08 -->|transformación| C01
+C01 -->|transformación| C04
+C01 -->|transformación| C05
+C01 -->|transformación| C06
+C01 -->|transformación| C07
+C02["Cargas eléctricas"] -->|propiedad| C13
+C02["Cargas eléctricas"] -->|propiedad| C14
+C14["Electrón"] -->|flujo| C15
+C15["Flujo de electrones"] -->|condición| C16
+C08["Generador"] -->|produce| C11
+C11["Circuito eléctrico"] -->|transporta| C12
+C12["Receptor"] -->|convierte| C04
+C12["Receptor"] -->|convierte| C05
+C12["Receptor"] -->|convierte| C06
+C12["Receptor"] -->|convierte| C07
+C09["Imanes y bobinas"] -->|activan| C08
+C10["Movimiento rotatorio"] -->|es esencial| C08
+C13["Protón"] -->|carga| C02
+C14["Electrón"] -->|carga| C02
+C16["Material conductor"] -->|permite| C15

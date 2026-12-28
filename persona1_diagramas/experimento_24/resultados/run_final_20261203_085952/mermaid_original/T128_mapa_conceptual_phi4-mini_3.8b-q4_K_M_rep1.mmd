@@ -1,0 +1,49 @@
+flowchart LR
+    subgraph Imprimir
+        A[Impresora] --> B[Periférico de ordenador]
+        B --> C[Produce en]
+        C --> D[Medios físicos]
+        D --> E[Documentos electrónicos]
+        E --> F[Utiliza cartuchos de tinta o tecnología láser]
+        F --> A
+    end
+    subgraph Impresión de línea completa de caracteres
+        A --> G[Imprime una línea completa de caracteres]
+        G --> H[Impresión sensible a la luz]
+        H --> I[Adhiere tóner]
+        I --> J[Impresión sensible a la luz]
+        J --> A
+    end
+    subgraph Impresión de alta calidad y baja costo por copia
+        A --> K[Imprime con alta calidad]
+        K --> L[Imprime con buena velocidad]
+        L --> M[Bajo costo por copia]
+        M --> A
+    end
+    subgraph Impresión de inyección de tinta
+        A --> N[Imprime con inyección de tinta]
+        N --> O[Imprime con puntos]
+        O --> P[Imprime de manera casi silenciosa]
+        P --> A
+    end
+    subgraph Impresión de papel
+        A --> Q[Imprime en papel]
+        Q --> R[Imprime una línea completa de caracteres]
+        R --> A
+    end
+    subgraph Impresión de red
+        A --> S[Imprime para cualquier usuario de la red]
+        S --> T[Aunque es una impresora]
+        T --> A
+    end
+    subgraph Impresión láser
+        A --> U[Imprime con láser]
+        U --> V[Imprime en color]
+        V --> W[Imprime en monocromo]
+        W --> A
+    end
+    subgraph Tóner
+        A --> X[Utiliza tóner]
+        X --> Y[Fija el tóner]
+        Y --> A
+    end

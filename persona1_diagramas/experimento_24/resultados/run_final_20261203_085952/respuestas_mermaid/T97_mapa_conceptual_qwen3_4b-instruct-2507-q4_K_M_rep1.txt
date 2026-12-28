@@ -1,0 +1,18 @@
+```mermaid
+flowchart TD
+    C01["panel solar fotovoltaico"] -->|produce| C09["corriente continua"]
+    C01 -->|está formado por| C02["células fotovoltaicas"]
+    C01 -->|no debe confundirse con| C03["panel solar térmico"]
+    C01 -->|puede instalarse en| C04["instalación en tejado"]
+    C01 -->|puede instalarse en| C05["instalación en suelo"]
+    C01 -->|es más rentable si| C06["orientación hacia el sur"]
+    C01 -->|también puede ser| C07["orientación sureste o suroeste"]
+    C01 -->|debe cuidarse de| C08["sombra de vegetación o edificio cercano"]
+    C09 -->|convierte| C10["inversor"]
+    C09 -->|se usa| C11["corriente alterna"]
+    C01 -->|se puede consumir| C12["autoconsumo"]
+    C01 -->|puede ser vendida| C13["venta a distribuidor de electricidad"]
+    C01 -->|se puede optar por vender| C14["venta de toda la electricidad"]
+    C01 -->|tiene un rendimiento máximo de| C15["rendimiento máximo del panel"]
+    C10 -->|convierte| C11["corriente alterna"]
+```

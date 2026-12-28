@@ -1,0 +1,16 @@
+```mermaid
+graph LR
+    C01["Telescopio"] -->|es|> C02["Astronomía"]
+    C01 -->|son|> C05["Telescopios refractores"]
+    C01 -->|son|> C06["Telescopios reflectores"]
+    C01 -->|son|> C07["Telescopios catadióptricos"]
+    C05 -->|utilizan|> C03["Lentes"]
+    C06 -->|funcionan|> C04["Espejos"]
+    C07 -->|combinan|> C03
+    C05 -->|son ideales para|> C08["Luna"]
+    C05 -->|son ideales para|> C09["Planetas"]
+    C06 -->|son populares en|> C02
+    C06 -->|son populares en|> C08
+    C06 -->|son populares en|> C09
+    C05 -->|suelen ser menos efectivos para|> C10["Aberraciones cromáticas"]
+```

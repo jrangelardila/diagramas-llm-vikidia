@@ -1,0 +1,113 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Teclado"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "periférico de entrada"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "dispositivo"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "teclado de máquinas de escribir"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "botones o teclas"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "computadora"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "teclas"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "bloque de funciones"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "bloque alfanumérico"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "bloque especial"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "bloque numérico"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "El teclado es un periférico de entrada."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "es",
+      "evidencia": "El teclado es un dispositivo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "inspiración",
+      "destino": "C04",
+      "etiqueta": "inspira",
+      "evidencia": "El teclado está inspirado en el teclado de las máquinas de escribir."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "envía información a",
+      "evidencia": "Las teclas del teclado envían información a la computadora."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "contiene",
+      "evidencia": "El teclado tiene teclas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "dividido en",
+      "evidencia": "El teclado está dividido en cuatro bloques."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C09",
+      "etiqueta": "bloque",
+      "evidencia": "Uno de los bloques es el bloque de funciones."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C10",
+      "etiqueta": "bloque",
+      "evidencia": "Otro bloque es el bloque especial."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C11",
+      "etiqueta": "bloque",
+      "evidencia": "Otro bloque es el bloque numérico."
+    }
+  ]
+}

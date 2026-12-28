@@ -1,0 +1,20 @@
+ Para corregir el error de sintaxis en el código Mermaid, debemos utilizar la etiqueta correcta para definir los elementos de la lista. En lugar de `["Elementos químicos", "Compuestos"]`, debemos utilizar `"Elementos químicos", "Compuestos"`.
+
+El código corregido sería:
+
+```
+mindmap
+  "Mezcla"
+    "Elementos químicos", "Compuestos"
+      "Líquidos"
+      "Sólidos"
+      "Gases"
+    "Heterogénea"
+    "Homogénea"
+    "Disolución"
+    "Suspensión"
+    "Aleaciones"
+    "Rocas"
+```
+
+Este código Mermaid representará una mappa mental con una raíz llamada "Mezcla", y sus hijos serán "Elementos químicos" y "Compuestos". Estos últimos tendrán tres hijos: "Líquidos", "Sólidos", y "Gases". Además, tendrán otros hijos como "Heterogénea", "Homogénea", "Disolución", "Suspensión", "Aleaciones", y "Rocas".

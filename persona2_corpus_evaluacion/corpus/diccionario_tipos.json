@@ -1,0 +1,461 @@
+{
+  "descripcion": "Construye el diccionario que traduce las etiquetas de las flechas a tipos de relación. Generado por scripts/construir_diccionario_tipos.py.",
+  "validacion_dejando_fuera_cada_texto": {
+    "relaciones_con_tipo": 1344,
+    "etiquetas_clasificadas": 669,
+    "cobertura": 0.498,
+    "exactitud_de_las_clasificadas": 0.913
+  },
+  "raices": {
+    "activ": {
+      "tipo": "causa",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "alcan": {
+      "tipo": "ejemplo_de",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "antes": {
+      "tipo": "precede",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "atomo": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "basic": {
+      "tipo": "parte_de",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "bloqu": {
+      "tipo": "parte_de",
+      "apariciones": 4,
+      "proporcion": 1.0
+    },
+    "cabo": {
+      "tipo": "realiza",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "caen": {
+      "tipo": "ubicado_en",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "campo": {
+      "tipo": "ejemplo_de",
+      "apariciones": 5,
+      "proporcion": 0.8
+    },
+    "capa": {
+      "tipo": "parte_de",
+      "apariciones": 11,
+      "proporcion": 0.818
+    },
+    "capit": {
+      "tipo": "tiene",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "capta": {
+      "tipo": "utiliza",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "captu": {
+      "tipo": "utiliza",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "carac": {
+      "tipo": "tiene",
+      "apariciones": 5,
+      "proporcion": 0.8
+    },
+    "causa": {
+      "tipo": "causa",
+      "apariciones": 22,
+      "proporcion": 0.773
+    },
+    "centr": {
+      "tipo": "parte_de",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "circu": {
+      "tipo": "ubicado_en",
+      "apariciones": 6,
+      "proporcion": 0.833
+    },
+    "clase": {
+      "tipo": "es_un",
+      "apariciones": 6,
+      "proporcion": 1.0
+    },
+    "come": {
+      "tipo": "utiliza",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "comen": {
+      "tipo": "utiliza",
+      "apariciones": 5,
+      "proporcion": 0.6
+    },
+    "compo": {
+      "tipo": "parte_de",
+      "apariciones": 9,
+      "proporcion": 0.667
+    },
+    "compu": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "comun": {
+      "tipo": "ejemplo_de",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "conju": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "consi": {
+      "tipo": "tiene",
+      "apariciones": 5,
+      "proporcion": 0.6
+    },
+    "conti": {
+      "tipo": "tiene",
+      "apariciones": 18,
+      "proporcion": 1.0
+    },
+    "convi": {
+      "tipo": "transforma_en",
+      "apariciones": 20,
+      "proporcion": 0.7
+    },
+    "creo": {
+      "tipo": "produce",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "cuent": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "defin": {
+      "tipo": "tiene",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "dentr": {
+      "tipo": "ubicado_en",
+      "apariciones": 6,
+      "proporcion": 0.833
+    },
+    "depos": {
+      "tipo": "ubicado_en",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "despu": {
+      "tipo": "precede",
+      "apariciones": 13,
+      "proporcion": 1.0
+    },
+    "dispo": {
+      "tipo": "es_un",
+      "apariciones": 5,
+      "proporcion": 0.8
+    },
+    "divid": {
+      "tipo": "tiene",
+      "apariciones": 14,
+      "proporcion": 0.643
+    },
+    "duran": {
+      "tipo": "ubicado_en",
+      "apariciones": 5,
+      "proporcion": 0.6
+    },
+    "ejemp": {
+      "tipo": "ejemplo_de",
+      "apariciones": 59,
+      "proporcion": 0.983
+    },
+    "encue": {
+      "tipo": "ubicado_en",
+      "apariciones": 11,
+      "proporcion": 0.909
+    },
+    "esple": {
+      "tipo": "tiene_fase",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "estad": {
+      "tipo": "es_un",
+      "apariciones": 6,
+      "proporcion": 0.667
+    },
+    "estan": {
+      "tipo": "ubicado_en",
+      "apariciones": 4,
+      "proporcion": 1.0
+    },
+    "estar": {
+      "tipo": "tiene_fase",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "evolu": {
+      "tipo": "precede",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "exper": {
+      "tipo": "realiza",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "favor": {
+      "tipo": "causa",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "gener": {
+      "tipo": "produce",
+      "apariciones": 10,
+      "proporcion": 0.7
+    },
+    "grupo": {
+      "tipo": "es_un",
+      "apariciones": 8,
+      "proporcion": 0.875
+    },
+    "habit": {
+      "tipo": "es_un",
+      "apariciones": 5,
+      "proporcion": 1.0
+    },
+    "hecho": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "idea": {
+      "tipo": "tiene",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "inspi": {
+      "tipo": "causa",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "liber": {
+      "tipo": "produce",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "llega": {
+      "tipo": "ubicado_en",
+      "apariciones": 14,
+      "proporcion": 0.643
+    },
+    "llevo": {
+      "tipo": "causa",
+      "apariciones": 6,
+      "proporcion": 0.667
+    },
+    "magne": {
+      "tipo": "ejemplo_de",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "magni": {
+      "tipo": "es_un",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "mezcl": {
+      "tipo": "es_un",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "miemb": {
+      "tipo": "parte_de",
+      "apariciones": 5,
+      "proporcion": 1.0
+    },
+    "mismo": {
+      "tipo": "tiene",
+      "apariciones": 5,
+      "proporcion": 0.6
+    },
+    "mitad": {
+      "tipo": "parte_de",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "motiv": {
+      "tipo": "causa",
+      "apariciones": 4,
+      "proporcion": 1.0
+    },
+    "neces": {
+      "tipo": "utiliza",
+      "apariciones": 8,
+      "proporcion": 1.0
+    },
+    "numer": {
+      "tipo": "tiene",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "oblig": {
+      "tipo": "causa",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "ocurr": {
+      "tipo": "ubicado_en",
+      "apariciones": 6,
+      "proporcion": 0.833
+    },
+    "parte": {
+      "tipo": "parte_de",
+      "apariciones": 63,
+      "proporcion": 0.905
+    },
+    "perio": {
+      "tipo": "parte_de",
+      "apariciones": 9,
+      "proporcion": 0.667
+    },
+    "perte": {
+      "tipo": "parte_de",
+      "apariciones": 4,
+      "proporcion": 1.0
+    },
+    "posee": {
+      "tipo": "tiene",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "prece": {
+      "tipo": "precede",
+      "apariciones": 22,
+      "proporcion": 1.0
+    },
+    "prese": {
+      "tipo": "ubicado_en",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "produ": {
+      "tipo": "produce",
+      "apariciones": 66,
+      "proporcion": 0.621
+    },
+    "propi": {
+      "tipo": "es_un",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "provo": {
+      "tipo": "causa",
+      "apariciones": 24,
+      "proporcion": 1.0
+    },
+    "reali": {
+      "tipo": "realiza",
+      "apariciones": 16,
+      "proporcion": 0.75
+    },
+    "recog": {
+      "tipo": "utiliza",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "regre": {
+      "tipo": "ubicado_en",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "reina": {
+      "tipo": "ubicado_en",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "sangr": {
+      "tipo": "precede",
+      "apariciones": 7,
+      "proporcion": 0.857
+    },
+    "segui": {
+      "tipo": "precede",
+      "apariciones": 3,
+      "proporcion": 1.0
+    },
+    "situa": {
+      "tipo": "ubicado_en",
+      "apariciones": 6,
+      "proporcion": 1.0
+    },
+    "tecno": {
+      "tipo": "parte_de",
+      "apariciones": 4,
+      "proporcion": 1.0
+    },
+    "tenia": {
+      "tipo": "tiene",
+      "apariciones": 8,
+      "proporcion": 0.875
+    },
+    "tiene": {
+      "tipo": "tiene",
+      "apariciones": 66,
+      "proporcion": 0.636
+    },
+    "tipo": {
+      "tipo": "es_un",
+      "apariciones": 116,
+      "proporcion": 0.983
+    },
+    "trave": {
+      "tipo": "utiliza",
+      "apariciones": 3,
+      "proporcion": 0.667
+    },
+    "unida": {
+      "tipo": "parte_de",
+      "apariciones": 5,
+      "proporcion": 0.6
+    },
+    "uno": {
+      "tipo": "es_un",
+      "apariciones": 4,
+      "proporcion": 0.75
+    },
+    "utili": {
+      "tipo": "utiliza",
+      "apariciones": 36,
+      "proporcion": 0.833
+    },
+    "viven": {
+      "tipo": "ubicado_en",
+      "apariciones": 3,
+      "proporcion": 0.667
+    }
+  }
+}

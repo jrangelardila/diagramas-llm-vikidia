@@ -1,0 +1,23 @@
+```mermaid
+graph LR
+    C01["Impresora"] -->|uso|> C02["Periférico"]
+    C02 -->|propiedad|> C03["Tambor de impresión"]
+    C03 -->|transformación|> C04["Medio de impresión"]
+    C04 -->|transformación|> C05["Papel"]
+    C05 -->|uso|> C06["Impresión"]
+    C06 -->|característica|> C07["Impresión de alta calidad"]
+    C07 -->|característica|> C08["Buena velocidad de impresión"]
+    C08 -->|característica|> C09["Bajo costo por copia"]
+    C09 -->|característica|> C10["Impresoras láser"]
+    C10 -->|condición|> C11["Impresoras láser"]
+    C11 -->|condición|> C12["Alto coste inicial"]
+    C12 -->|característica|> C13["Impresoras láser"]
+    C13 -->|característica|> C14["Impresoras láser"]
+    C14 -->|característica|> C15["Tóner"]
+    C15 -->|transformación|> C16["Papel"]
+    C16 -->|transformación|> C17["Papel"]
+    C17 -->|transformación|> C18["Papel"]
+    C18 -->|característica|> C19["Impresión de alta calidad"]
+    C19 -->|característica|> C20["Impresoras de inyección"]
+    C20 -->|característica|> C21["Impresoras de inyección"]
+```

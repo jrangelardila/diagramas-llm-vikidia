@@ -1,0 +1,17 @@
+ {
+"conceptos": [
+{"id": "C01", "etiqueta": "Cuenca hidrográfica", "evidencia": "Se llama cuenca hidrográfica al área o superficie que recoge las precipitaciones (lluvia, nieve...) que alimentan una corriente fluvial: arroyo, río, lago, o glaciar."},
+{"id": "C02", "etiqueta": "Área más elevada", "evidencia": "Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río."},
+{"id": "C03", "etiqueta": "Corriente fluvial", "evidencia": "arroyo, río, lago, o glaciar."},
+{"id": "C04", "etiqueta": "Cuenca principal", "evidencia": "La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal."},
+{"id": "C05", "etiqueta": "Cuenca cerrada", "evidencia": "Casi todas las cuencas hidrográficas de la Tierra tienen salida al mar, aunque hay algunas excepciones de cuencas que no tienen salida, se llaman cuencas cerradas o endorréicas."},
+{"id": "C06", "etiqueta": "Valle de México", "evidencia": "Un ejemplo de cuenca cerrada es el valle de México"}
+],
+"relaciones": [
+{"origen": "C01", "tipo": "etapa", "destino": "C04", "etiqueta": "se divide en", "evidencia": "La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal."},
+{"origen": "C04", "tipo": "composición", "destino": "C01", "etiqueta": "formada por", "evidencia": "La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal."},
+{"origen": "C01", "tipo": "localización", "destino": "C02", "etiqueta": "encierran", "evidencia": "Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río."},
+{"origen": "C05", "tipo": "condición", "destino": "C01", "etiqueta": "no tienen", "evidencia": "Casi todas las cuencas hidrográficas de la Tierra tienen salida al mar, aunque hay algunas excepciones de cuencas que no tienen salida, se llaman cuencas cerradas o endorréicas."},
+{"origen": "C06", "tipo": "ejemplo", "destino": "C05", "etiqueta": "es un ejemplo de", "evidencia": "Un ejemplo de cuenca cerrada es el valle de México"}
+]
+}

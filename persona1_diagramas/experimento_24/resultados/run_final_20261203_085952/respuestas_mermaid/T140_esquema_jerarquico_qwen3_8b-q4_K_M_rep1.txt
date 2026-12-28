@@ -1,0 +1,16 @@
+```mermaid
+mindmap
+  "Teclado"
+    "Periférico de entrada"
+    "Dispositivo"
+    "Bloque de funciones"
+      "Teclas de función"
+    "Bloque alfanumérico"
+      "Teclas numéricas"
+      "Teclas de operaciones básicas"
+      "Tecla de Intro o Enter"
+    "Bloque especial"
+      "Teclas especiales"
+      "Tecla Bloq Num"
+    "Bloque numérico"
+```

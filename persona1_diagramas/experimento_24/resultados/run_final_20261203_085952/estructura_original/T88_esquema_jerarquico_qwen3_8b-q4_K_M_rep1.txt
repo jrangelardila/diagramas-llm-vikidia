@@ -1,0 +1,29 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Central eléctrica", "evidencia": "La electricidad y energía eléctrica que consumimos a diario procede de las centrales eléctricas"},
+    {"id": "C02", "etiqueta": "Generador", "evidencia": "Las centrales eléctricas producen la corriente eléctrica gracias a un generador"},
+    {"id": "C03", "etiqueta": "Turbinas", "evidencia": "Para hacer girar el generador se emplean las turbinas"},
+    {"id": "C04", "etiqueta": "Centrales hidroeléctricas", "evidencia": "Centrales hidroeléctricas: Utilizan la energía mecánica del agua para hacer girar una turbina"},
+    {"id": "C05", "etiqueta": "Centrales eólicas", "evidencia": "Centrales eólicas: Emplean la energía mecánica del viento"},
+    {"id": "C06", "etiqueta": "Centrales térmicas", "evidencia": "Centrales térmicas: Aprovechan la energía química almacenada en un combustible, como el carbón, petróleo o el gas natural para producir vapor"},
+    {"id": "C07", "etiqueta": "Centrales nucleares", "evidencia": "Centrales nucleares: Aprovechan el calor que genera la energía nuclear para producir vapor del agua que hace girar la turbina"},
+    {"id": "C08", "etiqueta": "Centrales solares térmicas", "evidencia": "Centrales solares térmicas: Emplean el calor del sol para producir vapor de agua"},
+    {"id": "C09", "etiqueta": "Centrales solares fotovoltaicas", "evidencia": "Centrales solares fotovoltaicas: Estas centrales no emplean turbinas y generadores,sino unas placas que producen corriente eléctrica cuando recibe la luz"},
+    {"id": "C10", "etiqueta": "Centrales geotermoeléctricas", "evidencia": "Centrales geotermoeléctricas: Utilizan el calor del interior de la Tierra para generar electricidad"},
+    {"id": "C11", "etiqueta": "Transporte de energía", "evidencia": "La energía producida en las centrales eléctricas no puede almacenarse. Por eso, debe repartirse y emplearse según se produce. Desde la centrales eléctricas se transporta hasta los lugares que se consume por medio de tendidos eléctricos"},
+    {"id": "C12", "etiqueta": "Torres de alta tensión", "evidencia": "Los cables por los que circula la corriente eléctrica suelen estar sujetos a torres elevadas llamadas torres de alta tensión"}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "producción", "destino": "C02", "etiqueta": "produce", "evidencia": "Las centrales eléctricas producen la corriente eléctrica gracias a un generador"},
+    {"origen": "C01", "tipo": "uso", "destino": "C03", "etiqueta": "emplea", "evidencia": "Para hacer girar el generador se emplean las turbinas"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "es tipo", "evidencia": "Centrales hidroeléctricas: Utilizan la energía mecánica del agua para hacer girar una turbina"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C05", "etiqueta": "es tipo", "evidencia": "Centrales eólicas: Emplean la energía mecánica del viento"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C06", "etiqueta": "es tipo", "evidencia": "Centrales térmicas: Aprovechan la energía química almacenada en un combustible, como el carbón, petróleo o el gas natural para producir vapor"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C07", "etiqueta": "es tipo", "evidencia": "Centrales nucleares: Aprovechan el calor que genera la energía nuclear para producir vapor del agua que hace girar la turbina"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C08", "etiqueta": "es tipo", "evidencia": "Centrales solares térmicas: Emplean el calor del sol para producir vapor de agua"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C09", "etiqueta": "es tipo", "evidencia": "Centrales solares fotovoltaicas: Estas centrales no emplean turbinas y generadores,sino unas placas que producen corriente eléctrica cuando recibe la luz"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C10", "etiqueta": "es tipo", "evidencia": "Centrales geotermoeléctricas: Utilizan el calor del interior de la Tierra para generar electricidad"},
+    {"origen": "C01", "tipo": "transformación", "destino": "C11", "etiqueta": "transporta", "evidencia": "La energía producida en las centrales eléctricas no puede almacenarse. Por eso, debe repartirse y emplearse según se produce. Desde la centrales eléctricas se transporta hasta los lugares que se consume por medio de tendidos eléctricos"},
+    {"origen": "C11", "tipo": "localización", "destino": "C12", "etiqueta": "sujeto a", "evidencia": "Los cables por los que circula la corriente eléctrica suelen estar sujetos a torres elevadas llamadas torres de alta tensión"}
+  ]
+}

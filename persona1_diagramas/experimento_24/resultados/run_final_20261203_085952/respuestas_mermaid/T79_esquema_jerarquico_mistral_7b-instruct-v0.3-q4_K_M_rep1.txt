@@ -1,0 +1,19 @@
+ El esquema jerárquico educativo en Mermaid con `mindmap` basado en el texto proporcionado es el siguiente:
+
+```mermaid
+mindmap
+  "Hoja"
+    "Fotosíntesis"
+    "Intercambio de gases"
+    "Clasificación de hojas"
+      "Plantas de hoja perenne"
+      "Plantas de hoja caduca"
+        "Árboles y arbustos de hoja caduca"
+    "Estructura de la hoja"
+      "Limbo"
+        "Nervios"
+      "Pecíolo"
+      "Estípulas"
+```
+
+Este diagrama muestra la estructura jerárquica de los conceptos extraídos del texto, con las relaciones entre los conceptos representadas por las ramas anidadas.

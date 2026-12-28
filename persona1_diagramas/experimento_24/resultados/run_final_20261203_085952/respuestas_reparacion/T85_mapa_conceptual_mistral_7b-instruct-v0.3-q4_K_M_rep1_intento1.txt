@@ -1,0 +1,19 @@
+ flowchart TD;
+    C01("Arrecife de coral") -->|composición| C02("Corales pétreos")
+    C02 -->|producción| C03("Exoesqueleto de carbonato de calcio")
+    C04("Áreas tropicales marinas") -->|localización| C01
+    C01 -->|asociación| C05("Peces tropicales y otros animales")
+    C06("Turismo") -->|uso| C01
+    C07("Buceo") -->|uso| C01
+    C08("Pulau Tioman") -->|localización| C01
+    C09("Glaciación") -->|etapa| C01
+    C09 -->|orden temporal| C10("Plataformas continentales")
+    C10 -->|condición| C01
+    C11("Growth") -->|transformación| C01
+    C12("Profundidades del mar") -->|localización| C01
+    C13("Islas oceánicas") -->|localización| C01
+    C14("Ecosistemas frágiles") -->|condición| C01
+    C15("Agua tibia y bien iluminada") -->|necesidad| C16("Contaminantes")
+    C16 -->|impacto| C15
+    C15 -->|necesidad| C17("Suciedad")
+    C17 -->|impacto| C15

@@ -1,0 +1,19 @@
+```mermaid
+mindmap
+    title Hoja (botánica)
+    Hoja (botánica)
+        : La hoja es un órgano de las plantas.
+        Clasificación
+            : dependiendo de sus características
+        Composición
+            : consta de una lámina plana (limbo)
+            : un corto tallito (pecíolo)
+            : un par de apéndices similares a hojas (estípulas)
+        Fases
+            : hoja perenne
+            : hoja caduca
+        Detalles
+            : fotosíntesis
+            : intercambio de gases
+            : venas ramificadas (nervios)
+```

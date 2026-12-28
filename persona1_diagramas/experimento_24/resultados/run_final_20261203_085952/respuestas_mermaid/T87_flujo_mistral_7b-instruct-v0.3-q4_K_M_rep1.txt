@@ -1,0 +1,17 @@
+ ```
+graph TD
+    C01(Ciclo biogeoquímico) -->|composición| C02(Biosfera)
+    C01 -->|composición| C03(Atmósfera)
+    C01 -->|composición| C04(Hidrosfera)
+    C01 -->|composición| C05(Litosfera)
+    C01 -->|composición| C06(Procesos biológicos)
+    C01 -->|composición| C07(Procesos geológicos)
+    C01 -->|composición| C08(Procesos químicos)
+    C06 -->|producción| C09(Carbono)
+    C06 -->|producción| C10(Nitrógeno)
+    C06 -->|producción| C11(Azufre)
+    C06 -->|producción| C12(Microorganismos)
+    C13(Respiración) -->|transformación| C01
+    C14(Fotosíntesis) -->|tiempo| C13
+    C15(Los procesos, como la formación y erosión de las rocas, pueden tardar miles o millones de años) -->|tiempo| C14
+```

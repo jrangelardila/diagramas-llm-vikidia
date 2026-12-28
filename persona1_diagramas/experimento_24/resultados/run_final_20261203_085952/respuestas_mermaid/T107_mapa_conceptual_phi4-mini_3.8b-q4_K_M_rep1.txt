@@ -1,0 +1,17 @@
+```mermaid
+flowchart LR
+    C01(C01) -- "conflicto" --> C01(Guerra de Troya)
+    C02(C02) -- "poema" --> C01(Ilíada)
+    C03(C03) -- "poema" --> C01(Odisea)
+    C04(C04) -- "localización" --> C01(Troya)
+    C05(C05) -- "persona" --> C06(Paris)
+    C06(C06) -- "acción" --> C07(Entrega de manzana de oro)
+    C07(C07) -- "acción" --> C08(Promesa de amor)
+    C08(C08) -- "persona" --> C01(Aquiles)
+    C09(C09) -- "persona" --> C01(Héctor)
+    C10(C10) -- "producción" --> C01(Gran balsa)
+    C11(C11) -- "persona" --> C01(Odiseo)
+    C12(C12) -- "transformación" --> C01(Gran balsa)
+    C13(C13) -- "producción" --> C01(Excavaciones arqueológicas)
+    C14(C14) -- "condición" --> C01(Destrucción de Troya)
+```

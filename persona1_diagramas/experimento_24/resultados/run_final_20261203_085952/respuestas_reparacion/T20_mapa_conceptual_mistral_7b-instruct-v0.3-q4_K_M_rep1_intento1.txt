@@ -1,0 +1,10 @@
+ La sintaxis Mermaid del código original tiene un error en la línea 2. El símbolo `--` no es reconocido por Mermaid. Para corregirlo, debemos usar `-- class` en lugar de `-- propiedad`. A continuación, te presento el código corregido:
+
+```
+graph LR
+C01("Sistema nervioso") -- class : es formado por -- C02("Neuronas")
+C02 -- class : forma -- C03("Sistema nervioso central")
+C03 -- localización : no es -- C04("Sistema nervioso periférico")
+```
+
+Espero que esto te sea útil. ¡Suerte con tu diagrama de Mermaid!

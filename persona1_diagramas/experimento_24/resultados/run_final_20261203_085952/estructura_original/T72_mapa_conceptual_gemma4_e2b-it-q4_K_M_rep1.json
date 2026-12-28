@@ -1,0 +1,105 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Cuenca hidrográfica",
+      "evidencia": "Se llama cuenca hidrográfica al área o superficie que recoge las precipitaciones (lluvia, nieve...) que alimentan una corriente fluvial"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Precipitaciones",
+      "evidencia": "recoge las precipitaciones (lluvia, nieve...)"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Corriente fluvial",
+      "evidencia": "alimentan una corriente fluvial: arroyo, río, lago, o glaciar"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Límites de la cuenca o divisoria de aguas",
+      "evidencia": "Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Cuenca principal",
+      "evidencia": "La cuenca principal se divide en cuencas más pequeñas"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Cuencas más pequeñas",
+      "evidencia": "se divide en cuencas más pequeñas, formadas por los afluentes del río principal"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Afluentes del río principal",
+      "evidencia": "formadas por los afluentes del río principal"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Salida al mar",
+      "evidencia": "Casi todas las cuencas hidrográficas de la Tierra tienen salida al mar"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Cuencas cerradas o endorréicas",
+      "evidencia": "se llaman cuencas cerradas o endorréicas"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Valle de México",
+      "evidencia": "Un ejemplo de cuenca cerrada es el valle de México"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "alimentan",
+      "evidencia": "que alimentan una corriente fluvial"
+    },
+    {
+      "origen": "C02",
+      "tipo": "producción",
+      "destino": "C01",
+      "etiqueta": "recoge",
+      "evidencia": "área o superficie que recoge las precipitaciones (lluvia, nieve...)"
+    },
+    {
+      "origen": "C04",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "encierran",
+      "evidencia": "son las zonas más elevadas de la cuenca que encierran un río"
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C06",
+      "etiqueta": "se divide en",
+      "evidencia": "La cuenca principal se divide en cuencas más pequeñas"
+    },
+    {
+      "origen": "C07",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "formadas por",
+      "evidencia": "formadas por los afluentes del río principal"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C08",
+      "etiqueta": "tienen",
+      "evidencia": "tienen salida al mar"
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C09",
+      "etiqueta": "se llaman",
+      "evidencia": "se llaman cuencas cerradas o endorréicas"
+    }
+  ]
+}

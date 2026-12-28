@@ -1,0 +1,19 @@
+Generating single mermaid chart
+
+
+Error: Parse error on line 36:
+...|incluye| M3a("+", "-", "*", "/");
+-----------------------^
+Expecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got 'STR'
+Parser.parseError (https://mermaid-cli-intercept.invalid/C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/mermaid/dist/chunks/mermaid.esm/chunk-LJKG65JO.mjs:1561:21)
+Parser.parse (https://mermaid-cli-intercept.invalid/C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/mermaid/dist/chunks/mermaid.esm/chunk-LJKG65JO.mjs:1633:16)
+    at #evaluate (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:402:19)
+    at async ExecutionContext.evaluate (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:288:16)
+    at async IsolatedWorld.evaluate (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:104:16)
+    at async CdpJSHandle.evaluate (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/api/JSHandle.js:154:20)
+    at async CdpElementHandle.evaluate (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/api/ElementHandle.js:344:20)
+    at async CdpElementHandle.$eval (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/api/ElementHandle.js:498:24)
+    at async CdpFrame.$eval (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:469:20)
+    at async CdpPage.$eval (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:462:20)
+    at async renderMermaid (file:///C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/src/index.js:689:22)
+    at fromText (https://mermaid-cli-intercept.invalid/C:/Users/fabir/AppData/Roaming/npm/node_modules/@mermaid-js/mermaid-cli/node_modules/mermaid/dist/mermaid.esm.mjs:1337:17)

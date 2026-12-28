@@ -1,0 +1,15 @@
+ ```
+graph TD
+    C01(Guerra de Troya) -->|causa| C12(Paris entregó una manzana de oro a Afrodita)
+    C12 -->|producción| C01
+    C01 -->|causa| C13(Paris llevó a Helena a Troya)
+    C13 -->|condición| C01
+    C01 -->|causa| C14(Menelao declaró la guerra a Troya)
+    C14 -->|condición| C01
+    C01 -->|etapa| C16(La guerra de Troya duró diez años)
+    C16 -->|composición| C01
+    C16 -->|composición| C16(Aquiles, Héctor y Paris fueron héroes de la guerra de Troya)
+    C01 -->|producción| C18(Los griegos construyeron un caballo de madera)
+    C18 -->|uso| C01
+    C18 -->|producción| C19(Odiseo ideó la estrategia del caballo de madera)
+```

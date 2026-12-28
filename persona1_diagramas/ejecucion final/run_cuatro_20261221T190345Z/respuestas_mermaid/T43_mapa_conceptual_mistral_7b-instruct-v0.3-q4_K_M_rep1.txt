@@ -1,0 +1,11 @@
+ flowchart TD
+A["Electricidad"]
+B["Energía eléctrica"] -->|produce| C["Corriente eléctrica"]
+C -->|transporta| D["Circuito eléctrico"]
+D -->|usa| E["Motor"]
+D -->|usa| F["Tostadora"]
+D -->|usa| G["Bombilla"]
+D -->|usa| H["Pila o batería"]
+I["Carga eléctrica"]
+I -->|compuesta por| J["Protón"]
+I -->|compuesta por| K["Electrón"]

@@ -1,0 +1,20 @@
+flowchart TD
+    C01["corazón"] -->|es el órgano principal de| C02["sistema circulatorio"]
+    C01 -->|propulsar| C03["función"]
+    C01 -->|situado en| C05["mediastino"]
+    C01 -->|está constituido por| C06["cavidades"]
+    C06 -->|incluye| C07["aurículas"]
+    C06 -->|incluye| C08["ventrículos"]
+    C06 -->|incluye| C09["arterias aorta y pulmonar"]
+    C06 -->|incluye| C10["venas cavas inferior y superior"]
+    C06 -->|incluye| C11["válvulas"]
+    C06 -->|incluye| C12["capas protectoras"]
+    C13["tabique"] -->|impide que la sangre pase directamente| C14["circuito general"]
+    C14 -->|debe recorrer| C15["circuito pulmonar"]
+    C13 -->|causa| C14
+    C14 -->|debe recorrer| C15
+    C16["oxígeno"] -->|es enviada| C14
+    C17["desechos"] -->|es conducida| C15
+    C19["sístole"] -->|se contrae| C20["diástole"]
+    C20 -->|se dilata| C20
+    C19 -->|es el ciclo cardíaco| C20

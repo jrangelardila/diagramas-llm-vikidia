@@ -1,0 +1,20 @@
+```mermaid
+mindmap
+  "Mezcla"
+    "composición"
+      "compuesta por"
+        "sustancia más simple"
+          "elemento químico"
+          "compuesto"
+        "elemento y/o compuesto"
+    "clasificación"
+      "es tipo de"
+        "mezcla heterogénea"
+        "mezcla homogénea"
+        "disolución"
+        "suspensión"
+        "aleación"
+        "roca"
+          "compuesto por"
+            "mineral"
+```

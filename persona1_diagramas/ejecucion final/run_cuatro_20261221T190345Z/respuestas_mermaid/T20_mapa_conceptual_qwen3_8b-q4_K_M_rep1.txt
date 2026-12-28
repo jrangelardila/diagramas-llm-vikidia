@@ -1,0 +1,11 @@
+flowchart TD
+A["Sistema nervioso"] -->|unidad básica| B["Neuronas"]
+A -->|función| B["Neuronas"]
+A -->|señales| C["Señales químicas y eléctricas"]
+A -->|clasificación| D["Sistema nervioso central"]
+A -->|clasificación| E["Sistema nervioso periférico"]
+D -->|composición| F["Encéfalo"]
+D -->|composición| G["Médula espinal"]
+D -->|propiedad| H["Meninges"]
+D -->|estructura| I["Ventrículos"]
+I -->|contenido| J["Líquido cefalorraquídeo"]

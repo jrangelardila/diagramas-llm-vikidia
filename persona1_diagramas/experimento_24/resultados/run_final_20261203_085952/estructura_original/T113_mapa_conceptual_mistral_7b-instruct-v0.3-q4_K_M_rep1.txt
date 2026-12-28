@@ -1,0 +1,124 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Estilo románico",
+      "evidencia": "El estilo románico o arte románico fue un estilo artístico predominante en Europa Occidental durante los siglos XI, XII y parte del XIII."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Edad Media",
+      "evidencia": "El arte románico fue el primer gran estilo claramente cristiano y europeo que agrupó a las diferentes opciones que se habían utilizado en la temprana Edad Media (romana, prerrománica, bizantina, germánica y árabe)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "España",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Francia",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Italia",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Alemania",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Ordenes religiosas",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Monasterios",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Peregrinaciones",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias. Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Camino de Santiago",
+      "evidencia": "Las peregrinaciones (en España el románico se introduce a través del Camino de Santiago)."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Arquitectos",
+      "evidencia": "Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Picapedreros",
+      "evidencia": "Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Pintores",
+      "evidencia": "Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "etapa",
+      "destino": "C02",
+      "etiqueta": "surgió a partir de",
+      "evidencia": "El arte románico fue el primer gran estilo claramente cristiano y europeo que agrupó a las diferentes opciones que se habían utilizado en la temprana Edad Media (romana, prerrománica, bizantina, germánica y árabe)."
+    },
+    {
+      "origen": "C03",
+      "tipo": "lugar",
+      "destino": "C01",
+      "etiqueta": "surgió en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "origen": "C04",
+      "tipo": "lugar",
+      "destino": "C01",
+      "etiqueta": "surgió en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "origen": "C05",
+      "tipo": "lugar",
+      "destino": "C01",
+      "etiqueta": "surgió en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "origen": "C06",
+      "tipo": "lugar",
+      "destino": "C01",
+      "etiqueta": "surgió en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos. Las primeras construcciones se hicieron en Lombardía, Borgoña y Normandía."
+    },
+    {
+      "origen": "C07",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "fue impulsado por",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "origen": "C08",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "fue impulsado por",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "origen": "C09",
+      "tipo": "causa",
+      "destino": "C01",
+      "etiqueta": "se difundió por",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monaster

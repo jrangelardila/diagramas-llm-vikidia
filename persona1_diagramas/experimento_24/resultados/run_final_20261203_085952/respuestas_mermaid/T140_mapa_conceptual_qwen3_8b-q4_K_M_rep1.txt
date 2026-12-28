@@ -1,0 +1,23 @@
+```mermaid
+flowchart TD
+    C01["Teclado"] -->|es| C02["Periférico de entrada"]
+    C01 -->|es| C03["Dispositivo"]
+    C01 -->|tiene| C04["Bloque de funciones"]
+    C01 -->|tiene| C05["Bloque alfanumérico"]
+    C01 -->|tiene| C06["Bloque especial"]
+    C01 -->|tiene| C07["Bloque numérico"]
+    C04 -->|ubicado en| C05["Bloque alfanumérico"]
+    C05 -->|ubicado a la derecha| C06["Bloque especial"]
+    C06 -->|ubicado a la derecha| C07["Bloque numérico"]
+    C04 -->|contiene| C08["Teclas especiales"]
+    C04 -->|contiene| C09["Teclas de función"]
+    C05 -->|contiene| C10["Teclas numéricas"]
+    C05 -->|contiene| C11["Teclas de operaciones básicas"]
+    C05 -->|contiene| C12["Tecla de Intro o Enter"]
+    C06 -->|contiene| C13["Tecla Bloq Num"]
+    C06 -->|contiene| C08["Teclas especiales"]
+    C07 -->|contiene| C10["Teclas numéricas"]
+    C07 -->|contiene| C11["Teclas de operaciones básicas"]
+    C07 -->|contiene| C12["Tecla de Intro o Enter"]
+    C07 -->|contiene| C13["Tecla Bloq Num"]
+```

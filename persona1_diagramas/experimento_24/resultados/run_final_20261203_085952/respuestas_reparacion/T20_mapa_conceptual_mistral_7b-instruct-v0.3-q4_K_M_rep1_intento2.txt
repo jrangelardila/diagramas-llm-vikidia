@@ -1,0 +1,8 @@
+ ```
+graph LR
+C01("Sistema nervioso") -- class : es formado por -- C02("Neuronas")
+C02 -- class : forma -- C03("Sistema nervioso central")
+C03 -- localización : no es -- C04("Sistema nervioso periférico")
+```
+
+El error que encontraste se debe a que en el código original, el símbolo `--` estaba seguido de un espacio, lo que Mermaid no reconoce como una etiqueta válida. En el código corregido, se eliminó el espacio para que Mermaid lo pueda interpretar correctamente.

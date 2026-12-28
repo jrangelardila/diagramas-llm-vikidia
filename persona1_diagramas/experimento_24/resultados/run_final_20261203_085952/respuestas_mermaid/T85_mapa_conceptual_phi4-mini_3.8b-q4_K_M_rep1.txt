@@ -1,0 +1,22 @@
+```mermaid
+flowchart LR
+    C01[Arrecife de coral] --> C02{coral vivo}
+    C01 --> C03{coral muerto}
+    C01 --> C04{coral pétreo}
+    C01 --> C05{área tropical marina}
+    C01 --> C06{atracción turística}
+    C01 --> C07{Pulau Tioman}
+    C01 --> C08{estado de Pahang}
+    C01 --> C09{arrecifes de coral actuales}
+    C01 --> C10{última glaciación}
+    C01 --> C11{niveles del mar}
+    C01 --> C12{arrecifes de coral}
+    C01 --> C13{islas oceánicas de coral}
+    C01 --> C14{ecosistema frágil}
+    C01 --> C15{condiciones necesarias para corales}
+    C01 --> C16{daño a arrecifes de coral}
+    C01 --> C17{suciedad}
+    C01 --> C18{contaminantes}
+    C01 --> C19{requiere}
+    C01 --> C20{pueden verse afectados por}
+```

@@ -1,0 +1,15 @@
+```mermaid
+flowchart TD
+    A["Ciclo biogeoquímico"] -->|incluye| B["Elementos químicos"]
+    A -->|conecta| C["Biosfera"]
+    A -->|conecta| D["Atmósfera"]
+    A -->|conecta| E["Hidrosfera"]
+    A -->|conecta| F["Litosfera"]
+    A -->|incluye| G["Procesos biológicos"]
+    A -->|incluye| H["Procesos geológicos"]
+    A -->|incluye| I["Procesos químicos"]
+    A -->|involucra| J["Microorganismos"]
+    A -->|tiene etapa| K["Respiración"]
+    A -->|tiene etapa| L["Fotosíntesis"]
+    A -->|tiene etapa| M["Formación y erosión de las rocas"]
+```

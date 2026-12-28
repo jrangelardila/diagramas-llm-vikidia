@@ -1,0 +1,16 @@
+```mermaid
+flowchart TD
+    C01["electricidad"] -->|origen| C02["cargas eléctricas"]
+    C01["electricidad"] -->|relacionado| C02["cargas eléctricas"]
+    C02["cargas eléctricas"] -->|manifiesta| C03["energía eléctrica"]
+    C04["generador de electricidad"] -->|produce| C03["energía eléctrica"]
+    C04["generador de electricidad"] -->|transforma| C03["energía eléctrica"]
+    C01["electricidad"] -->|propiedad| C02["cargas eléctricas"]
+    C03["energía eléctrica"] -->|convierte| C07["receptor eléctrico"]
+    C07["receptor eléctrico"] -->|transforma| C03["energía eléctrica"]
+    C08["protón"] -->|se encuentra| C09["electrón"]
+    C09["electrón"] -->|puede fluir| C10["movimiento de electrones"]
+    C01["electricidad"] -->|se produce| C04["generador de electricidad"]
+    C04["generador de electricidad"] -->|requiere| C05["movimiento rotatorio del generador"]
+    C06["circuito eléctrico"] -->|transporta| C07["receptor eléctrico"]
+```

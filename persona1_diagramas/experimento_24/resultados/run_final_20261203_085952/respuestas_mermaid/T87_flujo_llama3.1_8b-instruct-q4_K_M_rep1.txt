@@ -1,0 +1,29 @@
+flowchart TD
+    C01[Ciclo biogeoquímico] -->|permite| C02[Procesos biológicos]
+    C01 -->|permite| C03[Procesos geológicos]
+    C01 -->|permite| C04[Procesos químicos]
+    C02 -->|realizado por| C10[Ser vivos]
+    C03 -->|relacionado con| C13[Suelo]
+    C03 -->|relacionado con| C14[Rocas]
+    C04 -->|realizado por| C21[Microorganismos]
+    C04 -->|realizado por| C22[Bacterias]
+    C10 -->|incorpora| C15[Alimentación]
+    C10 -->|incorpora| C16[Absorción de nutrientes]
+    C15 -->|produce| C17[Respiración]
+    C15 -->|produce| C18[Crecimiento]
+    C15 -->|produce| C19[Muerte]
+    C15 -->|produce| C20[Descomposición]
+    C17 -->|regresa al medio| C01
+    C21 -->|realiza| C23[Carbono]
+    C21 -->|realiza| C24[Nitrógeno]
+    C21 -->|realiza| C25[Azufre]
+    C23 -->|pasa de forma| C04
+    C24 -->|pasa de forma| C04
+    C25 -->|pasa de forma| C04
+    C04 -->|produce| C28[Respiración]
+    C04 -->|produce| C29[Fotosíntesis]
+    C28 -->|produce cambios rápidamente| C01
+    C29 -->|produce cambios rápidamente| C01
+    C30 -->|tarda| C01
+    C31 -->|tarda| C01
+    C32 -->|tarda| C01

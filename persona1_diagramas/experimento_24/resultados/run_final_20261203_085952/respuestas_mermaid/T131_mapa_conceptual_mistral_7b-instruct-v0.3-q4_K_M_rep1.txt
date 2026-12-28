@@ -1,0 +1,17 @@
+ ```
+graph TD
+    C01(Lavadora) -->|composición| C02(Tambor)
+    C01 -->|composición| C03(Puerta)
+    C01 -->|propiedad| C04(Panel de control)
+    C01 -->|uso| C05(Agua caliente o fría)
+    C01 -->|uso| C06(Detergentes)
+    C01 -->|condición| C07(Suciedad)
+    C01 -->|condición| C08(Manchas)
+    C01 -->|propiedad| C09(Tiempo y esfuerzo)
+    C10(Henry Sidgier) -->|etapa| C01
+    C10 -->|producción| C01
+    C11(Máquina para lavar ropa) -->|etapa| C01
+    C11 -->|composición| C02
+    C13(Alva Fisher) -->|etapa| C01
+    C13 -->|producción| C01
+```

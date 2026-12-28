@@ -1,0 +1,27 @@
+ flowchart TD
+A["Refracción"]
+B["Ondas"]
+A -->|producción| B
+C["Cambio de velocidad"]
+A -->|causa| C
+D["Medio"]
+C -->|condición| D
+D_air["Aire"]
+D -->|condición| D_air
+D_water["Agua"]
+D -->|condición| D_water
+E["Rayo de luz"]
+C -->|transformación| E
+F["Doblado de rayo de luz"]
+E -->|transformación| F
+G["Índice de refracción"]
+F -->|condición| G
+H["Cambio de densidad"]
+H["Pajita"]
+H -->|condición| H
+I["Lentes"]
+I -->|uso| A
+J["Prisma"]
+G -->|condición| J
+K["División de colores"]
+J -->|condición| K

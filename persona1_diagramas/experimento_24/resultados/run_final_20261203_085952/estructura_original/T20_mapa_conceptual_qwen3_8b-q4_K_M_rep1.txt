@@ -1,0 +1,25 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "sistema nervioso", "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."},
+    {"id": "C02", "etiqueta": "neurona", "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."},
+    {"id": "C03", "etiqueta": "señal", "evidencia": "Su principal función es la de captar y procesar rápidamente las señales ejerciendo control y coordinación sobre los demás órganos."},
+    {"id": "C04", "etiqueta": "sistema nervioso central", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"id": "C05", "etiqueta": "encéfalo", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"id": "C06", "etiqueta": "médula espinal", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"id": "C07", "etiqueta": "meninges", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"id": "C08", "etiqueta": "líquido cefalorraquídeo", "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C04", "etiqueta": "forma parte de", "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales."},
+    {"origen": "C04", "tipo": "composición", "destino": "C05", "etiqueta": "incluye", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"origen": "C04", "tipo": "composición", "destino": "C06", "etiqueta": "incluye", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"origen": "C04", "tipo": "propiedad", "destino": "C07", "etiqueta": "protegido por", "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."},
+    {"origen": "C04", "tipo": "composición", "destino": "C08", "etiqueta": "contiene", "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."}
+  ]
+}

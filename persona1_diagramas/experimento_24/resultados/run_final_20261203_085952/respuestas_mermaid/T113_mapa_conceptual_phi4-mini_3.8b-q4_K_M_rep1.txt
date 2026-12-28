@@ -1,0 +1,23 @@
+```mermaid
+flowchart LR
+    C01[Estilo románico] --> C02[arte románico]
+    C01 --> C03[primero gran estilo cristiano y europeo]
+    C01 --> C04[dominante en Europa Occidental]
+    C01 --> C05[proveniente de prosperidad material]
+    C01 --> C06[renovación espiritual]
+    C01 --> C07[Lombardía]
+    C01 --> C08[Borgoña]
+    C01 --> C09[Normandía]
+    C01 --> C10[expansión por Europa]
+    C01 --> C11[Cluny]
+    C01 --> C12[Císter]
+    C01 --> C13[monasterios]
+    C01 --> C14[peregrinaciones]
+    C01 --> C15[Aumento de la influencia de la iglesia]
+    C01 --> C16[relaciones entre religiosos y nobles]
+    C01 --> C17[reyes, nobles, obispos y abades]
+    C01 --> C18[arte religioso]
+    C01 --> C19[novia sociedad feudal]
+    C01 --> C20[guerrera y cristiana]
+    C01 --> C21[refleja valores de la sociedad]
+```

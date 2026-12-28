@@ -1,0 +1,7 @@
+Genera un diagrama de flujo educativo en Mermaid `flowchart TD` sobre el texto. Usa la estructura intermedia y el texto fuente como referencia. Incluye las ideas y relaciones respaldadas, en orden cuando describan un proceso. Identificadores cortos sin espacios (A, B, C...). Encierra siempre las etiquetas de nodos entre comillas; evita paréntesis sin comillas. Incluye una palabra de enlace breve en cada flecha, preservando tipo y dirección de las relaciones. No agregues afirmaciones externas. Devuelve únicamente código Mermaid, sin bloque Markdown ni explicación.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

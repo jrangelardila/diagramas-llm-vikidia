@@ -1,0 +1,37 @@
+```mermaid
+graph LR
+    C01["Ciclo biogeoquímico"] -->|permite| C02["Procesos biológicos"]
+    C01 -->|permite| C03["Procesos geológicos"]
+    C01 -->|permite| C04["Procesos químicos"]
+    C02 -->|realizado por| C10["Ser vivos"]
+    C03 -->|relacionado con| C13["Suelo"]
+    C03 -->|relacionado con| C14["Rocas"]
+    C04 -->|realizado por| C22["Bacterias"]
+    C04 -->|realizado por| C21["Microorganismos"]
+    C10 -->|incorpora elementos| C09["Elementos químicos"]
+    C09 -->|disueltos en| C11["Agua"]
+    C09 -->|presentes en| C12["Atmósfera"]
+    C09 -->|almacenados en| C13["Suelo"]
+    C09 -->|almacenados en| C14["Rocas"]
+    C10 -->|respira| C17["Respiración"]
+    C10 -->|crece| C18["Crecimiento"]
+    C10 -->|muere| C19["Muerte"]
+    C10 -->|se descompone| C20["Descomposición"]
+    C17 -->|regresa elementos| C09
+    C18 -->|regresa elementos| C09
+    C19 -->|regresa elementos| C09
+    C20 -->|regresa elementos| C09
+    C22 -->|realiza transformaciones| C23["Carbono"]
+    C22 -->|realiza transformaciones| C24["Nitrógeno"]
+    C22 -->|realiza transformaciones| C25["Azufre"]
+    C23 -->|pasa de forma| C04
+    C24 -->|pasa de forma| C04
+    C25 -->|pasa de forma| C04
+    C21 -->|realiza transformaciones| C04
+    C27 -->|tiene diferentes velocidades| C28["Respiración"]
+    C28 -->|produce cambios rápidamente| C29["Fotosíntesis"]
+    C28 -->|produce cambios rápidamente| C30["Formación de rocas"]
+    C29 -->|produce cambios rápidamente| C30
+    C30 -->|puede tardar| C31["Erosión de rocas"]
+    C31 -->|puede tardar| C32["Formación y erosión de rocas"]
+```

@@ -1,0 +1,18 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Teclado",
+      "evidencia": "El teclado es un periférico de entrada o dispositivo"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "contenido",
+      "destino": "C01",
+      "etiqueta": "contiene los signos de las cuatro operaciones básicas: suma +, resta -, multiplicación * y división /; también contiene una tecla de Intro o Enter",
+      "evidencia": "también contiene los signos de las cuatro operaciones básicas: suma +, resta -, multiplicación * y división /; también contiene una tecla de Intro o Enter"
+    }
+  ]
+}

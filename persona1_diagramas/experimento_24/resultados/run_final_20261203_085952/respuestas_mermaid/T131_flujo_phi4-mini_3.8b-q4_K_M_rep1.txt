@@ -1,0 +1,10 @@
+```mermaid
+flowchart TD
+    C01[Lavadora] --> C02[Electrodoméstico: Tambor, puerta, panel de control]
+    C01 --> C03[Se utiliza para: Limpiar ropa]
+    C04[Inventor: Henry Sidgier, 1782] --> C05[Diseño original: Tambor con paletas]
+    C05 --> C06[Avance en diseño: Lavadoras se volvieron populares]
+    C06 --> C07[Avance en tecnología: Nuevas características]
+    C03 --> C04[Patente: 1782]
+    C06 --> C07[Características: Temporizadores, LCD, botones programables]
+```

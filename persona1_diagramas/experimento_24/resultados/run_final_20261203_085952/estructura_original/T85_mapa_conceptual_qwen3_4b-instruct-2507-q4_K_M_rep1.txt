@@ -1,0 +1,184 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "arrecife de coral",
+      "evidencia": "Un arrecife de coral es una gran estructura submarina formada por corales vivos y muertos."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "coral pétreo",
+      "evidencia": "En la mayoría de los arrecifes sanos, predominan los corales pétreos."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "exoesqueleto de carbonato de calcio",
+      "evidencia": "Estos corales producen un exoesqueleto de carbonato de calcio."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "áreas tropicales marinas",
+      "evidencia": "Los arrecifes se forman en áreas tropicales marinas (30 grados al norte y al sur del ecu  uador)."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "peces tropicales",
+      "evidencia": "El arrecife actúa como el hogar de muchos peces tropicales y otros animales."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "atracción turística",
+      "evidencia": "Los sistemas de arrecifes de coral son una atracción turística importante debido a la belleza y color de los corales y sus muchos animales asociados."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "buceo",
+      "evidencia": "La gente los mira mientras bucea."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Pulau Tioman",
+      "evidencia": "Un ejemplo de un arrecife de coral se encuentra en Malasia en Pulau Tioman, en el estado de Pahang."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "formación después de la última glaciación",
+      "evidencia": "La mayoría de los arrecifes de coral actuales se formaron después de la última glaciación, cuando el hielo derretido hizo que el nivel del mar subiera e inundara las plataformas continentales."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "menos de 10.000 años",
+      "evidencia": "Esto significa que tienen menos de 10.000 años."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "crecimiento hacia arriba",
+      "evidencia": "A medida que las comunidades de arrecifes de coral se establecen, construyen arrecifes que crecen hacia arriba."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "profundidades del mar",
+      "evidencia": "Los arrecifes de coral también se encuentran en las profundidades del mar, lejos de las plataformas continentales, alrededor de las islas oceánicas y como atolones."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "islas oceánicas de coral",
+      "evidencia": "La gran mayoría de estas islas oceánicas de coral son de origen volcánico."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "ecosistema frágil",
+      "evidencia": "Los arrecifes de coral son ecosistemas frágiles."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "agua tibia y bien iluminada",
+      "evidencia": "Debido a que los corales necesitan agua tibia y bien iluminada por el sol para vivir, a menudo crecen cerca de la parte superior del agua."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "sustancias contaminantes",
+      "evidencia": "a menudo se ven dañados por las sustancias contaminantes y la suciedad que pueden venir de los barcos y de la tierra cercana."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "agua turbia",
+      "evidencia": "La suciedad hace que el agua sea más turbia, lo que disminuye la luz solar e impide vivir a los corales."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "blanqueamiento y muerte de corales",
+      "evidencia": "Los contaminantes pueden blanquear y matar a los corales."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "predominan",
+      "evidencia": "En la mayoría de los arrecifes sanos, predominan los corales pétreos."
+    },
+    {
+      "origen": "C02",
+      "tipo": "producción",
+      "destino": "C03",
+      "etiqueta": "producen",
+      "evidencia": "Estos corales producen un exoesqueleto de carbonato de calcio."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C04",
+      "etiqueta": "se forman en",
+      "evidencia": "Los arrecifes se forman en áreas tropicales marinas (30 grados al norte y al sur del ecuador)."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "actúa como",
+      "evidencia": "El arrecife actúa como el hogar de muchos peces tropicales y otros animales."
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C06",
+      "etiqueta": "es",
+      "evidencia": "Los sistemas de arrecifes de coral son una atracción turística importante debido a la belleza y color de los corales y sus muchos animales asociados."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C07",
+      "etiqueta": "se miran mientras",
+      "evidencia": "La gente los mira mientras bucea."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C08",
+      "etiqueta": "se encuentra en",
+      "evidencia": "Un ejemplo de un arrecife de coral se encuentra en Malasia en Pulau Tioman, en el estado de Pahang."
+    },
+    {
+      "origen": "C01",
+      "tipo": "etapa",
+      "destino": "C09",
+      "etiqueta": "se formaron",
+      "evidencia": "La mayoría de los arrecifes de coral actuales se formaron después de la última glaciación, cuando el hielo derretido hizo que el nivel del mar subiera e inundara las plataformas continentales."
+    },
+    {
+      "origen": "C09",
+      "tipo": "condición",
+      "destino": "C10",
+      "etiqueta": "tienen",
+      "evidencia": "Esto significa que tienen menos de 10.000 años."
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C11",
+      "etiqueta": "crecen",
+      "evidencia": "A medida que las comunidades de arrecifes de coral se establecen, construyen arrecifes que crecen hacia arriba."
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C12",
+      "etiqueta": "se encuentran en",
+      "evidencia": "Los arrecifes de coral también se encuentran en las profundidades del mar, lejos de las plataformas continentales, alrededor de las islas oceánicas y como atolones."
+    },
+    {
+      "origen": "C13",
+      "tipo": "origen",
+      "destino": "C13",
+      "etiqueta": "son de",
+      "evidencia": "La gran mayoría de estas islas oceánicas de coral son de origen volcánico."
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C14",
+      "etiqueta": "son",
+      "evidencia": "Los arrecifes de

@@ -1,0 +1,21 @@
+mindmap
+  Sistema nervioso
+    Unidad básica
+      Neuronas
+    Función principal
+      Captar y procesar señales
+    Uso principal
+      Control y coordinación
+    Uso principal
+      Interacción con medio ambiente
+    Señales generadas
+      Señales químicas y eléctricas
+    División anatómica
+      Sistema nervioso central
+        Protección
+          Meninges
+        Cavidades
+          Ventrículos
+        Líquido circulante
+          Líquido cefalorraquídeo
+      Sistema nervioso periférico

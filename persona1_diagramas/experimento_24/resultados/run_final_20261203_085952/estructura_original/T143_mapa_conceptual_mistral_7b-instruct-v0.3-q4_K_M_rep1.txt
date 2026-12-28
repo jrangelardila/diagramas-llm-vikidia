@@ -1,0 +1,110 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Wi-Fi",
+      "evidencia": "Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "red de área local inalámbrica (WLAN)",
+      "evidencia": "Según la Wi-Fi Alliance, Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "IEEE 802.11b Direct Sequence Spread Spectrum",
+      "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi, y se inventó para sustituir al nombre 'IEEE 802.11b Direct Sequence Spread Spectrum'."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "ordenador",
+      "evidencia": "Wi-Fi se inventó para conectar ordenadores que están cerca unos de otros."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Internet",
+      "evidencia": "hoy en día se utiliza mucho para las conexiones a Internet."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Organización Mundial de la Salud (OMS)",
+      "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "dispositivo de distribución o de red",
+      "evidencia": "Existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red, entre los que destacan los enrutadores, puntos de acceso y repetidores;"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "dispositivo terminal",
+      "evidencia": "y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal, ya sean internas (tarjetas PCI) o externas (USB)."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "banda de radiofrecuencia",
+      "evidencia": "Desde 2013, la mayoría de las redes inalámbricas utilizan una de dos bandas de radiofrecuencia."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "banda de 2,4 GHz",
+      "evidencia": "Una de las bandas está en torno a los 2,4 GHz,"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "banda de 5 GHz",
+      "evidencia": "La otra en los 5 GHz."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "es una especificación de",
+      "evidencia": "Según la Wi-Fi Alliance, Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C03",
+      "etiqueta": "sustituye a",
+      "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi, y se inventó para sustituir al nombre 'IEEE 802.11b Direct Sequence Spread Spectrum'."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C04",
+      "etiqueta": "se utiliza para conectar",
+      "evidencia": "Wi-Fi se inventó para conectar ordenadores que están cerca unos de otros."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "se utiliza para conectarse a",
+      "evidencia": "hoy en día se utiliza mucho para las conexiones a Internet."
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C06",
+      "etiqueta": "afirma que no es peligroso",
+      "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C10",
+      "etiqueta": "está compuesta por",
+      "evidencia": "Desde 2013, la mayoría de las redes inalámbricas utilizan una de dos bandas de radiofrecuencia."
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C11",
+      "etiqueta": "está compuesta por",
+      "evidencia": "Desde 2013, la mayoría de las redes inalámbricas utilizan una de dos bandas de radiofrecuencia."
+    }
+  ]
+}

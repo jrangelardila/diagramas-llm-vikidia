@@ -1,0 +1,20 @@
+flowchart TD
+    A["Frigorífico"] -->|sirve para conservar| B["Alimentos y bebidas"]
+    A -->|conservar a una temperatura baja| C["Temperatura baja"]
+    A -->|permite ralentizar| D["Microorganismos y deterioro de los alimentos"]
+    A -->|ralentizar el crecimiento de microorganismos y el deterioro de los alimentos| E["ralentizar el crecimiento de microorganismos y el deterioro de los alimentos"]
+    A -->|mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C| F["Temperatura interior (2 °C y 8 °C)"]
+    A -->|circula un refrigerante| G["Circuito cerrado"]
+    G --> H["Refrigerante"]
+    H --> I["formado principalmente por"]
+    I --> J["Compresor"]
+    J -->|comprime| H
+    J -->|aumenta su temperatura| J
+    H -->|libera calor al ambiente y se transforma en líquido| K["Condensador"]
+    K -->|reduce rápidamente su presión| L["Dispositivo de expansión"]
+    L -->|disminuye su temperatura| M["Refrigerante frío"]
+    M -->|absorbe el calor del aire y de los alimentos| N["Evaporador"]
+    N -->|vuelve a convertirse en gas| H
+    H -->|expulsando al exterior el calor| O["expulsando al exterior el calor"]
+    J -->|genera calor durante su funcionamiento| O
+    O -->|zonas exteriores más calientes que el ambiente| P["zonas exteriores más calientes que el ambiente"]

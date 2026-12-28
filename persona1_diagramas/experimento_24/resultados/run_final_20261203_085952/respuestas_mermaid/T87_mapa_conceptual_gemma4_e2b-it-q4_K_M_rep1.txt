@@ -1,0 +1,15 @@
+flowchart TD
+    C01["Ciclo biogeoquímico"] -->|circulan| C02["Elementos químicos y compuestos"]
+    C01 -->|intervienen| C06["Procesos biológicos"]
+    C01 -->|intervienen| C07["Procesos geológicos"]
+    C01 -->|intervienen| C08["Procesos químicos"]
+    C01 -->|permiten| C05["Sustancias esenciales para la vida"]
+    C02 -->|en| C04["Partes no vivas de la Tierra"]
+    C03["Seres vivos"] -->|incorporan| C02
+    C03 -->|regresan al medio| C02
+    C14["Microorganismos"] -->|realizan| C15["Carbono"]
+    C14 -->|permiten| C16["Nitrógeno"]
+    C01 -->|conectan| C10["Atmósfera"]
+    C01 -->|conectan| C11["Hidrosfera"]
+    C01 -->|conectan| C12["Litosfera"]
+    C13["Organismos"] -->|incorporan| C02

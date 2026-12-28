@@ -1,0 +1,14 @@
+```mermaid
+flowchart LR
+    C02[La electrónica es una ciencia reciente, comenzó a principios del siglo XX.] --> C01[Electrónica: el flujo de electrones controlado mediante circuitos]
+    C03[En el año 1901 Guglielmo Marconi envió un mensaje desde Europa a América valiéndose de la telegrafía inalámbrica.] --> C04[Radio: transmisión del sonido, teléfono, televisión]
+    C04 --> C03[Investigó y trabajó sobre la transmisión del sonido: radio, teléfono, televisión.]
+    C05[Recibió el Premio Nobel de Física en 1909.] --> C06[Marconi]
+    C07[La radio comercial nació en 1920 en Pittsburgh, Pensilvania, con la emisora KDKA.] --> C08[Radio Comercial]
+    C08 --> C07[Nacimiento en 1920.]
+    C09[Transistores sustituyeron a las válvulas de vacío.] --> C10[Circuitos Integrados (CI)]
+    C10 --> C09[Transistores: reemplazaron a las válvulas de vacío.]
+    C11[Era de la Electrónica: Componentes electrónicos combinados en silicio.] --> C12[Silicio]
+    C12 --> C10[Silicio: base para CI, desarrollo de la electrónica.]
+    C10 --> C11[CI: desarrollo espectacular de la electrónica.]
+```

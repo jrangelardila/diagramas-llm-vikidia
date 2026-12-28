@@ -1,0 +1,22 @@
+```mermaid
+flowchart TD
+    C01["Estilo románico"] -->|pertenece a| C03["Edad Media"]
+    C01 -->|ocurre en| C04["Europa Occidental"]
+    C01 -->|es un tipo de| C02["Arte cristiano"]
+    C01 -->|se desarrolla en| C05["España"]
+    C01 -->|se desarrolla en| C06["Francia"]
+    C01 -->|se desarrolla en| C07["Italia"]
+    C01 -->|se desarrolla en| C08["Alemania"]
+    C01 -->|se inicia en| C09["Lombardía"]
+    C01 -->|se inicia en| C10["Borgoña"]
+    C01 -->|se inicia en| C11["Normandía"]
+    C01 -->|se impulsa por| C12["Cluny"]
+    C01 -->|se impulsa por| C13["Císter"]
+    C01 -->|se impulsa por| C14["Camino de Santiago"]
+    C01 -->|se impulsa por| C15["Iglesia"]
+    C01 -->|realizado por| C16["Arquitectos"]
+    C01 -->|realizado por| C17["Picapedreros"]
+    C01 -->|realizado por| C18["Pintores"]
+    C01 -->|refleja| C19["Sociedad feudal"]
+    C01 -->|refleja| C20["Valores cristianos"]
+```

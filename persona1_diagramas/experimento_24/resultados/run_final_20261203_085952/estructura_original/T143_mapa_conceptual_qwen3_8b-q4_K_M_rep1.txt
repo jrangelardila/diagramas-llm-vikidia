@@ -1,0 +1,23 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Wi-Fi", "evidencia": "Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."},
+    {"id": "C02", "etiqueta": "red de área local inalámbrica (WLAN)", "evidencia": "Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."},
+    {"id": "C03", "etiqueta": "IEEE 802.11b Direct Sequence Spread Spectrum", "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi, y se inventó para sustituir al nombre 'IEEE 802.11b Direct Sequence Spread Spectrum'."},
+    {"id": "C04", "etiqueta": "banda de radiofrecuencia de 2,4 GHz", "evidencia": "Una de las bandas está en torno a los 2,4 GHz, y la otra en los 5 GHz."},
+    {"id": "C05", "etiqueta": "banda de radiofrecuencia de 5 GHz", "evidencia": "La otra está en los 5 GHz."},
+    {"id": "C06", "etiqueta": "interferencias", "evidencia": "Los hornos microondas, los teléfonos DECT y otros dispositivos inalámbricos también utilizan la banda de 2,4 GHz, y a veces causan interferencias que ralentizan las transmisiones."},
+    {"id": "C07", "etiqueta": "Organización Mundial de la Salud (OMS)", "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."},
+    {"id": "C08", "etiqueta": "dispositivos de distribución o de red", "evidencia": "Existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red, entre los que destacan los enrutadores, puntos de acceso y repetidores; y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal, ya sean internas (tarjetas PCI) o externas (USB)."},
+    {"id": "C09", "etiqueta": "dispositivos terminales", "evidencia": "Existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red, entre los que destacan los enrutadores, puntos de acceso y repetidores; y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal, ya sean internas (tarjetas PCI) o externas (USB)."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "clasificación", "destino": "C02", "etiqueta": "es", "evidencia": "Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)."},
+    {"origen": "C01", "tipo": "producción", "destino": "C03", "etiqueta": "sustituyó", "evidencia": "La palabra Wi-Fi es un juego de palabras con hi-fi, y se inventó para sustituir al nombre 'IEEE 802.11b Direct Sequence Spread Spectrum'."},
+    {"origen": "C01", "tipo": "uso", "destino": "C04", "etiqueta": "utiliza", "evidencia": "Una de las bandas está en torno a los 2,4 GHz, y la otra en los 5 GHz."},
+    {"origen": "C01", "tipo": "uso", "destino": "C05", "etiqueta": "utiliza", "evidencia": "La otra está en los 5 GHz."},
+    {"origen": "C01", "tipo": "condición", "destino": "C06", "etiqueta": "causa", "evidencia": "Los hornos microondas, los teléfonos DECT y otros dispositivos inalámbricos también utilizan la banda de 2,4 GHz, y a veces causan interferencias que ralentizan las transmisiones."},
+    {"origen": "C07", "tipo": "propiedad", "destino": "C01", "etiqueta": "afirma que no es peligroso", "evidencia": "La Organización Mundial de la Salud (OMS) afirma que el Wi-Fi no es peligroso."},
+    {"origen": "C01", "tipo": "composición", "destino": "C08", "etiqueta": "incluye", "evidencia": "Existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red, entre los que destacan los enrutadores, puntos de acceso y repetidores; y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal, ya sean internas (tarjetas PCI) o externas (USB)."},
+    {"origen": "C01", "tipo": "composición", "destino": "C09", "etiqueta": "incluye", "evidencia": "Existen varios tipos de dispositivos Wi-Fi, que se pueden dividir en dos grupos: dispositivos de distribución o de red, entre los que destacan los enrutadores, puntos de acceso y repetidores; y dispositivos terminales, que en general son las tarjetas receptoras para conectar a la computadora personal, ya sean internas (tarjetas PCI) o externas (USB)."}
+  ]
+}

@@ -1,0 +1,23 @@
+```mermaid
+flowchart TD
+    C01["flujo de los electrones"] -->|controla| C02["circuitos electrónicos"]
+    C02["circuitos electrónicos"] -->|permite| C03["transmisión de información"]
+    C04["ciencia reciente"] -->|comenzó| C05["inicio del siglo XX"]
+    C05["inicio del siglo XX"] -->|envió| C06["mensaje de Marconi"]
+    C06["mensaje de Marconi"] -->|valiéndose| C07["telegrafía inalámbrica"]
+    C07["telegrafía inalámbrica"] -->|daría lugar| C08["radio"]
+    C09["investigación de Marconi"] -->|trabajó sobre| C08["radio"]
+    C09["investigación de Marconi"] -->|trabajó sobre| C13["radio y televisión"]
+    C10["premio Nobel de Física"] -->|recibió| C09["investigación de Marconi"]
+    C11["válvula de vacío"] -->|permitió| C12["amplificación de señales"]
+    C12["amplificación de señales"] -->|sobre todo| C13["radio y televisión"]
+    C14["radio comercial en Pittsburgh"] -->|nació| C15["emisora KDKA"]
+    C15["emisora KDKA"] -->|apareciendo| C16["receptores de radio electrónicos"]
+    C17["televisión comercial"] -->|comenzó| C16["receptores de radio electrónicos"]
+    C18["aparatos electrónicos de válvulas"] -->|tenían que utilizar| C19["válvulas de vacío"]
+    C20["cristales semiconductores"] -->|podían hacer| C19["válvulas de vacío"]
+    C21["transistor"] -->|sustituyeron| C19["válvulas de vacío"]
+    C22["sustitución de válvulas"] -->|ha producido| C24["desarrollo espectacular de la electrónica"]
+    C23["circuito integrado o chip"] -->|fabricando| C24["desarrollo espectacular de la electrónica"]
+    C24["desarrollo espectacular de la electrónica"] -->|ha producido| C25["era de la electrónica"]
+```

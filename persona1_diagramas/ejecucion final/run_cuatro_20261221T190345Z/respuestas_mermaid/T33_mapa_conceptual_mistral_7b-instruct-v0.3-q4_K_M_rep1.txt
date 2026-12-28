@@ -1,0 +1,24 @@
+ flowchart TD;
+A["Mezcla"]
+B["Elemento químico"]
+C["Compuesto"]
+D["Hidrógeno"]
+E["Nitrógeno"]
+F["Amoníaco"]
+G["Heterogénea"]
+H["Homogénea"]
+I["Disolución"]
+J["Suspensión"]
+K["Aleación"]
+L["Roca"]
+
+A -->|constituido de| B
+A -->|no constituye| C
+D -->|coexiste con| E
+F -->|constituido por| D, E
+A -->|es heterogénea si| G
+A -->|es homogénea si| H
+I -->|se convierte en| A
+I -->|produce| J
+K -->|es una| A
+L -->|es una| A

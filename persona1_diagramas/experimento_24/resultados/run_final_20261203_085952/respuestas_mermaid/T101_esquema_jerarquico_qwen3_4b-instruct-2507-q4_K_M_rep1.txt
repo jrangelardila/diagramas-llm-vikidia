@@ -1,0 +1,23 @@
+mindmap
+  root((Telescopio))
+    clasificación
+      herramienta óptica
+      espejos curvos
+      lentes
+      diseño combinado
+    composición
+      refractores
+      reflectores
+      catadióptricos
+    fases
+      captación de luz
+      enfocamiento
+      observación
+    detalles
+      aberraciones cromáticas
+      punto focal
+      diseño sencillo y estable
+      capacidad para observar objetos lejanos y débiles
+      diseño más común: reflector newtoniano
+      compactos y versátiles
+      tipos: Schmidt-Cassegrain, Maksutov-Cassegrain

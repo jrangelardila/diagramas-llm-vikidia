@@ -1,0 +1,48 @@
+ El código Mermaid que sigue corrige el error de sintaxis que se presenta en el código original:
+
+```
+graph LR
+subgraph C01
+    Wi-Fi((Wi-Fi))
+end
+subgraph C02
+    red_WLAN((red de área local inalámbrica (WLAN)))
+end
+subgraph C03
+    IEEE_802_11b_Direct_Sequence_Spread_Spectrum((IEEE 802.11b Direct Sequence Spread Spectrum))
+end
+subgraph C04
+    ordenador((ordenador))
+end
+subgraph C05
+    Internet((Internet))
+end
+subgraph C06
+    OMS((Organización Mundial de la Salud (OMS)))
+end
+subgraph C07
+    dispositivo_de_distribucion_o_red((dispositivo de distribución o de red))
+end
+subgraph C08
+    dispositivo_terminal((dispositivo terminal))
+end
+subgraph C09
+    banda_radiofrecuencia((banda de radiofrecuencia))
+end
+subgraph C10
+    banda_2_4_GHz((banda de 2,4 GHz))
+end
+subgraph C11
+    banda_5_GHz((banda de 5 GHz))
+end
+
+Wi-Fi -->|clasificación| red_WLAN
+Wi-Fi -->|producción| IEEE_802_11b_Direct_Sequence_Spread_Spectrum
+Wi-Fi -->|uso| ordenador
+Wi-Fi -->|uso| Internet
+red_WLAN -->|propiedad| OMS
+banda_radiofrecuencia -->|composición| banda_2_4_GHz
+banda_radiofrecuencia -->|composición| banda_5_GHz
+```
+
+El error que se presentaba estaba en la etiqueta `endsubgrap` que se cambia por `end` para que Mermaid lo pueda interpretar correctamente.

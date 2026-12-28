@@ -1,0 +1,23 @@
+ ```mermaid
+flowchart LR
+
+Subgraph Periféricos
+    C02(Periférico de ordenador)
+    C03(Cable)
+    C04(Impresora de red)
+End
+
+Subgraph Impresoras
+    C01(Impresora)
+    C05(Tóner)
+    C06(Impresora láser)
+    C07(Impresora de tinta)
+End
+
+C01 -->|es un| C02
+C01 -->|utiliza| C05
+C03 -->|están permanentemente unidas| C01
+C04 -->|son| C01
+C06 -->|son| C01
+C07 -->|son| C01
+```

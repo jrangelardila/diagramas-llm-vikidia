@@ -1,0 +1,19 @@
+```
+mindmap
+  Sistema nervioso
+    Neuronas
+      Captan y procesan señales
+      Coordinan acciones
+      Usan señales químicas y eléctricas
+    Sistema nervioso
+      Capa principal es captar y procesar señales
+      Ejerce control y coordinación
+      Permite interacción con el medio ambiente
+      Más rápido que vegetales, hongos, mohos o algas
+      Compuesto por neuronas
+    Sistema nervioso central
+      Formado por encéfalo y médula espinal
+      Protegido por meninges
+      Contiene ventrículos con líquido cefalorraquídeo
+    Sistema nervioso periférico
+```

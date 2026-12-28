@@ -1,0 +1,204 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "civilización incaica",
+      "evidencia": "La civilización incaica fue una de las grandes civilizaciones de la América precolombina."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Andes",
+      "evidencia": "Se desarrolló en los Andes"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Cusco",
+      "evidencia": "tuvo como centro político la ciudad de Cusco, en el actual Perú."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Tahuantinsuyo o Tawantinsuyu",
+      "evidencia": "Su Estado, conocido como Tahuantinsuyo o Tawantinsuyu, llegó a controlar una enorme extensión de la cordillera de los Andes"
+    },
+    {
+      "id": "C05",
+     ",
+      "evidencia": "llegó a controlar una enorme extensión de la cordillera de los Andes, desde el sur de Colombia y Ecuador hasta zonas de Chile y Argentina, pasando por Perú y Bolivia."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "economía basada en agricultura y trabajo organizado",
+      "evidencia": "Su economía se basaba principalmente en la agricultura y en el trabajo organizado por las comunidades."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "red de caminos",
+      "evidencia": "desarrollaron una extensa red de caminos"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "obras de ingeniería",
+      "evidencia": "grandes obras de ingeniería"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "arquitectura de piedra",
+      "evidencia": "arquitectura de piedra"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "tejidos",
+      "evidencia": "tejidos"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "metalurgia",
+      "evidencia": "metalurgia"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "sistemas para registrar información mediante quipus",
+      "evidencia": "sistemas para registrar información mediante quipus"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "sociedades andinas anteriores",
+      "evidencia": "Los Andes estaban habitados por numerosas sociedades."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "culturas destacadas",
+      "evidencia": "Entre ellas destacaron Chavín, Nazca, Moche, Wari, Tiwanaku y Chimú."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "conocimientos heredados",
+      "evidencia": "Los incas heredaron muchos conocimientos de estas sociedades anteriores y los incorporaron a su propio Estado."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "influencia en agricultura, construcción, tejidos y organización territorial",
+      "evidencia": "La influencia de las culturas anteriores fue especialmente importante en la agricultura, la construcción, los tejidos y la organización de los territorios."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "evolución de sociedades andinas",
+      "evidencia": "El Imperio inca no apareció de repente, sino que fue el resultado de una larga evolución de las sociedades andinas."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "redes políticas y económicas de los Wari",
+      "evidencia": "los Wari ya habían creado redes políticas y económicas de gran extensión siglos antes de la expansión de los incas."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C02",
+      "etiqueta": "se desarrolló en",
+      "evidencia": "Se desarrolló en los Andes"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C03",
+      "etiqueta": "tuvo como centro político",
+      "evidencia": "tuvo como centro político la ciudad de Cusco, en el actual Perú."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "tuvo como Estado",
+      "evidencia": "Su Estado, conocido como Tahuantinsuyo o Tawantinsuyu, llegó a controlar una enorme extensión de la cordillera de los Andes"
+    },
+    {
+      "origen": "C04",
+      "tipo": "localización",
+      "destino": "C05",
+      "etiqueta": "controló desde",
+      "evidencia": "llegó a controlar una enorme extensión de la cordillera de los Andes, desde el sur de Colombia y Ecuador hasta zonas de Chile y Argentina, pasando por Perú y Bolivia."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "se basó en",
+      "evidencia": "Su economía se basaba principalmente en la agricultura y en el trabajo organizado por las comunidades."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C07",
+      "etiqueta": "desarrolló",
+      "evidencia": "desarrollaron una extensa red de caminos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C08",
+      "etiqueta": "desarrolló",
+      "evidencia": "grandes obras de ingeniería"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C09",
+      "etiqueta": "desarrolló",
+      "evidencia": "arquitectura de piedra"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C10",
+      "etiqueta": "desarrolló",
+      "evidencia": "tejidos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C11",
+      "etiqueta": "desarrolló",
+      "evidencia": "metalurgia"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C12",
+      "etiqueta": "desarrolló",
+      "evidencia": "sistemas para registrar información mediante quipus"
+    },
+    {
+      "origen": "C13",
+      "tipo": "asociación",
+      "destino": "C14",
+      "etiqueta": "estaban habitadas por",
+      "evidencia": "Los Andes estaban habitados por numerosas sociedades. Entre ellas destacaron Chavín, Nazca, Moche, Wari, Tiwanaku y Chimú."
+    },
+    {
+      "origen": "C13",
+      "tipo": "causa",
+      "destino": "C15",
+      "etiqueta": "heredaron",
+      "evidencia": "Los incas heredaron muchos conocimientos de estas sociedades anteriores y los incorporaron a su propio Estado."
+    },
+    {
+      "origen": "C13",
+      "tipo": "influencia",
+      "destino": "C16",
+      "etiqueta": "fue importante en",
+      "evidencia": "La influencia de las culturas anteriores fue especialmente importante en la agricultura, la construcción, los tejidos y la organización de los territorios."
+    },
+    {
+      "origen": "C01",
+      "tipo": "etapa",
+      "destino": "C17",
+      "etiqueta": "fue resultado de",
+      "evidencia": "El Imperio inca no apareció de repente, sino que fue el resultado de una larga evolución de las sociedades andinas."
+    },
+    {
+      "origen": "C14",
+      "tipo": "causa",
+      "destino": "C18",
+      "etiqueta": "

@@ -1,0 +1,163 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Refracción",
+      "evidencia": "La refracción es el cambio de dirección de una onda"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Cambio de velocidad",
+      "evidencia": "provocado por el cambio de velocidad de la onda"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Ondas sonoras",
+      "evidencia": "Ejemplos de ondas sonoras"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Ondas luminosas",
+      "evidencia": "Ejemplos de ondas sonoras y las ondas luminosas"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Medio transparente",
+      "evidencia": "cuando una onda pasa de un medio transparente a otro medio transparente"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Aire",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Agua",
+      "evidimiento": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Luz",
+      "evidencia": "cuando una onda luminosa viaja a través del aire"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Doblar del rayo",
+      "evidencia": "el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Pajita en agua",
+      "evidencia": "colocar una pajita en un vaso de agua"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Cambio de densidad",
+      "evidencia": "se debe al cambio de densidad del medio"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Lentes",
+      "evidencia": "Las lentes funcionan por refracción"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Prisma",
+      "evidencia": "cuando la luz se refracta en un prisma"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Colores del arco iris",
+      "evidencia": "se divide en los colores del arco iris"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Cambio de dirección",
+      "evidencia": "cambia de dirección"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Índice de refracción",
+      "evidencia": "cuando vuelve al medio menos denso (con un índice de refracción más bajo)"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C02",
+      "etiqueta": "provoca",
+      "evidencia": "provocado por el cambio de velocidad de la onda"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "produce",
+      "evidencia": "Ejemplos de ondas sonoras y las ondas luminosas"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C12",
+      "etiqueta": "utiliza",
+      "evidencia": "Las lentes funcionan por refracción"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C08",
+      "etiqueta": "transforma",
+      "evidencia": "cuando la luz se refracta en un prisma"
+    },
+    {
+      "origen": "C08",
+      "tipo": "transformación",
+      "destino": "C14",
+      "etiqueta": "divide",
+      "evidencia": "se divide en los colores del arco iris"
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C06",
+      "etiqueta": "en",
+      "evidencia": "cuando una onda pasa de un medio transparente a otro medio transparente"
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C07",
+      "etiqueta": "en",
+      "evidencia": "entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "origen": "C08",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "se dobla",
+      "evidencia": "el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "origen": "C09",
+      "tipo": "condición",
+      "destino": "C16",
+      "etiqueta": "requiere",
+      "evidencia": "cuando vuelve al medio menos denso (con un índice de refracción más bajo)"
+    },
+    {
+      "origen": "C10",
+      "tipo": "asociación",
+      "destino": "C11",
+      "etiqueta": "relacionada con",
+      "evidencia": "la pajita parece doblarse en la superficie del agua"
+    },
+    {
+      "origen": "C11",
+      "tipo": "causa",
+      "destino": "C01",
+      "etiqueta": "provoca",
+      "evidencia": "se debe al cambio de densidad del medio"
+    }
+  ]
+}

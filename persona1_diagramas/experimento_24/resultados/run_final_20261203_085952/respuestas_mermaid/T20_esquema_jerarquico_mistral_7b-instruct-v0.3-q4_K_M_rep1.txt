@@ -1,0 +1,28 @@
+ ```mermaid
+mindmap
+  root("Sistema nervioso")
+  subdiagram("Función")
+    neuronas("Neuronas")
+  end
+  subdiagram("Anatomía")
+    subdiagram("Sistema nervioso central")
+      enccefalo("Encéfalo")
+      medula_espinal("Médula espinal")
+    end
+    subdiagram("Sistema nervioso periférico")
+      not("No se menciona explícitamente, pero se puede inferir que es cualquier otra parte del sistema nervioso que no sea el sistema nervioso central.")
+    end
+  end
+  subdiagram("Relaciones")
+    subdiagram("es formado por")
+      neuronas("Neuronas") --|> enccefalo("Encéfalo")
+      neuronas("Neuronas") --|> medula_espinal("Médula espinal")
+    end
+    subdiagram("forma")
+      enccefalo("Encéfalo") --|> root("Sistema nervioso")
+      medula_espinal("Médula espinal") --|> root("Sistema nervioso")
+    end
+    subdiagram("no es")
+      not("No se menciona explícitamente, pero se puede inferir que es cualquier otra parte del sistema nervioso que no sea el sistema nervioso central.") --|> root("Sistema nervioso")
+    end
+```

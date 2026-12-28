@@ -1,0 +1,28 @@
+```mermaid
+graph LR
+    C01["Frigorífico"] --> C09["Calor"]:extraer
+    C01 --> C15["Alimentos"]:conservar
+    C01 --> C16["Bebidas"]:conservar
+    C02["Termodinámica"] --> C01:basado en
+    C03["Circuito cerrado"] --> C04["Compresor"]:forma parte de
+    C03 --> C05["Condensador"]:forma parte de
+    C03 --> C06["Dispositivo de expansión"]:forma parte de
+    C03 --> C07["Evaporador"]:forma parte de
+    C03 --> C08["Refrigerante"]:forma parte de
+    C04 --> C09:transformar
+    C05 --> C09:liberar
+    C06 --> C09:disminuir
+    C07 --> C09:absorber
+    C08 --> C09:transformar
+    C09 --> C10["Temperatura"]:en
+    C09 --> C11["Aparato"]:en
+    C09 --> C13["Ambiente"]:en
+    C10 --> C01:entre
+    C11 --> C01:porque
+    C12 --> C01:según
+    C13 --> C01:en
+    C14 --> C01:en
+    C14 --> C09:del
+    C15 --> C01:a
+    C16 --> C01:a
+```

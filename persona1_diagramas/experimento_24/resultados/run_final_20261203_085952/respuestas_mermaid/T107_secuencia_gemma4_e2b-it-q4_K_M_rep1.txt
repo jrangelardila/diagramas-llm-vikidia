@@ -1,0 +1,37 @@
+```mermaid
+sequenceDiagram
+    participant G as Griegos
+    participant T as Troyanos
+    participant H as Homero
+    participant S as Schliemann
+    participant P as Paris
+    participant A as Afrodita
+    participant M as Menelao
+    participant H_A as Helena
+    participant O as Odiseo
+
+    G->>T: Conflicto entre
+    G->>T: Conflicto entre
+
+    G->>H: Historia conocida a través de
+    H->>H: Ilíada y la Odisea
+
+    S->>T: Descubrimiento de restos de Troya
+
+    P->>A: Entregó manzana de oro
+    A->>H_A: Prometió amor a Helena
+
+    P->>T: Se llevó a Helena a Troya
+    M->>G: Declaró la guerra para recuperar Helena
+
+    Note over G, T: Guerra de diez años
+
+    G->>T: Construyeron caballo de madera
+    T->>T: Creyeron que era un regalo e introdujeron
+
+    Note over G, T: Ejército griego entra a Troya
+
+    O->>G: Ideó estrategia del caballo
+
+    Note over G, T: Conquista de Troya
+```

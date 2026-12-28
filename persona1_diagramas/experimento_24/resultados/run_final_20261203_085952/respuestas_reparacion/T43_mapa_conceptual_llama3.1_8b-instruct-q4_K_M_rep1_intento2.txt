@@ -1,0 +1,8 @@
+```mermaid
+flowchart
+    A[Electricidad] -->|manifiesta|> B[Cargas eléctricas]
+    B[Cargas eléctricas] -->|origen|> C[Generador de electricidad]
+    C[Generador de electricidad] -->|transportar|> D[Circuito eléctrico]
+    D[Circuito eléctrico] -->|convierte|> E[Motor]
+    D[Circuito eléctrico] -->|convierte|> F[Pila o batería]
+```

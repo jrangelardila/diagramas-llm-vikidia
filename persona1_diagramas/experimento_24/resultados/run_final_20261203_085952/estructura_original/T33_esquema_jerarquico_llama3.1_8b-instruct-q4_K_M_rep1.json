@@ -1,0 +1,179 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Mezcla",
+      "evidencia": "En química, una mezcla es una sustancia que se compone de dos o más sustancias más simples."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Sustancia",
+      "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Elemento químico",
+      "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Compuesto",
+      "evidencia": "Un compuesto está formado por dos o más clases de átomos conectados entre sí."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Amoníaco",
+      "evidencia": "que está formado por átomos de hidrógeno y nitrógeno unidos químicamente."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Heterogénea",
+      "evidencia": "Una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea,"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Homogénea",
+      "evidencia": "una donde los componentes no se pueden distinguir uno de otro se llama homogénea."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Disolución",
+      "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Sustancia",
+      "evidencia": "Si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve y entonces forma una disolución,"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Suspensión",
+      "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Aleación",
+      "evidencia": "Los sólidos también pueden ser mezclas. Las aleaciones son mezclas."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Roca",
+      "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Mineral",
+      "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Elemento",
+      "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Compuesto",
+      "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "está compuesta de",
+      "evidencia": "una mezcla es una sustancia que se compone de dos o más sustancias más simples."
+    },
+    {
+      "origen": "C02",
+      "tipo": "clasificación",
+      "destino": "C03",
+      "etiqueta": "puede ser",
+      "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos."
+    },
+    {
+      "origen": "C02",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "puede ser",
+      "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos."
+    },
+    {
+      "origen": "C04",
+      "tipo": "transformación",
+      "destino": "C05",
+      "etiqueta": "está formado por",
+      "evidencia": "que está formado por átomos de hidrógeno y nitrógeno unidos químicamente."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C06",
+      "etiqueta": "se llama",
+      "evidencia": "Una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C07",
+      "etiqueta": "se llama",
+      "evidencia": "una donde los componentes no se pueden distinguir uno de otro se llama homogénea."
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C08",
+      "etiqueta": "se llama",
+      "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución."
+    },
+    {
+      "origen": "C09",
+      "tipo": "transformación",
+      "destino": "C08",
+      "etiqueta": "se llama",
+      "evidencia": "Si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve y entonces forma una disolución,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C10",
+      "etiqueta": "se llama",
+      "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión."
+    },
+    {
+      "origen": "C11",
+      "tipo": "ejemplo",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Las aleaciones son mezclas."
+    },
+    {
+      "origen": "C12",
+      "tipo": "ejemplo",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C13",
+      "etiqueta": "está formada de",
+      "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C14",
+      "etiqueta": "está formada de",
+      "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C15",
+      "etiqueta": "está formada de",
+      "evidencia": "Por lo tanto, una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente."
+    }
+  ]
+}

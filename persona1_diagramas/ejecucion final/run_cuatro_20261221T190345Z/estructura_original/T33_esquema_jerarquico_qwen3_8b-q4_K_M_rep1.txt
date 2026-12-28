@@ -1,0 +1,48 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Mezcla", "evidencia": "una mezcla es una sustancia que se compone de dos o más sustancias más simples"},
+    {"id": "C02", "etiqueta": "Sustancia más simple", "evidencia": "una mezcla es una sustancia que se compone de dos o más sustancias más simples"},
+    {"id": "C03", "etiqueta": "Elemento químico", "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos"},
+    {"id": "C04", "etiqueta": "Compuesto", "evidencia": "Estas sustancias pueden ser elementos químicos o compuestos"},
+    {"id": "C05", "etiqueta": "Líquido", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"id": "C06", "et
+    {"id": "C07", "etiqueta": "Sólido", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"id": "C08", "etiqueta": "Gas", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"id": "C09", "etiqueta": "Compuesto", "evidencia": "un compuesto está formado por dos o más clases de átomos conectados entre sí"},
+    {"id": "C10", "etiqueta": "Hidrógeno", "evidencia": "una mezcla de los gases hidrógeno y nitrógeno"},
+    {"id": "C11", "etiqueta": "Nitrógeno", "evidencia": "una mezcla de los gases hidrógeno y nitrógeno"},
+    {"id": "C12", "etiqueta": "Amoníaco", "evidencia": "el compuesto llamado amoníaco (NH3)"},
+    {"id": "C13", "etiqueta": "Mezcla heterogénea", "evidencia": "una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea"},
+    {"id": "C14", "etiqueta": "Mezcla homogénea", "evidencia": "una donde los componentes no se pueden distinguir uno de otro se llama homogénea"},
+    {"id": "C15", "etiqueta": "Disolución", "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución"},
+    {"id": "C16", "etiqueta": "Azúcar", "evidencia": "si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve"},
+    {"id": "C17", "etiqueta": "Suspensión", "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión"},
+    {"id": "C18", "etiqueta": "Sólido", "evidencia": "Los sólidos también pueden ser mezclas"},
+    {"id": "C19", "etiqueta": "Aleación", "evidencia": "Las aleaciones son mezclas"},
+    {"id": "C20", "etiqueta": "Roca", "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales"},
+    {"id": "C21", "etiqueta": "Mineral", "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales"},
+    {"id": "C22", "etiqueta": "Elemento y/o compuesto", "evidencia": "una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente"}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "composición", "destino": "C02", "etiqueta": "compuesta por", "evidencia": "una mezcla es una sustancia que se compone de dos o más sustancias más simples"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C05", "etiqueta": "puede ser", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C06", "etiqueta": "puede ser", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C08", "etiqueta": "puede ser", "evidencia": "Una mezcla puede estar formada por líquidos, sólidos o gases"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C09", "etiqueta": "puede ser", "evidencia": "un compuesto está formado por dos o más clases de átomos conectados entre sí"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C13", "etiqueta": "puede ser", "evidencia": "una mezcla donde las diferentes partes se pueden distinguir fácilmente se llama heterogénea"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C14", "etiqueta": "puede ser", "evidencia": "una donde los componentes no se pueden distinguir uno de otro se llama homogénea"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C15", "etiqueta": "puede ser", "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C17", "etiqueta": "puede ser", "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C19", "etiqueta": "puede ser", "evidencia": "Los sólidos también pueden ser mezclas"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C20", "etiqueta": "puede ser", "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales"},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C22", "etiqueta": "puede ser", "evidencia": "una mezcla está formada de dos o más elementos y/o compuestos que no se combinan químicamente"},
+    {"origen": "C09", "tipo": "producción", "destino": "C12", "etiqueta": "formado por", "evidencia": "el compuesto llamado amoníaco (NH3)"},
+    {"origen": "C09", "tipo": "producción", "destino": "C10", "etiqueta": "formado por", "evidencia": "un compuesto está formado por dos o más clases de átomos conectados entre sí"},
+    {"origen": "C09", "tipo": "producción", "destino": "C11", "etiqueta": "formado por", "evidencia": "un compuesto está formado por dos o más clases de átomos conectados entre sí"},
+    {"origen": "C01", "tipo": "producción", "destino": "C16", "etiqueta": "formado por", "evidencia": "si al agua se le añade azúcar, se forma una mezcla, luego el azúcar se disuelve"},
+    {"origen": "C01", "tipo": "producción", "destino": "C15", "etiqueta": "formado por", "evidencia": "Si en una mezcla, una sustancia se disuelve en la otra, se llama disolución"},
+    {"origen": "C01", "tipo": "producción", "destino": "C17", "etiqueta": "formado por", "evidencia": "Si la sustancia no se disuelve, la mezcla se llama una suspensión"},
+    {"origen": "C01", "tipo": "producción", "destino": "C19", "etiqueta": "formado por", "evidencia": "Los sólidos también pueden ser mezclas"},
+    {"origen": "C01", "tipo": "producción", "destino": "C20", "etiqueta": "formado por", "evidencia": "Muchos tipos de rocas son mezclas de diferentes minerales"}
+  ]
+}

@@ -1,0 +1,18 @@
+ ```
+graph LR
+A[Refracción] --> B[Ondas]
+B --> C[Aire]
+B --> D[Agua]
+C --> A
+D --> A
+A --> E[Luz]
+E --> F[Luz en aire]
+F --> G[Luz en agua]
+G --> A
+A --> H[Pajita]
+H --> I[En vaso de agua]
+I --> A
+A --> J[Lente]
+K[Rayo de luz] --> L[Prisma]
+L --> M[Arco iris]
+```

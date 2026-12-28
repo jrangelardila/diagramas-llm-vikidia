@@ -1,0 +1,97 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Refracción",
+      "evidencia": "La refracción es el cambio de dirección de una onda, provocado por el cambio de velocidad de la onda."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Ondas",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Aire",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Agua",
+      "evidencia": "Entre los distintos tipos de medios se encuentra el agua."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Luz",
+      "evidencia": "Cuando una onda luminosa viaja a través del aire y luego pasa al agua, la onda se ralentizará y cambiará de dirección."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Pajita",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Lente",
+      "evidencia": "Las lentes funcionan por refracción."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C02",
+      "etiqueta": "produce",
+      "evidencia": "La refracción es el cambio de dirección de una onda."
+    },
+    {
+      "origen": "C02",
+      "tipo": "asociación",
+      "destino": "C03",
+      "etiqueta": "es un ejemplo de",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas."
+    },
+    {
+      "origen": "C02",
+      "tipo": "asociación",
+      "destino": "C04",
+      "etiqueta": "es un ejemplo de",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas."
+    },
+    {
+      "origen": "C03",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "occurre en",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección."
+    },
+    {
+      "origen": "C04",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "occurre en",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección."
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C01",
+      "etiqueta": "es causado por",
+      "evidencia": "Cuando una onda luminosa viaja a través del aire y luego pasa al agua, la onda se ralentizará y cambiará de dirección."
+    },
+    {
+      "origen": "C06",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "es un ejemplo de",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua."
+    },
+    {
+      "origen": "C07",
+      "tipo": "propiedad",
+      "destino": "C01",
+      "etiqueta": "funciona por",
+      "evidencia": "Las lentes funcionan por refracción."
+    }
+  ]
+}

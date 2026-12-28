@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "corpus_eso.schema.json",
+  "title": "Corpus de textos curriculares de ESO con referencia semántica",
+  "description": "Estructura del corpus usado para generar diagramas con modelos de lenguaje y evaluar su fidelidad semántica.",
+  "type": "object",
+  "required": [
+    "metadatos",
+    "textos"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "metadatos": {
+      "type": "object",
+      "required": [
+        "nombre",
+        "version",
+        "fecha_creacion",
+        "descripcion",
+        "fuente",
+        "tipos_relacion",
+        "tipos_diagrama"
+      ],
+      "properties": {
+        "nombre": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+$"
+        },
+        "fecha_creacion": {
+          "type": "string",
+          "format": "date"
+        },
+        "descripcion": {
+          "type": "string"
+        },
+        "fuente": {
+          "type": "object",
+          "required": [
+            "repositorio",
+            "licencia",
+            "url_licencia"
+          ],
+          "properties": {
+            "repositorio": {
+              "type": "string"
+            },
+            "licencia": {
+              "type": "string"
+            },
+            "url_licencia": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "tipos_relacion": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "tipos_diagrama": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tipo_diagrama"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "textos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/texto"
+      }
+    }
+  },
+  "$defs": {
+    "tipo_diagrama": {
+      "type": "string",
+      "enum": [
+        "flujo",
+        "secuencia",
+        "mapa_conceptual",
+        "esquema_jerarquico"
+      ]
+    },
+    "id_concepto": {
+      "type": "string",
+      "pattern": "^C\\d{2}$"
+    },
+    "texto": {
+      "type": "object",
+      "required": [
+        "id",
+        "titulo",
+        "materia",
+        "curso_propuesto",
+        "tipo_texto",
+        "url_fuente",
+        "fuente",
+        "texto",
+        "num_palabras",
+        "conceptos",
+        "relaciones",
+        "diagramas_esperados",
+        "diagrama_recomendado",
+        "conjunto",
+        "revision_referencia",
+        "validacion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^T\\d{2,3}$"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "materia": {
+          "type": "string",
+          "enum": [
+            "Biología y Geología",
+            "Geografía e Historia",
+            "Física y Química",
+            "Tecnología y Digitalización",
+            "Matemáticas",
+            "Lengua Castellana y Literatura",
+            "Otra"
+          ]
+        },
+        "curso_propuesto": {
+          "type": "string",
+          "pattern": "^[1-4]\\.º ESO$"
+        },
+        "tipo_texto": {
+          "type": "string",
+          "enum": [
+            "explicacion",
+            "procedimiento",
+            "tema",
+            "fragmento_unidad_didactica"
+          ]
+        },
+        "url_fuente": {
+          "type": "string",
+          "format": "uri",
+          "description": "Enlace directo y permanente a la versión exacta del artículo de la que se tomó el texto."
+        },
+        "fuente": {
+          "type": "object",
+          "required": [
+            "articulo",
+            "url",
+            "revision",
+            "parrafos_seleccionados",
+            "fecha_consulta",
+            "licencia",
+            "modificaciones"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "articulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "url_revision": {
+              "type": "string",
+              "format": "uri"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "parrafos_seleccionados": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 1
+            },
+            "fecha_consulta": {
+              "type": "string",
+              "format": "date"
+            },
+            "licencia": {
+              "type": "string"
+            },
+            "modificaciones": {
+              "type": "string"
+            }
+          }
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 50
+        },
+        "num_palabras": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "conceptos": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "etiqueta",
+              "sinonimos",
+              "evidencia"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id_concepto"
+              },
+              "etiqueta": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sinonimos": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "evidencia": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "relaciones": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "origen",
+              "tipo",
+              "destino",
+              "etiqueta",
+              "evidencia"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^R\\d{2}$"
+              },
+              "origen": {
+                "$ref": "#/$defs/id_concepto"
+              },
+              "tipo": {
+                "type": "string",
+                "enum": [
+                  "es_un",
+                  "parte_de",
+                  "tiene_fase",
+                  "precede",
+                  "causa",
+                  "produce",
+                  "utiliza",
+                  "tiene",
+                  "no_tiene",
+                  "realiza",
+                  "transforma_en",
+                  "ubicado_en",
+                  "ejemplo_de",
+                  "se_relaciona_con"
+                ]
+              },
+              "destino": {
+                "$ref": "#/$defs/id_concepto"
+              },
+              "etiqueta": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidencia": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "secuencia": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "pasos",
+                "origen_del_orden",
+                "justificacion"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "pasos": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/id_concepto"
+                  },
+                  "minItems": 2
+                },
+                "origen_del_orden": {
+                  "type": "string",
+                  "enum": [
+                    "texto",
+                    "inferido"
+                  ]
+                },
+                "justificacion": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "diagramas_esperados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tipo_diagrama"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "diagrama_recomendado": {
+          "$ref": "#/$defs/tipo_diagrama"
+        },
+        "notas": {
+          "type": "string"
+        },
+        "validacion": {
+          "type": "object",
+          "required": [
+            "estado",
+            "anotador",
+            "validadores",
+            "alpha_krippendorff"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "estado": {
+              "type": "string",
+              "enum": [
+                "pendiente",
+                "revisado_consenso_autores",
+                "en_revision",
+                "validado",
+                "descartado"
+              ]
+            },
+            "anotador": {
+              "type": "string"
+            },
+            "validadores": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "alpha_krippendorff": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": -1,
+              "maximum": 1
+            },
+            "observaciones": {
+              "type": "string"
+            }
+          }
+        },
+        "conjunto": {
+          "type": "string",
+          "enum": [
+            "desarrollo",
+            "evaluacion"
+          ],
+          "description": "desarrollo: textos del estudio piloto, textos con afirmaciones discutibles de la fuente y una muestra aleatoria de los nuevos, usados solo para ajustar las instrucciones; evaluacion: textos de la comparación definitiva de modelos."
+        },
+        "revision_referencia": {
+          "type": "string",
+          "enum": [
+            "docentes_comun",
+            "docente_individual",
+            "autores"
+          ],
+          "description": "Quién revisa la referencia: docentes_comun (subconjunto común, tres docentes de la materia), docente_individual (un docente de la materia) o autores (los dos autores, de forma independiente)."
+        }
+      }
+    }
+  }
+}

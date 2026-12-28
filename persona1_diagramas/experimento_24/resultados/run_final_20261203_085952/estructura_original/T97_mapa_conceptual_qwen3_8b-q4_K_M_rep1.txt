@@ -1,0 +1,33 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Panel fotovoltaico", "evidencia": "Un panel o - módulo - solar fotovoltaico es una instalación que permite producir electricidad gracias al Sol."},
+    {"id": "C02", "etiqueta": "Célula fotovoltaica", "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."},
+    {"id": "C03", "etiqueta": "Panel solar térmico", "evidencia": "No debe confundirse con el panel solar térmico, que calienta el agua con el calor del sol."},
+    {"id": "C04", "etiqueta": "Tejado", "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."},
+    {"id": "C05", "etiqueta": "Suelo", "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."},
+    {"id": "C06", "etiqueta": "Orientación hacia el sur", "evidencia": "Es más rentable si está orientado hacia el sur, pero también puede ser al sureste o suroeste."},
+    {"id": "C07", "etiqueta": "Corriente continua", "evidencia": "El panel solar produce corriente continua."},
+    {"id": "C08", "etiqueta": "Inversor", "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."},
+    {"id": "C09", "etiqueta": "Corriente alterna", "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."},
+    {"id": "C10", "etiqueta": "Autoconsumo", "evidencia": "La corriente eléctrica producida de este modo se puede consumir enteramente por el productor (autoconsumo)."},
+    {"id": "C11", "etiqueta": "Distribuidor de electricidad", "evidencia": "Sin embargo, la que sobra puede ser vendida a un distribuidor de electricidad."},
+    {"id": "C12", "etiqueta": "Rendimiento máximo", "evidencia": "El rendimiento de corriente máxima de un panel fotovoltaico es aproximadamente del 20% de la energía luminosa recibida."},
+    {"id": "C13", "etiqueta": "Vegetación circundante", "evidencia": "Cuidando de que no le den las sombras de la vegetación circundante o de otro edificio cercano."},
+    {"id": "C14", "etiqueta": "Edificio cercano", "evidencia": "Cuidando de que no le den las sombras de la vegetación circundante o de otro edificio cercano."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "clasificación", "destino": "C02", "etiqueta": "está formado por", "evidencia": "Está formado por un conjunto de celdas (células fotovoltaicas)."},
+    {"origen": "C01", "tipo": "condición", "destino": "C06", "etiqueta": "orientado hacia", "evidencia": "Es más rentable si está orientado hacia el sur, pero también puede ser al sureste o suroeste."},
+    {"origen": "C01", "tipo": "localización", "destino": "C04", "etiqueta": "instalado en", "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."},
+    {"origen": "C01", "tipo": "localización", "destino": "C05", "etiqueta": "instalado en", "evidencia": "El panel fotovoltaico se puede instalar en un tejado o en el suelo."},
+    {"origen": "C01", "tipo": "producción", "destino": "C07", "etiqueta": "produce", "evidencia": "El panel solar produce corriente continua."},
+    {"origen": "C01", "tipo": "producción", "destino": "C08", "etiqueta": "requiere", "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."},
+    {"origen": "C01", "tipo": "producción", "destino": "C09", "etiqueta": "convierte en", "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."},
+    {"origen": "C01", "tipo": "uso", "destino": "C09", "etiqueta": "usa", "evidencia": "Un inversor convierte la corriente continua en corriente alterna que es la que se usa en instalaciones eléctricas domésticas de las casa y ciudades."},
+    {"origen": "C01", "tipo": "producción", "destino": "C10", "etiqueta": "consume", "evidencia": "La corriente eléctrica producida de este modo se puede consumir enteramente por el productor (autoconsumo)."},
+    {"origen": "C01", "tipo": "intercambio", "destino": "C11", "etiqueta": "vende", "evidencia": "Sin embargo, la que sobra puede ser vendida a un distribuidor de electricidad."},
+    {"origen": "C01", "tipo": "transformación", "destino": "C07", "etiqueta": "produce", "evidencia": "El panel solar produce corriente continua."},
+    {"origen": "C01", "tipo": "condición", "destino": "C13", "etiqueta": "evita sombras de", "evidencia": "Cuidando de que no le den las sombras de la vegetación circundante o de otro edificio cercano."},
+    {"origen": "C01", "tipo": "condición", "destino": "C14", "etiqueta": "evita sombras de", "evidencia": "Cuidando de que no le den las sombras de la vegetación circundante o de otro edificio cercano."}
+  ]
+}

@@ -1,0 +1,28 @@
+case_id,modelo,texto,tipo,conceptos_jhon,relaciones_jhon,fidelidad_jhon,legibilidad_jhon,conceptos_fabian,relaciones_fabian,fidelidad_fabian,legibilidad_fabian,conceptos_consenso,relaciones_consenso,fidelidad_consenso,legibilidad_consenso,total_consenso,puntuacion_acordada_en_reunion
+T101_esquema_jerarquico_llama3.1_8b-instruct-q4_K_M_rep1,llama3.1:8b-instruct-q4_K_M,T101,esquema_jerarquico,1.0,1.0,2.0,2.0,1.0,1.0,2.0,0.0,1.0,1.0,2.0,2.0,6.0,legibilidad: 2
+T101_esquema_jerarquico_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T101,esquema_jerarquico,2.0,0.0,2.0,0.0,2.0,0.0,2.0,2.0,2.0,0.0,2.0,2.0,6.0,legibilidad: 2
+T107_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T107,mapa_conceptual,1.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,1.0,0.5,0.0,0.0,1.5,legibilidad: 0
+T113_mapa_conceptual_gemma4_e2b-it-q4_K_M_rep1,gemma4:e2b-it-q4_K_M,T113,mapa_conceptual,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.5,0.0,0.0,0.0,0.5,legibilidad: 0
+T113_mapa_conceptual_qwen3_8b-q4_K_M_rep1,qwen3:8b-q4_K_M,T113,mapa_conceptual,2.0,2.0,2.0,1.0,1.0,1.0,0.0,1.0,1.5,1.5,0.0,1.0,4.0,fidelidad: 0
+T126_flujo_llama3.1_8b-instruct-q4_K_M_rep1,llama3.1:8b-instruct-q4_K_M,T126,flujo,1.0,0.0,0.0,2.0,1.0,1.0,0.0,0.0,1.0,0.5,0.0,0.0,1.5,legibilidad: 0
+T128_esquema_jerarquico_gemma4_e2b-it-q4_K_M_rep1,gemma4:e2b-it-q4_K_M,T128,esquema_jerarquico,2.0,2.0,2.0,1.0,2.0,0.0,2.0,2.0,2.0,0.0,2.0,1.5,5.5,relaciones: 0
+T128_esquema_jerarquico_llama3.1_8b-instruct-q4_K_M_rep1,llama3.1:8b-instruct-q4_K_M,T128,esquema_jerarquico,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2.0,1.0,0.5,0.5,0.0,2.0,legibilidad: 0
+T128_esquema_jerarquico_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T128,esquema_jerarquico,1.0,0.0,1.0,0.0,1.0,0.0,1.0,2.0,1.0,0.0,1.0,0.0,2.0,legibilidad: 0
+T128_esquema_jerarquico_qwen3_4b-instruct-2507-q4_K_M_rep1,qwen3:4b-instruct-2507-q4_K_M,T128,esquema_jerarquico,2.0,2.0,2.0,1.0,1.0,0.0,1.0,2.0,1.5,2.0,1.5,1.5,6.5,relaciones: 2
+T128_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T128,mapa_conceptual,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2.0,1.0,0.5,0.5,0.0,2.0,legibilidad: 0
+T12_mapa_conceptual_qwen3_4b-instruct-2507-q4_K_M_rep1,qwen3:4b-instruct-2507-q4_K_M,T12,mapa_conceptual,1.0,0.0,0.0,1.0,2.0,1.0,2.0,2.0,1.5,0.5,2.0,1.5,5.5,fidelidad: 2
+T131_flujo_llama3.1_8b-instruct-q4_K_M_rep1,llama3.1:8b-instruct-q4_K_M,T131,flujo,1.0,0.0,1.0,0.0,1.0,1.0,0.0,2.0,1.0,0.5,0.5,0.0,2.0,legibilidad: 0
+T143_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T143,mapa_conceptual,2.0,0.0,1.0,0.0,1.0,1.0,1.0,2.0,1.5,0.5,1.0,2.0,5.0,legibilidad: 2
+T143_mapa_conceptual_qwen3_8b-q4_K_M_rep1,qwen3:8b-q4_K_M,T143,mapa_conceptual,1.0,1.0,0.0,2.0,1.0,1.0,2.0,2.0,1.0,1.0,0.0,2.0,4.0,fidelidad: 0
+T146_flujo_mistral_7b-instruct-v0.3-q4_K_M_rep1,mistral:7b-instruct-v0.3-q4_K_M,T146,flujo,1.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,1.0,0.5,0.0,2.0,3.5,legibilidad: 2
+T146_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T146,mapa_conceptual,1.0,0.0,1.0,0.0,1.0,1.0,1.0,2.0,1.0,0.5,1.0,2.0,4.5,legibilidad: 2
+T20_esquema_jerarquico_llama3.1_8b-instruct-q4_K_M_rep1,llama3.1:8b-instruct-q4_K_M,T20,esquema_jerarquico,1.0,1.0,1.0,0.0,2.0,1.0,2.0,2.0,1.5,1.0,1.5,0.0,4.0,legibilidad: 0
+T20_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T20,mapa_conceptual,2.0,1.0,0.0,0.0,2.0,1.0,2.0,0.0,2.0,1.0,2.0,0.0,5.0,fidelidad: 2
+T33_esquema_jerarquico_mistral_7b-instruct-v0.3-q4_K_M_rep1,mistral:7b-instruct-v0.3-q4_K_M,T33,esquema_jerarquico,1.0,0.0,1.0,2.0,2.0,2.0,2.0,0.0,1.5,2.0,1.5,0.0,5.0,relaciones: 2; legibilidad: 0
+T33_esquema_jerarquico_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T33,esquema_jerarquico,1.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,1.5,0.0,2.0,2.0,5.5,fidelidad: 2; legibilidad: 2
+T73_flujo_gemma4_e2b-it-q4_K_M_rep1,gemma4:e2b-it-q4_K_M,T73,flujo,1.0,0.0,0.0,1.0,2.0,1.0,2.0,2.0,1.5,0.5,0.0,1.5,3.5,fidelidad: 0
+T73_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T73,mapa_conceptual,0.0,0.0,0.0,0.0,2.0,1.0,2.0,2.0,2.0,0.5,0.0,2.0,4.5,conceptos: 2; fidelidad: 0; legibilidad: 2
+T79_esquema_jerarquico_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T79,esquema_jerarquico,1.0,0.0,1.0,0.0,1.0,0.0,0.0,2.0,1.0,0.0,0.5,2.0,3.5,legibilidad: 2
+T87_flujo_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T87,flujo,1.0,0.0,0.0,0.0,1.0,1.0,1.0,2.0,1.0,0.5,0.5,2.0,4.0,legibilidad: 2
+T87_mapa_conceptual_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T87,mapa_conceptual,0.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,0.5,0.5,0.0,0.0,1.0,legibilidad: 0
+T88_esquema_jerarquico_phi4-mini_3.8b-q4_K_M_rep1,phi4-mini:3.8b-q4_K_M,T88,esquema_jerarquico,1.0,0.0,0.0,1.0,2.0,0.0,2.0,2.0,1.5,0.0,2.0,1.5,5.0,fidelidad: 2

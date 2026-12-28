@@ -1,0 +1,216 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "lavadora",
+      "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "electrodoméstico",
+      "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "limpiar ropa",
+      "evidencia": "es un electrodoméstico destinado a limpiar el ropa"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "agua caliente o fría",
+      "evidencia": "mediante el uso de agua caliente o fría y detergentes"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "detergentes",
+      "evidencia": "mediante el uso de agua caliente o fría y detergentes"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "tambor",
+      "evidencia": "Está compuesto por un tambor en el cual se introduce la ropa"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "puerta",
+      "evidencia": "una puerta para su introducción"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "panel de control",
+      "evidencia": "un panel de control para seleccionar diferentes programas de lavado"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "proceso de llenado",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "agitación",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "drenaje",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "centrifugado",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "elimina suciedad y manchas",
+      "evidencia": "estas máquinas eliminan la suciedad y las manchas de nuestra ropa"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "ahorra tiempo y esfuerzo",
+      "evidencia": "ahorrándonos tiempo y esfuerzo"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "invento de Henry Sidgier",
+      "evidencia": "Henry Sidgier patentó su invención: una máquina para lavar ropa"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "máquina con mecanismo de paletas",
+      "evidencia": "una máquina para lavar ropa. Esta máquina era básicamente un tambor con un mecanismo de paletas dentro"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "primera lavadora mecánica en uso común",
+      "evidencia": "Esta fue la primera lavadora mecánica en uso común"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "diseño de Alva Fisher en 1908",
+      "evidencia": "un gran avance llegó con el diseño de Alva Fisher en 1908"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "primer modelo motorizado y autodirigido",
+      "evidencia": "Fisher inventó el primer modelo motorizado y autodirigido"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "llenarse automáticamente",
+      "evidencia": "capaz de llenarse automáticamente y liberar el agua sin ayuda humana"
+    },
+    {
+      "id": "C21",
+      "etiqueta": "más populares entre hogares estadounidenses",
+      "evidencia": "hizo que las lavadoras se volvieran cada vez más populares entre los hogares estadounidenses"
+    },
+    {
+      "id": "C22",
+      "etiqueta": "tecnología moderna",
+      "evidencia": "La tecnología moderna permitió a los fabricantes incorporar nuevas características"
+    },
+    {
+      "id": "C23",
+      "etiqueta": "temporizadores",
+      "evidencia": "incorporar nuevas características como temporizadores"
+    },
+    {
+      "id": "C24",
+      "etiqueta": "pantallas LCD",
+      "evidencia": "incorporar nuevas características como pantallas LCD"
+    },
+    {
+      "id": "C25",
+      "etiqueta": "botones programables",
+      "evidencia": "botones programables para configurar programas diferentes para diferentes tipos de prendas"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "limpiar",
+      "evidencia": "es un electrodoméstico destinado a limpiar el ropa"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "tiene",
+      "evidencia": "Está compuesto por un tambor en el cual se introduce la ropa"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "tiene",
+      "evidencia": "una puerta para su introducción"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "tiene",
+      "evidencia": "un panel de control para seleccionar diferentes programas de lavado"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C03",
+      "etiqueta": "elimina",
+      "evidencia": "estas máquinas eliminan la suciedad y las manchas de nuestra ropa"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C04",
+      "etiqueta": "usa",
+      "evidencia": "mediante el uso de agua caliente o fría y detergentes"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "usa",
+      "evidencia": "mediante el uso de agua caliente o fría y detergentes"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C09",
+      "etiqueta": "realiza",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C10",
+      "etiqueta": "realiza",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C11",
+      "etiqueta": "realiza",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C12",
+      "etiqueta": "realiza",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C14",
+      "etiqueta": "ahorra",
+      "evidencia": "ahorrándonos tiempo y esfuerzo"
+    },
+    {
+      "origen": "C15",
+      "tipo

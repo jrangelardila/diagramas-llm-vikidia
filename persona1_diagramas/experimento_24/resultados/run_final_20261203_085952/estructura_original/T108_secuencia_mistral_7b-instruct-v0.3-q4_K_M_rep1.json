@@ -1,0 +1,107 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Vasco de Gama",
+      "evidencia": "Vasco de Gamma fue un navegante y explorador portugués"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Sines (Portugal)",
+      "evidencia": "Vasco de Gamma nació en Sines (Portugal) alrededor de 1460"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Lisboa",
+      "evidencia": "Fue el 4 de julio de 1497, Vasco de Gamma zarpó de Lisboa con cuatro barcos"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Cabo de Buena Esperanza",
+      "evidencia": "Ningún explorador europeo antes que él había navegado más allá del lugar que hoy se llama Sudáfrica"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Natal",
+      "evidencia": "La tripulación de Da Gama dio a la costa sudafricana que atravesaban el nombre de Natal, que significa 'Navidad' en portugués"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Mozambique",
+      "evidencia": "En enero, la tripulación de da Gama llegó a la actual Mozambique, en la costa oriental africana"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Kenia",
+      "evidencia": "Allí, en Malindi, da Gama contrató a un piloto de la India"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Calicut",
+      "evidencia": "El piloto llevó a los portugueses a la ciudad de Calicut, en la costa suroeste de la India, el 20 de mayo de 1498"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "India",
+      "evidencia": "Es conocido por establecer la presencia comercial y militar portuguesa, y más ampliamente europea, en África Oriental y en la India"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C02",
+      "etiqueta": "nació en",
+      "evidencia": "Vasco de Gamma fue un navegante y explorador portugués, que nació en Sines (Portugal) alrededor de 1460"
+    },
+    {
+      "origen": "C03",
+      "tipo": "orden temporal",
+      "destino": "C04",
+      "etiqueta": "zarpó de",
+      "evidencia": "Fue el 4 de julio de 1497, Vasco de Gamma zarpó de Lisboa con cuatro barcos"
+    },
+    {
+      "origen": "C04",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "atravesó",
+      "evidencia": "Ningún explorador europeo antes que él había navegado más allá del lugar que hoy se llama Sudáfrica"
+    },
+    {
+      "origen": "C05",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "nombró",
+      "evidencia": "La tripulación de Da Gama dio a la costa sudafricana que atravesaban el nombre de Natal, que significa 'Navidad' en portugués"
+    },
+    {
+      "origen": "C06",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "llegó",
+      "evidencia": "En enero, la tripulación de da Gama llegó a la actual Mozambique, en la costa oriental africana"
+    },
+    {
+      "origen": "C07",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "contrató a",
+      "evidencia": "Allí, en Malindi, da Gama contrató a un piloto de la India"
+    },
+    {
+      "origen": "C08",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "llegó",
+      "evidencia": "El piloto llevó a los portugueses a la ciudad de Calicut, en la costa suroeste de la India, el 20 de mayo de 1498"
+    },
+    {
+      "origen": "C09",
+      "tipo": "producción",
+      "destino": "C01",
+      "etiqueta": "estableció",
+      "evidencia": "Es conocido por establecer la presencia comercial y militar portuguesa, y más ampliamente europea, en África Oriental y en la India"
+    }
+  ]
+}

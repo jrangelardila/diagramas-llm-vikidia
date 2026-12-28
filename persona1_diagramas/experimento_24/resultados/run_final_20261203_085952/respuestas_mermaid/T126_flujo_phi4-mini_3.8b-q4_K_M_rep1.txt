@@ -1,0 +1,19 @@
+```mermaid
+flowchart TD
+    A[La electrónica es la rama de la ciencia que estudia el flujo de los electrones y lo controla mediante circuitos electrónicos con el fin de transmitir y almacenar información.] --> B[La electrónica es una ciencia reciente, comenzó a principios del siglo XX.]
+    B --> C[Electrónica]
+    C --> D[Investigó y trabajó sobre la transmisión del sonido: radio, teléfono, televisión.]
+    C --> E[En el año 1901 Guglielmo Marconi envió un mensaje desde Europa a América valiéndose de la telegrafía inalámbrica, lo que más tarde daría lugar a la radio, considerándose a Marconi como su inventor.]
+    E --> F[Recibió el Premio Nobel de Física en 1909.]
+    D --> G[Radio]
+    G --> H[Radio Comercial Nació en 1920 en Pittsburgh, Pensilvania, con la emisora KDKA.]
+    D --> I[Televisión Comercial Comenzó hacia 1946.]
+    I --> J[Válvulas de Vacío]
+    J --> K[Aparatos electrónicos de válvulas eran grandes, caros y producían mucho calor al tener que utilizar numerosas válvulas de vacío.]
+    D --> L[Transistores]
+    L --> M[Transistores sustituyeron a las válvulas de vacío y muchos científicos piensan que el transistor ha sido uno de los descubrimientos más importantes de todos los tiempos.]
+    L --> N[Silicio]
+    N --> O[Fabricando lo que se llama un circuito integrado o chip, lo que ha producido un desarrollo espectacular de la electrónica en todos los campos de nuestra sociedad.]
+    O --> P[Era de la Electrónica]
+    P --> C
+```

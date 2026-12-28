@@ -1,0 +1,47 @@
+```mermaid
+graph LR
+    C01["polis"] -->|era|> C02["ciudad-Estado"]
+    C01 -->|incluía|> C03["moneda"]
+    C01 -->|incluía|> C04["ejército"]
+    C01 -->|incluía|> C05["gobierno"]
+    C01 -->|incluía|> C06["leyes"]
+    C01 -->|incluía|> C07["parte baja"]
+    C01 -->|incluía|> C08["parte alta"]
+    C01 -->|incluía|> C09["ágora"]
+    C01 -->|incluía|> C10["acrópolis"]
+    C01 -->|incluía|> C11["edificios religiosos"]
+    C01 -->|incluía|> C12["aristocracia"]
+    C01 -->|incluía|> C13["gobierno oligárquico"]
+    C01 -->|incluía|> C14["élite"]
+    C01 -->|incluía|> C15["revueltas sociales"]
+    C01 -->|incluía|> C16["esclavitud"]
+    C01 -->|incluía|> C17["campesinos"]
+    C01 -->|incluía|> C18["emigración"]
+    C01 -->|incluía|> C19["economía"]
+    C01 -->|incluía|> C20["agricultura"]
+    C01 -->|incluía|> C21["artesanía"]
+    C01 -->|incluía|> C22["comercio"]
+    C01 -->|incluía|> C23["hoplitas"]
+    C02 -->|se organizaba en|> C01
+    C03 -->|era independiente|> C01
+    C04 -->|era independiente|> C01
+    C05 -->|era independiente|> C01
+    C06 -->|era independiente|> C01
+    C07 -->|se diferenciaban|> C01
+    C08 -->|se diferenciaban|> C01
+    C09 -->|se situaban alrededor|> C01
+    C10 -->|se situaban en|> C01
+    C11 -->|se situaban en|> C01
+    C12 -->|existía un gobierno|> C01
+    C13 -->|existía un gobierno|> C01
+    C14 -->|compuesto por|> C01
+    C15 -->|contra el poder|> C01
+    C16 -->|por la costumbre|> C01
+    C17 -->|vivían en la miseria|> C01
+    C18 -->|obligó a emigrar|> C01
+    C19 -->|desarrolló la economía|> C01
+    C20 -->|desarrolló la agricultura|> C01
+    C21 -->|desarrolló la artesanía|> C01
+    C22 -->|desarrolló el comercio|> C01
+    C23 -->|permitió a los ciudadanos|> C01
+```

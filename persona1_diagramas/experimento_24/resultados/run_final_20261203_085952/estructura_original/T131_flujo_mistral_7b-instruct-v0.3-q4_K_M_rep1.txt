@@ -1,0 +1,34 @@
+ {
+"conceptos": [
+  {"id": "C01", "etiqueta": "Lavadora", "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."},
+  {"id": "C02", "etiqueta": "Tambor", "evidencia": "Está compuesto por un tambor en el cual se introduce la ropa"},
+  {"id": "C03", "etiqueta": "Puerta", "evidencia": "una puerta para su introducción"},
+  {"id": "C04", "etiqueta": "Panel de control", "evidencia": "un panel de control para seleccionar diferentes programas de lavado"},
+  {"id": "C05", "etiqueta": "Agua caliente o fría", "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."},
+  {"id": "C06", "etiqueta": "Detergentes", "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."},
+  {"id": "C07", "etiqueta": "Suciedad", "evidencia": "Estas máquinas eliminan la suciedad y las manchas de nuestra ropa"},
+  {"id": "C08", "etiqueta": "Manchas", "evidencia": "Estas máquinas eliminan la suciedad y las manchas de nuestra ropa"},
+  {"id": "C09", "etiqueta": "Tiempo y esfuerzo", "evidencia": "ahorrándonos tiempo y esfuerzo"},
+  {"id": "C10", "etiqueta": "Henry Sidgier", "evidencia": "La historia de la lavadora se remonta al año 1782, cuando Henry Sidgier patentó su invención"},
+  {"id": "C11", "etiqueta": "Máquina para lavar ropa", "evidencia": "Esta fue la primera lavadora mecánica en uso común"},
+  {"id": "C12", "etiqueta": "Mecanismo de paletas", "evidencia": "Esta máquina era básicamente un tambor con un mecanismo de paletas dentro, que removían la suciedad de la ropa mediante el movimiento del agua y jabón"},
+  {"id": "C13", "etiqueta": "Alva Fisher", "evidencia": "Durante los siguientes cien años, los diseños de las lavadoras no cambiaron mucho. Sin embargo, un gran avance llegó con el diseño de Alva Fisher en 1908."},
+  {"id": "C14", "etiqueta": "Primer modelo motorizado y autodirigido", "evidencia": "Fisher inventó el primer modelo motorizado y autodirigido que era capaz de llenarse automáticamente y liberar el agua sin ayuda humana"}
+],
+"relaciones": [
+  {"origen": "C01", "tipo": "composición", "destino": "C02", "etiqueta": "tiene", "evidencia": "Está compuesto por un tambor en el cual se introduce la ropa"},
+  {"origen": "C01", "tipo": "composición", "destino": "C03", "etiqueta": "tiene", "evidencia": "una puerta para su introducción"},
+  {"origen": "C01", "tipo": "propiedad", "destino": "C04", "etiqueta": "posee", "evidencia": "un panel de control para seleccionar diferentes programas de lavado"},
+  {"origen": "C01", "tipo": "uso", "destino": "C05", "etiqueta": "utiliza", "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."},
+  {"origen": "C01", "tipo": "uso", "destino": "C06", "etiqueta": "utiliza", "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."},
+  {"origen": "C07", "tipo": "condición", "destino": "C01", "etiqueta": "elimina", "evidencia": "Estas máquinas eliminan la suciedad y las manchas de nuestra ropa"},
+  {"origen": "C08", "tipo": "condición", "destino": "C01", "etiqueta": "elimina", "evidencia": "Estas máquinas eliminan la suciedad y las manchas de nuestra ropa"},
+  {"origen": "C01", "tipo": "propiedad", "destino": "C09", "etiqueta": "proporciona", "evidencia": "ahorrándonos tiempo y esfuerzo"},
+  {"origen": "C10", "tipo": "etapa", "destino": "C01", "etiqueta": "se remonta a", "evidencia": "La historia de la lavadora se remonta al año 1782, cuando Henry Sidgier patentó su invención"},
+  {"origen": "C10", "tipo": "producción", "destino": "C01", "etiqueta": "fue patentado por", "evidencia": "La historia de la lavadora se remonta al año 1782, cuando Henry Sidgier patentó su invención"},
+  {"origen": "C11", "tipo": "etapa", "destino": "C01", "etiqueta": "es una versión mecánica de", "evidencia": "Esta fue la primera lavadora mecánica en uso común"},
+  {"origen": "C11", "tipo": "composición", "destino": "C02", "etiqueta": "tiene", "evidencia": "Esta máquina era básicamente un tambor con un mecanismo de paletas dentro, que removían la suciedad de la ropa mediante el movimiento del agua y jabón"},
+  {"origen": "C13", "tipo": "etapa", "destino": "C01", "etiqueta": "experimentó un gran avance con", "evidencia": "Durante los siguientes cien años, los diseños de las lavadoras no cambiaron mucho. Sin embargo, un gran avance llegó con el diseño de Alva Fisher en 1908."},
+  {"origen": "C13", "tipo": "producción", "destino": "C01", "etiqueta": "fue inventado por", "evidencia": "Durante los siguientes cien años, los diseños de las lavadoras no cambiaron mucho. Sin embargo, un gran avance llegó con el diseño de Alva Fisher en 1908."}
+]
+}

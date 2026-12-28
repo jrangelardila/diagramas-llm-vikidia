@@ -1,0 +1,29 @@
+ {
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Hoja", "evidencia": "La hoja es un órgano de las plantas."},
+    {"id": "C02", "etiqueta": "Fotosíntesis", "evidencia": "Se especializa en realizar la fotosíntesis."},
+    {"id": "C03", "etiqueta": "Intercambio de gases", "evidencia": "Procesos de intercambio de gases (dióxido de carbono, oxígeno y vapor de agua) con la atmósfera."},
+    {"id": "C04", "etiqueta": "Clasificación de hojas", "evidencia": "Existe todo un sistema de clasificación de hojas dependiendo de sus características."},
+    {"id": "C05", "etiqueta": "Plantas de hoja perenne", "evidencia": "Las plantas con hojas durante todo el año son llamadas plantas de hoja perennes."},
+    {"id": "C06", "etiqueta": "Plantas de hoja caduca", "evidencia": "Las que pierden sus hojas son llamadas de hoja caduca."},
+    {"id": "C07", "etiqueta": "Árboles y arbustos de hoja caduca", "evidencia": "Los árboles y arbustos de hoja caduca generalmente pierden sus hojas en otoño."},
+    {"id": "C08", "etiqueta": "Limbo", "evidencia": "Una hoja consta usualmente de una lámina plana llamada limbo."},
+    {"id": "C09", "etiqueta": "Pecíolo", "evidencia": "De un corto tallito llamado pecíolo que une la lámina al tallo."},
+    {"id": "C10", "etiqueta": "Estípulas", "evidencia": "En su base, de un par de apéndices similares a hojas — llamados estípulas —."},
+    {"id": "C11", "etiqueta": "Nervios", "evidencia": "Las venas ramificadas, llamadas nervios."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "propiedad", "destino": "C02", "etiqueta": "realizar", "evidencia": "Se especializa en realizar la fotosíntesis."},
+    {"origen": "C01", "tipo": "propiedad", "destino": "C03", "etiqueta": "intercambio", "evidencia": "Procesos de intercambio de gases (dióxido de carbono, oxígeno y vapor de agua) con la atmósfera."},
+    {"origen": "C04", "tipo": "otro", "destino": "C01", "etiqueta": "depender", "evidencia": "Existe todo un sistema de clasificación de hojas dependiendo de sus características."},
+    {"origen": "C05", "tipo": "propiedad", "destino": "C01", "etiqueta": "tener", "evidencia": "Las plantas con hojas durante todo el año son llamadas plantas de hoja perennes."},
+    {"origen": "C06", "tipo": "propiedad", "destino": "C01", "etiqueta": "pierde", "evidencia": "Las que pierden sus hojas son llamadas de hoja caduca."},
+    {"origen": "C07", "tipo": "propiedad", "destino": "C06", "etiqueta": "pierden", "evidencia": "Los árboles y arbustos de hoja caduca generalmente pierden sus hojas en otoño."},
+    {"origen": "C07", "tipo": "condición", "destino": "C08", "etiqueta": "cambian", "evidencia": "Antes de que esto ocurra, las hojas cambian de color."},
+    {"origen": "C08", "tipo": "composición", "destino": "C01", "etiqueta": "constar", "evidencia": "Una hoja consta usualmente de una lámina plana llamada limbo."},
+    {"origen": "C08", "tipo": "composición", "destino": "C09", "etiqueta": "unir", "evidencia": "De un corto tallito llamado pecíolo que une la lámina al tallo."},
+    {"origen": "C08", "tipo": "composición", "destino": "C10", "etiqueta": "tener", "evidencia": "En su base, de un par de apéndices similares a hojas — llamados estípulas —."},
+    {"origen": "C11", "tipo": "propiedad", "destino": "C08", "etiqueta": "suministrar", "evidencia": "Las venas ramificadas, llamadas nervios, que suministran el agua necesaria para la fotosíntesis."},
+    {"origen": "C11", "tipo": "propiedad", "destino": "C08", "etiqueta": "llevar", "evidencia": "que se lleva los azúcares producidos por la fotosíntesis."}
+  ]
+}

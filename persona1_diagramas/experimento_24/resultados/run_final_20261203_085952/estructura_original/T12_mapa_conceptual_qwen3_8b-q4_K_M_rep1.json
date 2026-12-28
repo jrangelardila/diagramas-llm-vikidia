@@ -1,0 +1,251 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "microorganismo",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista..."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "ser vivo",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista..."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "microscopio",
+      "evidencia": "...solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "unicelular",
+      "evidencia": "...En su mayoría son unicelulares..."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "virus",
+      "evidencia": "Al compararlos entre ellos se ve que los virus son los más pequeños..."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "bacteria",
+      "evidencia": "...les siguen las bacterias..."
+    },
+    {
+      "id": "C07",
+      "etquierda": "alga",
+      "evidencia": "...siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "hongo",
+      "evidencia": "...siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "enfermedad",
+      "evidencia": "Hay microorganismos que causan enfermedades..."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "queso",
+      "evidencia": "...los que están implicados en la fabricación del queso..."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "vino",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "pan",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "yogurt",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "antibiótico",
+      "evidencia": "...producción de antibióticos como la penicilina..."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "penicilina",
+      "evidencia": "...producción de antibióticos como la penicilina..."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "estreptomicina",
+      "evidencia": "...producción de antibióticos como la penicilina o la estreptomicina..."
+    },
+    {
+      "id": "C17",
+      "etiqueta": "materia orgánica",
+      "evidencia": "...descomponer la materia orgánica del suelo..."
+    },
+    {
+      "id": "C18",
+      "etiqueta": "sales minerales",
+      "evidencia": "...convertirla en sales minerales que serán el alimento de las plantas..."
+    },
+    {
+      "id": "C19",
+      "etiqueta": "planta",
+      "evidencia": "...que serán el alimento de las plantas para producir el alimento de los animales herbívoros..."
+    },
+    {
+      "id": "C20",
+      "etiqueta": "animal herbívoro",
+      "evidencia": "...para producir el alimento de los animales herbívoros..."
+    },
+    {
+      "id": "C21",
+      "etiqueta": "ciclo de la materia",
+      "evidencia": "...completando el ciclo de la materia."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "ser",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C03",
+      "etiqueta": "observar",
+      "evidencia": "...solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C04",
+      "etiqueta": "ser",
+      "evidencia": "...En su mayoría son unicelulares..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C05",
+      "etiqueta": "contener",
+      "evidencia": "Al compararlos entre ellos se ve que los virus son los más pequeños..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C06",
+      "etiqueta": "contener",
+      "evidencia": "...les siguen las bacterias..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C07",
+      "etiqueta": "contener",
+      "evidencia": "...siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C08",
+      "etiqueta": "contener",
+      "evidencia": "...siendo las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C09",
+      "etiqueta": "causar",
+      "evidencia": "Hay microorganismos que causan enfermedades..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C10",
+      "etiqueta": "fabricar",
+      "evidencia": "...los que están implicados en la fabricación del queso..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C11",
+      "etiqueta": "fabricar",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C12",
+      "etiqueta": "fabricar",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C13",
+      "etiqueta": "fabricar",
+      "evidencia": "...del vino, del pan o del yogurt..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C14",
+      "etiqueta": "producir",
+      "evidencia": "...producción de antibióticos como la penicilina..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C15",
+      "etiqueta": "producir",
+      "evidencia": "...producción de antibióticos como la penicilina..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C16",
+      "etiqueta": "producir",
+      "evidencia": "...producción de antibióticos como la penicilina o la estreptomicina..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C17",
+      "etiqueta": "descomponer",
+      "evidencia": "...descomponer la materia orgánica del suelo..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C18",
+      "etiqueta": "convertir",
+      "evidencia": "...convertirla en sales minerales que serán el alimento de las plantas..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C19",
+      "etiqueta": "alimentar",
+      "evidencia": "...que serán el alimento de las plantas para producir el alimento de los animales herbívoros..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C20",
+      "etiqueta": "alimentar",
+      "evidencia": "...para producir el alimento de los animales herbívoros..."
+    },
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C21",
+      "etiqueta": "completar",
+      "evidencia": "...completando el ciclo de la materia."
+    }
+  ]
+}

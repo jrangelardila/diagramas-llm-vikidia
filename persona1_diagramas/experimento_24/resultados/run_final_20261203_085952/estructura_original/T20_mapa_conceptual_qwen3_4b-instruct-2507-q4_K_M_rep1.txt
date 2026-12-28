@@ -1,0 +1,114 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "sistema nervioso",
+      "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "neuronas",
+      "evidencia": "Las neuronas son células especializadas cuya función es coordinar las acciones de los animales por medio de señales químicas y eléctricas enviadas de un extremo al otro del organismo."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "función principal del sistema nervioso",
+      "evidencia": "Su principal función es la de captar y procesar rápidamente las señales ejerciendo control y coordinación sobre los demás órganos para lograr una oportuna y eficaz interacción con el medio ambiente cambiante."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "diferencia entre animales y otros seres pluricelulares",
+      "evidencia": "Esta rapidez de respuestas que proporciona la presencia del sistema nervioso diferencia a la mayoría de los animales de otros seres pluricelulares de respuesta lenta que no lo poseen: los vegetales, hongos, mohos o algas."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "sistema nervioso central",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "sistema nervioso periférico",
+      "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales. Así, con fines de estudio, se pueden agrupar estos órganos, según su ubicación, en dos partes: sistema nervioso central y sistema nervioso periférico."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "ventrículos",
+      "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "líquido cefalorraquídeo",
+      "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "meninges",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "está formado por",
+      "evidencia": "El sistema nervioso es una red de tejidos cuya unidad básica son las neuronas."
+    },
+    {
+      "origen": "C01",
+      "tipo": "función",
+      "destino": "C03",
+      "etiqueta": "tiene la función de",
+      "evidencia": "Su principal función es la de captar y procesar rápidamente las señales ejerciendo control y coordinación sobre los demás órganos para lograr una oportuna y eficaz interacción con el medio ambiente cambiante."
+    },
+    {
+      "origen": "C02",
+      "tipo": "función",
+      "destino": "C03",
+      "etiqueta": "coordinar",
+      "evidencia": "Las neuronas son células especializadas cuya función es coordinar las acciones de los animales por medio de señales químicas y eléctricas enviadas de un extremo al otro del organismo."
+    },
+    {
+      "origen": "C01",
+      "tipo": "diferencia",
+      "destino": "C04",
+      "etiqueta": "diferencia",
+      "evidencia": "Esta rapidez de respuestas que proporciona la presencia del sistema nervioso diferencia a la mayoría de los animales de otros seres pluricelulares de respuesta lenta que no lo poseen: los vegetales, hongos, mohos o algas."
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "se encuentra en",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."
+    },
+    {
+      "origen": "C06",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "se agrupa en",
+      "evidencia": "Anatómicamente, el sistema nervioso de los seres humanos se agrupa en distintos órganos por donde pasan las vías neurales. Así, con fines de estudio, se pueden agrupar estos órganos, según su ubicación, en dos partes: sistema nervioso central y sistema nervioso periférico."
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C07",
+      "etiqueta": "tiene",
+      "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "origen": "C07",
+      "tipo": "uso",
+      "destino": "C08",
+      "etiqueta": "circula por",
+      "evidencia": "En su interior existe un sistema de cavidades conocidas como ventrículos, por las cuales circula el líquido cefalorraquídeo."
+    },
+    {
+      "origen": "C05",
+      "tipo": "condición",
+      "destino": "C09",
+      "etiqueta": "está protegido por",
+      "evidencia": "El sistema nervioso central está formado por el encéfalo y la médula espinal, se encuentra protegido por tres membranas, las meninges."
+    }
+  ]
+}

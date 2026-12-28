@@ -1,0 +1,239 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Refracción",
+      "evidencia": "La refracción es el cambio de dirección de una onda"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Onda",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Onda sonora",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Onda luminosa",
+      "evidencia": "Ejemplos de ondas son las onde sonoras y las ondas luminosas"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Medio transparente",
+      "evidencia": "La refracción se observa con mayor frecuencia cuando una onda pasa de un medio transparente a otro medio transparente"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Aire",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Agua",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Velocidad",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Dirección",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Luz",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Medio más denso",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Normal",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Medio menos denso",
+      "evidencia": "Cuando vuelve al medio menos denso (con un índice de refracción más bajo), se dobla con el mismo ángulo que cuando entró"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Índice de refracción",
+      "evidencia": "Cuando vuelve al medio menos denso (con un índice de refracción más bajo), se dobla con el mismo ángulo que cuando entró"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Pajita",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Vaso de agua",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "Densidad del medio",
+      "evidencia": "Esto se debe al cambio de densidad del medio y, por tanto, a la curvatura de los rayos de luz a medida que pasan del aire al agua"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "Lente",
+      "evidencia": "Las lentes funcionan por refracción"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "Prisma",
+      "evidencia": "Cuando la luz se refracta en un prisma, se divide en los colores del arco iris"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "Arco iris",
+      "evidencia": "Cuando la luz se refracta en un prisma, se divide en los colores del arco iris"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "definición",
+      "destino": "C02",
+      "etiqueta": "definición",
+      "evidencia": "La refracción es el cambio de dirección de una onda"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C03",
+      "etiqueta": "ejemplo",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C04",
+      "etiqueta": "ejemplo",
+      "evidencia": "Ejemplos de ondas son las ondas sonoras y las ondas luminosas"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "condición",
+      "evidencia": "La refracción se observa con mayor frecuencia cuando una onda pasa de un medio transparente a otro medio transparente"
+    },
+    {
+      "origen": "C05",
+      "tipo": "ejemplo",
+      "destino": "C06",
+      "etiqueta": "ejemplo",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "origen": "C05",
+      "tipo": "ejemplo",
+      "destino": "C07",
+      "etiqueta": "ejemplo",
+      "evidencia": "Entre los distintos tipos de medios se encuentran el aire y el agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C08",
+      "etiqueta": "causa",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección"
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C09",
+      "etiqueta": "causa",
+      "evidencia": "Cuando una onda pasa de un medio transparente a otro medio transparente, la onda cambia de velocidad y de dirección"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C10",
+      "etiqueta": "ejemplo",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C11",
+      "etiqueta": "condición",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C12",
+      "etiqueta": "condición",
+      "evidencia": "Cuando la luz penetra en un medio más denso, el rayo de luz se \"dobla\" hacia la normal"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C13",
+      "etiqueta": "condición",
+      "evidencia": "Cuando vuelve al medio menos denso (con un índice de refracción más bajo), se dobla con el mismo ángulo que cuando entró"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C14",
+      "etiqueta": "condición",
+      "evidencia": "Cuando vuelve al medio menos denso (con un índice de refracción más bajo), se dobla con el mismo ángulo que cuando entró"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C15",
+      "etiqueta": "ejemplo",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C16",
+      "etiqueta": "ejemplo",
+      "evidencia": "Un ejemplo de cómo funciona la refracción es colocar una pajita en un vaso de agua, con parte de la pajita dentro del agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C17",
+      "etiqueta": "causa",
+      "evidencia": "Esto se debe al cambio de densidad del medio y, por tanto, a la curvatura de los rayos de luz a medida que pasan del aire al agua"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C18",
+      "etiqueta": "uso",
+      "evidencia": "Las lentes funcionan por refracción"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C19",
+      "etiqueta": "ejemplo",
+      "evidencia": "Cuando la luz se refracta en un prisma, se divide en los colores del arco iris"
+    },
+    {
+      "origen": "C01",
+      "tipo": "efecto",
+      "destino": "C20",
+      "etiqueta": "efecto",
+      "evidencia": "Cuando la luz se refracta en un prisma, se divide en los colores del arco iris"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "estilo románico",
+      "evidencia": "El estilo románico o arte románico fue un estilo artístico predominante en Europa Occidental durante los siglos XI, XII y parte del XIII."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "arte románico",
+      "evidencia": "El arte románico fue el primer gran estilo claramente cristiano y europeo que agrupó a las diferentes opciones que se habían utilizado en la temprana Edad Media (romana, prerrománica, bizantina, germánica y árabe)."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "prosperidad material",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "renovación espiritual",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "construcción de iglesias",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesiad y de edificios religiosos."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "expansión de órdenes religiosas",
+      "evidencia": "Expansión de las órdenes religiosas (Cluny y Císter) que construyen monasterios."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "peregrinaciones",
+      "evidencia": "Las peregrinaciones (en España el románico se introduce a través del Camino de Santiago)."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "influencia de la iglesia",
+      "evidencia": "Aumento de la influencia de la iglesia."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "relaciones entre religiosos y nobles",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "artesanos especializados",
+      "evidencia": "Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "arte religioso",
+      "evidencia": "El arte románico fue sobre todo un arte religioso, que reflejaba los valores de la nueva sociedad feudal, que a la vez era guerrera y cristiana."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "sociedad feudal",
+      "evidencia": "El arte románico fue sobre todo un arte religioso, que reflejaba los valores de la nueva sociedad feudal, que a la vez era guerrera y cristiana."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "región de origen del estilo románico",
+      "evidencia": "No fue producto de una sola nacionalidad o región, sino que surgió de manera paulatina y casi simultánea en España, Francia, Italia, Alemania"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clase",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "El estilo románico o arte románico fue un estilo artístico predominante en Europa Occidental durante los siglos XI, XII y parte del XIII."
+    },
+    {
+      "origen": "C02",
+      "tipo": "asociación",
+      "destino": "C03",
+      "etiqueta": "se inspiró en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos."
+    },
+    {
+      "origen": "C02",
+      "tipo": "asociación",
+      "destino": "C04",
+      "etiqueta": "se inspiró en",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos."
+    },
+    {
+      "origen": "C03",
+      "tipo": "causa",
+      "destino": "C05",
+      "etiqueta": "provocó",
+      "evidencia": "Surge como consecuencia de la prosperidad material y de la renovación espiritual que inspiró la construcción de gran número de iglesias y de edificios religiosos."
+    },
+    {
+      "origen": "C06",
+      "tipo": "producción",
+      "destino": "C05",
+      "etiqueta": "construyó",
+      "evidencia": "Expansión de las órdenes religiosas (Cluny y Císter) que construyen monasterios."
+    },
+    {
+      "origen": "C07",
+      "tipo": "intercambio",
+      "destino": "C05",
+      "etiqueta": "introdujo",
+      "evidencia": "Las peregrinaciones (en España el románico se introduce a través del Camino de Santiago)."
+    },
+    {
+      "origen": "C08",
+      "tipo": "condición",
+      "destino": "C05",
+      "etiqueta": "fue impulsada por",
+      "evidencia": "Aumento de la influencia de la iglesia."
+    },
+    {
+      "origen": "C09",
+      "tipo": "causa",
+      "destino": "C05",
+      "etiqueta": "impulsó",
+      "evidencia": "Debido a las relaciones entre religiosos y nobles, los reyes, nobles, obispos y abades de los monasterios impulsaron la construcción de las grandes iglesias."
+    },
+    {
+      "origen": "C10",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "realizaron",
+      "evidencia": "Las obras las realizaban artesanos especializados como arquitectos, picapedreros, pintores, etc."
+    },
+    {
+      "origen": "C02",
+      "tipo": "asociación",
+      "destino": "C11",
+      "etiqueta": "fue",
+      "evidencia": "El arte románico fue sobre todo un arte religioso, que reflejaba los valores de la nueva sociedad feudal, que a la vez era guerrera y cristiana."
+    },
+    {
+      "origen": "C11",
+      "tipo": "asociación",
+      "destino": "C12",
+      "etiqueta": "reflejaba",
+      "evidencia": "El arte románico fue sobre todo un arte religioso, que reflejaba los valores de la nueva sociedad feudal, que a la vez era guerrera y cristiana."
+    },
+    {
+      "origen": "C13",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "surgió en",
+      "evidencia": "No fue producto de una sola nacionalidad o región, sino que surgió de manera paulatina y casi simultánea en España, Francia, Italia, Alemania"
+    }
+  ]
+}

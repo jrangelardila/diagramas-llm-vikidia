@@ -1,0 +1,7 @@
+Genera un mapa conceptual educativo en Mermaid usando `flowchart` sobre el texto. Cada nodo representa un concepto y cada flecha debe tener una palabra o frase de enlace breve que indique el tipo de relación. Conserva el origen, destino y sentido indicado en la estructura siempre que la relación tenga dirección causal, temporal, productiva o de transformación. IDs cortos sin espacios; etiquetas de nodos siempre entre comillas. Usa solo información respaldada por el texto. Devuelve únicamente código Mermaid, sin Markdown ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

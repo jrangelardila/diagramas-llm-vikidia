@@ -1,0 +1,19 @@
+```mermaid
+graph TD
+    Mezcla[Mezcla] --> Composición[Composición]
+    Composición[Composición] --> Sustancia[Sustancia]
+    Composición[Composición] --> Compuesto[Compuesto]
+    Sustancia[Sustancia] --> Elemento químico[Elemento químico]
+    Sustancia[Sustancia] --> Compuesto[Compuesto]
+    Compuesto[Compuesto] --> Amoníaco[Amoníaco]
+    Mezcla[Mezcla] --> Heterogénea[Heterogénea]
+    Mezcla[Mezcla] --> Homogénea[Homogénea]
+    Mezcla[Mezcla] --> Disolución[Disolución]
+    Disolución[Disolución] --> Sustancia[Sustancia]
+    Disolución[Disolución] --> Suspensión[Suspensión]
+    Mezcla[Mezcla] --> Aleación[Aleación]
+    Mezcla[Mezcla] --> Roca[Roca]
+    Roca[Roca] --> Mineral[Mineral]
+    Mezcla[Mezcla] --> Elemento[Elemento]
+    Mezcla[Mezcla] --> Compuesto[Compuesto]
+```

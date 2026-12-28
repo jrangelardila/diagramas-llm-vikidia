@@ -1,0 +1,32 @@
+```mermaid
+mindmap
+  root((Telescopio))
+    Clasificaciones
+      Telescopios refractores
+        Componentes
+          Lentes
+        Características
+          Ideales para observar planetas y Luna
+          Generan aberraciones cromáticas
+      Telescopios reflectores
+        Componentes
+          Espejo principal
+        Características
+          Capacidad para objetos lejanos y débiles
+          Popularidad en astronomía
+      Telescopios catadióptricos
+        Composición
+          Combinan lentes y espejos
+        Tipos
+          Schmidt-Cassegrain
+          Maksutov-Cassegrain
+    Composición
+      Uso de Espejos curvos
+    Componentes Clave
+      Lentes
+      Espejos
+    Tipos de Telescopios
+      Refractores
+      Reflectores
+      Catadióptricos
+```

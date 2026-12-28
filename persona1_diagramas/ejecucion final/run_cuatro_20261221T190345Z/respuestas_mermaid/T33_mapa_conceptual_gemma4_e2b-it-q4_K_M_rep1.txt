@@ -1,0 +1,27 @@
+flowchart TD
+A["Mezcla"]
+B["Sustancia"]
+C["Compuesto"]
+D["Heterogénea"]
+E["Homogénea"]
+F["Disolución"]
+G["Solución"]
+H["Suspensión"]
+I["Aleaciones"]
+
+A -->|se compone de| B
+B -->|puede ser| C
+A -->|puede estar formada por| A
+A -->|no es lo mismo que| C
+C -->|está formado por| C
+B -->|contiene| C
+A -->|se llama| D
+A -->|se llama| E
+A -->|se llama| F
+F -->|forma| G
+F -->|también llamada| G
+A -->|se llama| H
+I -->|son| A
+
+D -->|se distingue fácilmente| A
+E -->|no se pueden distinguir| A

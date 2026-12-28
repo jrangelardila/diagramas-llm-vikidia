@@ -1,0 +1,11 @@
+```mermaid
+flowchart TD
+    "sistema nervioso" -->|"forma parte de"| "sistema nervioso central"
+    "sistema nervioso" -->|"forma parte de"| "sistema nervioso periférico"
+    "sistema nervioso" -->|"unidad básica"| "neurona"
+    "sistema nervioso" -->|"función"| "señal"
+    "sistema nervioso central" -->|"incluye"| "encéfalo"
+    "sistema nervioso central" -->|"incluye"| "médula espinal"
+    "sistema nervioso central" -->|"protegido por"| "meninges"
+    "sistema nervioso central" -->|"contiene"| "líquido cefalorraquídeo"
+```

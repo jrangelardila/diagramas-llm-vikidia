@@ -1,0 +1,228 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "flujo de los electrones",
+      "evidencia": "estudia el flujo de los electrones"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "circuitos electrónicos",
+      "evidencia": "controla mediante circuitos electrónicos"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "transmisión de información",
+      "evidencia": "para transmitir y almacenar información"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "ciencia reciente",
+      "evidencia": "La electrónica es una ciencia reciente"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "inicio del siglo XX",
+      "evidencia": "comenzó a principios del siglo XX"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "mensaje de Marconi",
+      "evidencia": "Guglielmo Marconi envió un mensaje desde Europa a América"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "telegrafía inalámbrica",
+      "evidencia": "valiéndose de la telegrafía inalámbrica"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "radio",
+      "evidencia": "lo que más tarde daría lugar a la radio"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "investigación de Marconi",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "premio Nobel de Física",
+      "evidencia": "Recibió el Premio Nobel de Física en 1909"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "válvula de vacío",
+      "evidencia": "fabricó la primera válvula de vacío"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "amplificación de señales",
+      "evidencia": "permitió amplificar las señales"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "radio y televisión",
+      "evidencia": "sobre todo las de sonido, radio y televisión"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "radio comercial en Pittsburgh",
+      "evidencia": "nació la radio comercial en Pittsburgh, Pensilvania"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "emisora KDKA",
+      "evidencia": "con la emisora KDKA"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "receptores de radio electrónicos",
+      "evidencia": "apareciendo los receptores de radio electrónicos en todos los hogares"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "televisión comercial",
+      "evidencia": "la televisión comercial comenzó hacia 1946"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "aparatos electrónicos de válvulas",
+      "evidencia": "aparatos electrónicos de válvulas eran grandes, caros y producían mucho calor"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "válvulas de vacío",
+      "evidencia": "tenían que utilizar numerosas válvulas de vacío"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "cristales semiconductores",
+      "evidencia": "existían cristales semiconductores que podían hacer las mismas funciones"
+    },
+    {
+      "id": "C21",
+      "etiqueta": "transistor",
+      "evidencia": "fabricaron el primer transistor"
+    },
+    {
+      "id": "C22",
+      "etiqueta": "sustitución de válvulas",
+      "evidencia": "Los transistores sustituyeron a las válvulas de vacío"
+    },
+    {
+      "id": "C23",
+      "etiqueta": "circuito integrado o chip",
+      "evidencia": "fabricando lo que se llama un circuito integrado o chip"
+    },
+    {
+      "id": "C24",
+      "etiqueta": "desarrollo espectacular de la electrónica",
+      "evidencia": "lo que ha producido un desarrollo espectacular de la electrónica"
+    },
+    {
+      "id": "C25",
+      "etiqueta": "era de la electrónica",
+      "evidencia": "Nos afecta tanto que decimos que vivimos en la era de la electrónica"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C02",
+      "etiqueta": "controla",
+      "evidencia": "controla mediante circuitos electrónicos"
+    },
+    {
+      "origen": "C02",
+      "tipo": "producción",
+      "destino": "C03",
+      "etiqueta": "permite",
+      "evidencia": "para transmitir y almacenar información"
+    },
+    {
+      "origen": "C04",
+      "tipo": "etapa",
+      "destino": "C05",
+      "etiqueta": "comenzó",
+      "evidencia": "comenzó a principios del siglo XX"
+    },
+    {
+      "origen": "C05",
+      "tipo": "causa",
+      "destino": "C06",
+      "etiqueta": "envió",
+      "evidencia": "Guglielmo Marconi envió un mensaje desde Europa a América"
+    },
+    {
+      "origen": "C06",
+      "tipo": "producción",
+      "destino": "C07",
+      "etiqueta": "valiéndose",
+      "evidencia": "valiéndose de la telegrafía inalámbrica"
+    },
+    {
+      "origen": "C07",
+      "tipo": "producción",
+      "destino": "C08",
+      "etiqueta": "daría lugar",
+      "evidencia": "lo que más tarde daría lugar a la radio"
+    },
+    {
+      "origen": "C09",
+      "tipo": "asociación",
+      "destino": "C08",
+      "etiqueta": "trabajó sobre",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido"
+    },
+    {
+      "origen": "C09",
+      "tipo": "asociación",
+      "destino": "C13",
+      "etiqueta": "trabajó sobre",
+      "evidencia": "Marconi investigó y trabajó sobre la transmisión del sonido"
+    },
+    {
+      "origen": "C10",
+      "tipo": "condición",
+      "destino": "C09",
+      "etiqueta": "recibió",
+      "evidencia": "Recibió el Premio Nobel de Física en 1909"
+    },
+    {
+      "origen": "C11",
+      "tipo": "producción",
+      "destino": "C12",
+      "etiqueta": "permitió",
+      "evidencia": "permitió amplificar las señales"
+    },
+    {
+      "origen": "C12",
+      "tipo": "uso",
+      "destino": "C13",
+      "etiqueta": "sobre todo",
+      "evidencia": "sobre todo las de sonido, radio y televisión"
+    },
+    {
+      "origen": "C14",
+      "tipo": "etapa",
+      "destino": "C15",
+      "etiqueta": "nació",
+      "evidencia": "nació la radio comercial en Pittsburgh, Pensilvania, con la emisora KDKA"
+    },
+    {
+      "origen": "C15",
+      "tipo": "asociación",
+      "destino": "C16",
+      "etiqueta": "apareciendo",
+      "evidencia": "apareciendo los receptores de radio electrónicos en todos los hogares"
+    },
+    {
+      "origen": "C17",
+      "tipo": "etapa",
+      "destino": "C16",
+      "etiqueta": "comenzó",
+      "evidencia": "la televisión comercial comenzó hacia 1946"
+    },
+    {

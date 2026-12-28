@@ -1,0 +1,15 @@
+```mermaid
+flowchart TD
+    C01["Ciclo biogeoquímico"] -->|incluye| C02["Elementos químicos"]
+    C01 -->|conecta| C03["Biosfera"]
+    C01 -->|conecta| C04["Atmósfera"]
+    C01 -->|conecta| C05["Hidrosfera"]
+    C01 -->|conecta| C06["Litosfera"]
+    C01 -->|incluye| C07["Procesos biológicos"]
+    C01 -->|incluye| C08["Procesos geológicos"]
+    C01 -->|incluye| C09["Procesos químicos"]
+    C01 -->|involucra| C10["Microorganismos"]
+    C01 -->|tiene etapa| C11["Respiración"]
+    C01 -->|tiene etapa| C12["Fotosíntesis"]
+    C01 -->|tiene etapa| C13["Formación y erosión de las rocas"]
+```

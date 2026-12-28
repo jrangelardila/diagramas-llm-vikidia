@@ -1,0 +1,211 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Mezcla",
+      "evidencia": "sustancia compuesta de dos o más sustancias más simples"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Sustancia",
+      "evidencia": "elemento químico o compuesto"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Elemento químico",
+      "evidencia": "sustancia más simple"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Compuesto",
+      "evidencia": "dos o más clases de átomos conectados entre sí"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Líquido",
+      "evidencia": "sustancia que fluye"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Sólido",
+      "evidencia": "sustancia que no fluye"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Gas",
+      "evidencia": "sustancia que se expande"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Heterogénea",
+      "evidencia": "mezcla donde las diferentes partes se pueden distinguir fácilmente"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Homogénea",
+      "evidencia": "mezcla donde los componentes no se pueden distinguir uno de otro"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Disolución",
+      "evidencia": "mezcla donde una sustancia se disuelve en la otra"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Suspensión",
+      "evidencia": "mezcla donde una sustancia no se disuelve"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Aleación",
+      "evidencia": "mezcla de sólidos"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Roca",
+      "evidencia": "mezcla de minerales"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Mineral",
+      "evidencia": "sustancia inorgánica"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Amoníaco",
+      "evidencia": "compuesto formado por átomos de hidrógeno y nitrógeno unidos químicamente"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Hidrógeno",
+      "evidencia": "elemento químico"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "Nitrógeno",
+      "evidencia": "elemento químico"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "Agua",
+      "evidencia": "sustancia líquida"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "Azúcar",
+      "evidencia": "sustancia sólida"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "Solución",
+      "evidencia": "disolución de una sustancia en otra"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "compuesta de",
+      "evidencia": "sustancia compuesta de dos o más sustancias más simples"
+    },
+    {
+      "origen": "C02",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "o",
+      "evidencia": "elemento químico o compuesto"
+    },
+    {
+      "origen": "C02",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "o",
+      "evidencia": "elemento químico o compuesto"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C08",
+      "etiqueta": "se llama",
+      "evidencia": "mezcla donde las diferentes partes se pueden distinguir fácilmente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C09",
+      "etiqueta": "se llama",
+      "evidencia": "mezcla donde los componentes no se pueden distinguir uno de otro"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C10",
+      "etiqueta": "se llama",
+      "evidencia": "mezcla donde una sustancia se disuelve en la otra"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C11",
+      "etiqueta": "se llama",
+      "evidencia": "mezcla donde una sustancia no se disuelve"
+    },
+    {
+      "origen": "C04",
+      "tipo": "transformación",
+      "destino": "C15",
+      "etiqueta": "está formado por",
+      "evidencia": "dos o más clases de átomos conectados entre sí"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C16",
+      "etiqueta": "contiene",
+      "evidencia": "mezcla de los gases hidrógeno y nitrógeno"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C17",
+      "etiqueta": "contiene",
+      "evidencia": "mezcla de los gases hidrógeno y nitrógeno"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C18",
+      "etiqueta": "contiene",
+      "evidencia": "mezcla de los gases hidrógeno y nitrógeno"
+    },
+    {
+      "origen": "C01",
+      "tipo": "ejemplo",
+      "destino": "C19",
+      "etiqueta": "contiene",
+      "evidencia": "mezcla de los gases hidrógeno y nitrógeno"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C12",
+      "etiqueta": "son",
+      "evidencia": "mezcla de sólidos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C13",
+      "etiqueta": "son",
+      "evidencia": "mezcla de minerales"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C20",
+      "etiqueta": "también llamada",
+      "evidencia": "disolución de una sustancia en otra"
+    }
+  ]
+}

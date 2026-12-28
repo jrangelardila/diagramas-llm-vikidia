@@ -1,0 +1,214 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Microorganismo",
+      "evidencia": "Un microorganismo, o microbio es un ser vivo que no puede ser observado a simple vista y solo se puede ver con el microscopio a causa de su ínfimo tamaño."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Virus",
+      "evidencia": "Al compararlos entre ellos se ve que los virus son los más pequeños."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Bacteria",
+      "evidencia": "les siguen las bacterias."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Protozoos",
+      "evidencia": "En su mayoría son unicelulares."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Hongo",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Alga",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Materia orgánica del suelo",
+      "evidencia": "La inmensa mayoría de los microbios no son en absoluto perjudiciales y bastantes son muy importantes en la Tierra al descomponer la materia orgánica del suelo."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Sales minerales",
+      "evidencia": "y convertirla en sales minerales que serán el alimento de las plantas."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Fabricación del queso",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre como los que están implicados en la fabricación del queso."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Fabricación del vino",
+      "evidencia": "del vino, del pan o del yogurt."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Fabricación del pan",
+      "evidencia": "del vino, del pan o del yogurt."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Fabricación del yogurt",
+      "evidencia": "del vino, del pan o del yogurt."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Producción de antibióticos",
+      "evidencia": "en la producción de antibióticos como la penicilina o la estreptomicina utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Penicilina",
+      "evidencia": "utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Estreptomicina",
+      "evidencia": "utilizados para curar enfermedades infecciosas."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C02",
+      "etiqueta": "son",
+      "evidencia": "Al compararlos entre ellos se ve que los virus son los más pequeños."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C03",
+      "etiqueta": "son",
+      "evidencia": "les siguen las bacterias."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C04",
+      "etiqueta": "son",
+      "evidencia": "En su mayoría son unicelulares."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C05",
+      "etiqueta": "son",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C01",
+      "tipo": "clasificación",
+      "destino": "C06",
+      "etiqueta": "son",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C02",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Al compararlos entre ellos se ve que los virus son los más pequeños."
+    },
+    {
+      "origen": "C03",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "les siguen las bacterias."
+    },
+    {
+      "origen": "C04",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "En su mayoría son unicelulares."
+    },
+    {
+      "origen": "C05",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C06",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "las algas y los hongos algo más grandes."
+    },
+    {
+      "origen": "C07",
+      "tipo": "condición",
+      "destino": "C01",
+      "etiqueta": "ayudan",
+      "evidencia": "La inmensa mayoría de los microbios no son en absoluto perjudiciales."
+    },
+    {
+      "origen": "C08",
+      "tipo": "producción",
+      "destino": "C07",
+      "etiqueta": "se convierten",
+      "evidencia": "y convertirla en sales minerales que serán el alimento de las plantas."
+    },
+    {
+      "origen": "C09",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre."
+    },
+    {
+      "origen": "C10",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre como los que están implicados en la fabricación del queso, del vino, del pan o del yogurt."
+    },
+    {
+      "origen": "C11",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre como los que están implicados en la fabricación del queso, del vino, del pan o del yogurt."
+    },
+    {
+      "origen": "C12",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre como los que están implicados en la fabricación del queso, del vino, del pan o del yogurt."
+    },
+    {
+      "origen": "C13",
+      "tipo": "asociación",
+      "destino": "C01",
+      "etiqueta": "son",
+      "evidencia": "Hay microorganismos que causan enfermedades y otros que son útiles al hombre como los que están implicados en la producción de antibióticos como la penicilina o la estreptomicina utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "origen": "C14",
+      "tipo": "asociación",
+      "destino": "C13",
+      "etiqueta": "es",
+      "evidencia": "utilizados para curar enfermedades infecciosas."
+    },
+    {
+      "origen": "C15",
+      "tipo": "asociación",
+      "destino": "C13",
+      "etiqueta": "es",
+      "evidencia": "utilizados para curar enfermedades infecciosas."
+    }
+  ]
+}

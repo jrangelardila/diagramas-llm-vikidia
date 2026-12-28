@@ -1,0 +1,18 @@
+ ```mermaid
+flowchart LR
+    A[Electricidad] --> B[Generador]
+    B --> C[Turbina]
+    C --> D[Central hidroeléctrica]
+    C --> E[Central eólica]
+    C --> F[Central térmica]
+    C --> G[Central nuclear]
+    C --> H[Central solar térmica]
+    I[Central solar fotovoltaica] --> J[No utiliza turbina]
+    C --> K[Central geotermoeléctrica]
+    A --> L[Energía producida en las centrales eléctricas]
+    L --> M[No se puede almacenar]
+    M --> N[Se distribuye]
+    N --> O[Transporte de la energía eléctrica]
+    O --> P[Tendidos eléctricos]
+    P --> Q[Torres de alta tensión]
+```

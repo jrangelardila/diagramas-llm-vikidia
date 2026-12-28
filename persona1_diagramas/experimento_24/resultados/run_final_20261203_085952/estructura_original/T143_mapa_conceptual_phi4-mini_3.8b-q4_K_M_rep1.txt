@@ -1,0 +1,210 @@
+{
+  "conceptos":[{
+    "id":"C01",
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C02",
+    "etiqueta":"red informática"
+  },{
+    "id":"C03",
+    "etqueta":"ondas de radio"
+  },{
+    "id":"C04",
+    "etiqueta":"cables"
+  },{
+    "id":"C05",
+    "etiqueta":"ordenadores"
+  },{
+    "id":"C06",
+    "etiqueta":"red de área local inalámbrica (WLAN)"
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C07",
+    "etiqueta":"especificación 802.11"
+    "etiqueta":"red de área local inalámbrica (WLAN)",
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C08",
+    "etiqueta":"Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)"
+  },{
+    "id":"C09",
+    "etiqueta":"banda de 2,4 GHz"
+  },{
+    "id":"C10",
+    "etiqueta":"banda de 5 GHz"
+  },{
+    "id":"C11",
+    "etiqueta":"dispositivos de distribución de red"
+    "etiqueta":"dispositivos Wi-Fi",
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C12",
+    "etiqueta":"dispositivos terminales"
+    "etiqueta":"dispositivos Wi-Fi",
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C13",
+    "etiqueta":"tarjetas receptoras"
+    "etiqueta":"dispositivos terminales Wi-Fi",
+    "etiqueta":"Wi-Fi"
+  },{
+    "id":"C14",
+    "etiqueta":"tarjetas PCI"
+    "etiqueta":"dispositivos terminales Wi-Fi",
+    "etiqueta":"dispositivos Wi-Fi"
+  },{
+    "id":"C15",
+    "etiqueta":"USB"
+    "etiqueta":"dispositivos terminales Wi-Fi",
+    "etiqueta":"Wi-Fi"
+  }],
+  "relaciones":[{
+    "origen":"C06",
+    "tipo":"composición",
+    "destino":"C01",
+    "etiqueta":"es una forma de",
+    "evidencia":"Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del IEEE."
+  },{
+    "origen":"C06",
+    "tipo":"composición",
+    "destino":"C01",
+    "etiqueta":"es una",
+    "evidencia":"Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del IEEE."
+  },{
+    "origen":"C01",
+    "tipo":"uso",
+    "destino":"C03",
+    "etiqueta":"conectarse utilizando",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C01",
+    "tipo":"uso",
+    "destino":"C05",
+    "etiqueta":"conectar",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C01",
+    "tipo":"uso",
+    "destino":"C05",
+    "etiqueta":"para",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C01",
+    "tipo":"uso",
+    "destino":"C02",
+    "etiqueta":"conectar",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C02",
+    "tipo":"uso",
+    "destino":"C03",
+    "etiqueta":"utilizar",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C03",
+    "tipo":"transformación",
+    "destino":"C04",
+    "etiqueta":"en lugar de",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C01",
+    "tipo":"uso",
+    "destino":"C05",
+    "etiqueta":"ordenadores",
+    "evidencia":"Wi-Fi es una forma de conectarse a una red informática utilizando ondas de radio en lugar de cables."
+  },{
+    "origen":"C06",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"según",
+    "evidencia":"Según la Wi-Fi Alliance, Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del IEEE."
+  },{
+    "origen":"C06",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"según",
+    "evidencia":"Según la Wi-Fi Alliance, Wi-Fi es cualquier 'red de área local inalámbrica' (WLAN) que siga la especificación 802.11 del IEEE."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."
+  },{
+    "origen":"C09",
+    "tipo":"clasificación",
+    "destino":"C07",
+    "etiqueta":"específica",
+    "evidencia":"La especificación 802.11 es específica para redes de área local inalámbricas (WLAN)."

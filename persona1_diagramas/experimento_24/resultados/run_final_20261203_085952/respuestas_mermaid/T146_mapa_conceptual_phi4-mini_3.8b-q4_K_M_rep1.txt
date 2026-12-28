@@ -1,0 +1,23 @@
+```mermaid
+flowchart LR
+    C01("Frigorífico") --> C02("Electrodoméstico")
+    C01 --> C03("Principio de funcionamiento")
+    C01 --> C04("Propósito")
+    C02 --> C05("Suele mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C.")
+    C03 --> C06("Proceso de refrigeración")
+    C06 --> C07("Utiliza un circuito cerrado")
+    C07 --> C08("Compresor")
+    C07 --> C09("Condensador")
+    C07 --> C10("Dispositivo de expansión")
+    C07 --> C11("Evaporador")
+    C07 --> C12("Regeneración del ciclo")
+    C08 --> C13("Régimen de gas")
+    C09 --> C14("Transformación en líquido")
+    C10 --> C15("Reducción de presión")
+    C11 --> C16("Absorción de calor")
+    C11 --> C12
+    C12 --> C13
+    C15 --> C14
+    C14 --> C01("Temperatura de la parte trasera")
+    C15 --> C01("Calor del compresor")
+```

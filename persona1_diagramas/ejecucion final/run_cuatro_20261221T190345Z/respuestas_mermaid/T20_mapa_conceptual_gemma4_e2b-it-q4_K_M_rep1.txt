@@ -1,0 +1,22 @@
+flowchart TD
+A["Sistema nervioso"]
+B["Neuronas"]
+C["Función del sistema nervioso"]
+D["Señales químicas y eléctricas"]
+E["Sistema nervioso central"]
+F["Sistema nervioso periférico"]
+G["Encéfalo"]
+H["Médula espinal"]
+I["Meninges"]
+J["Ventrículos"]
+
+A -->|unidad básica son las neuronas| B
+A -->|captar y procesar rápidamente las señales| C
+B -->|coordinar las acciones por medio de señales| D
+B -->|enviadas de un extremo al otro| D
+A -->|agrupar estos órganos| E
+A -->|agrupar estos órganos| F
+E -->|formado por el encéfalo| G
+E -->|formado por el encéfalo y la médula espinal| H
+E -->|protegido por tres membranas| I
+E -->|existe un sistema de cavidades| J

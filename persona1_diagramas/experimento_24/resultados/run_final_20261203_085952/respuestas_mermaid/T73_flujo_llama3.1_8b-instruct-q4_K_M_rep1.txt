@@ -1,0 +1,20 @@
+```mermaid
+flowchart TD
+    C01["Corazón"] -->|constituido por| C04["Cavidades del corazón"]
+    C01 -->|propulsar| C03["Sangre"]
+    C01 -->|tiene| C07["Capas protectoras del corazón"]
+    C01 -->|se encuentra en| C02["Sistema circulatorio"]
+    C01 -->|impulsar| C03
+    C01 -->|es denominado| C10["Ciclo cardíaco"]
+    C01 -->|varía| C11["Frecuencia cardíaca"]
+    C01 -->|es el órgano principal del| C02
+    C01 -->|debe recorrer| C08["Circuito general"]
+    C01 -->|debe recorrer| C09["Circuito pulmonar"]
+    C03 -->|es enviada| C08
+    C03 -->|es conducida| C09
+    C08 -->|después de| C09
+    C08 -->|rica en oxígeno| C03
+    C09 -->|cargada de impurezas y dióxido de carbono| C03
+    C08 -->|vuelve| C03
+    C09 -->|emprende su retorno| C03
+```

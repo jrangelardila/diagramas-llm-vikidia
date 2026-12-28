@@ -1,0 +1,16 @@
+ ```
+mindmap
+  Mezcla
+    Elemento químico
+    Compuesto
+      Hidrógeno
+      Nitrógeno
+    Amoníaco
+    Heterogénea
+    Homogénea
+    Disolución
+      Disolución de azúcar en agua
+    Suspensión
+    Aleación
+    Roca
+```

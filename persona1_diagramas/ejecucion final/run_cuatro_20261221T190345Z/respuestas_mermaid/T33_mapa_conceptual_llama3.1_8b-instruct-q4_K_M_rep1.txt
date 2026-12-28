@@ -1,0 +1,38 @@
+flowchart TD
+
+A["Mezcla"] 
+B["Sustancia"] 
+C["Elemento químico"] 
+D["Compuesto"] 
+E["Líquido"] 
+F["Sólido"] 
+G["Gas"] 
+H["Heterogénea"] 
+I["Homogénea"] 
+J["Disolución"] 
+K["Suspensión"] 
+L["Aleación"] 
+M["Roca"] 
+N["Mineral"] 
+O["Amoníaco"] 
+P["Hidrógeno"] 
+Q["Nitrógeno"] 
+R["Agua"] 
+S["Azúcar"] 
+T["Solución"] 
+
+A -->|compuesta de| B
+B -->|o| C
+B -->|o| D
+A -->|se llama| H
+A -->|se llama| I
+A -->|se llama| J
+A -->|se llama| K
+D -->|está formado por| O
+A -->|contiene| P
+A -->|contiene| Q
+A -->|contiene| R
+A -->|contiene| S
+A -->|son| L
+A -->|son| M
+A -->|también llamada| T

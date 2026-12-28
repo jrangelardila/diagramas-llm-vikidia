@@ -1,0 +1,16 @@
+flowchart TD
+    C01["Frigorífico"] -->|sirve para conservar| C02["Alimentos y bebidas"]
+    C01 -->|conservar a una temperatura baja| C03["Temperatura baja"]
+    C01 -->|permite ralentizar| C04["Microorganismos y deterioro de los alimentos"]
+    C01 -->|ralentizar el crecimiento de microorganismos y el deterioro de los alimentos| C04
+    C01 -->|mantener su interior a una temperatura aproximada de entre 2 °C y 8 °C| C05["Temperatura interior (2 °C y 8 °C)"]
+    C01 -->|circula un refrigerante| C07["Refrigerante"]
+    C07 -->|formado principalmente por| C08["Compresor"]
+    C07 -->|formado principalmente por| C09["Condensador"]
+    C07 -->|formado principalmente por| C10["Dispositivo de expansión"]
+    C07 -->|formado principalmente por| C11["Evaporador"]
+    C08 -->|comprime| C07
+    C08 -->|aumenta su temperatura| C08
+    C09 -->|absorbe el calor del aire y de los alimentos| C02
+    C09 -->|vuelve a convertirse en gas| C07
+    C09 -->|expulsando al exterior el calor| C01

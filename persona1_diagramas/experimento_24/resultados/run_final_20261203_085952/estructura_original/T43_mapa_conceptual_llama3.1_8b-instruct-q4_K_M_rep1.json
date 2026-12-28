@@ -1,0 +1,71 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "La electricidad (del griego ήλεκτρον elektron, cuyo significado es ámbar) es un fenómeno físico que está relacionado con las propiedades de la materia."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Cargas eléctricas",
+      "evidencia": "Su origen son las cargas eléctricas y su energía se manifiesta en fenómenos mecánicos (motor), térmicos (tostadora), luminosos (bombilla) y químicos (pila o batería), entre otros."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Generador de electricidad",
+      "evidencia": "Se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Circuito eléctrico",
+      "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor,"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Motor",
+      "evidencia": "energía mecánica (movimiento) a través de un motor,"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Pila o batería",
+      "evidencia": "energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C02",
+      "etiqueta": "manifiesta",
+      "evidencia": "Su energía se manifiesta en fenómenos mecánicos (motor), térmicos (tostadora), luminosos (bombilla) y químicos (pila o batería), entre otros."
+    },
+    {
+      "origen": "C02",
+      "tipo": "transformación",
+      "destino": "C03",
+      "etiqueta": "origen",
+      "evidencia": "Su origen son las cargas eléctricas y su energía se manifiesta en fenómenos mecánicos (motor), térmicos (tostadora), luminosos (bombilla) y químicos (pila o batería), entre otros."
+    },
+    {
+      "origen": "C03",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "transportar",
+      "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador hacia un receptor,"
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C05",
+      "etiqueta": "convierte",
+      "evidencia": "que convierte la energía eléctrica en otra forma de energía: energía mecánica (movimiento) a través de un motor,"
+    },
+    {
+      "origen": "C04",
+      "tipo": "uso",
+      "destino": "C06",
+      "etiqueta": "convierte",
+      "evidencia": "que convierte la energía eléctrica en otra forma de energía: energía química para el tratamiento de materiales (por ejemplo, producir metales a partir de minerales)."
+    }
+  ]
+}

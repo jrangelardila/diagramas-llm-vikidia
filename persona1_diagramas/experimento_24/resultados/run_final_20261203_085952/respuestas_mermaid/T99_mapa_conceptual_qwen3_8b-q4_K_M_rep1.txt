@@ -1,0 +1,21 @@
+```mermaid
+flowchart TD
+    C01["Refracción"] -->|es| C02["Onda"]
+    C01 -->|ejemplo| C02
+    C01 -->|ocurre cuando| C03["Medio transparente"]
+    C03 -->|ejemplo| C04["Aire"]
+    C03 -->|ejemplo| C05["Agua"]
+    C01 -->|provoca| C06["Luz"]
+    C06 -->|tiene| C07["Medio más denso"]
+    C06 -->|se dirige hacia| C08["Normal"]
+    C06 -->|vuelve a| C09["Medio menos denso"]
+    C09 -->|tiene| C10["Índice de refracción"]
+    C01 -->|ejemplo| C11["Pajita"]
+    C01 -->|se encuentra en| C12["Vaso de agua"]
+    C01 -->|se debe a| C13["Densidad del medio"]
+    C01 -->|funciona por| C14["Lente"]
+    C01 -->|interacción| C15["Prisma"]
+    C01 -->|resultado| C16["Arco iris"]
+    C01 -->|causa| C17["Longitud de onda"]
+    C01 -->|causa| C18["Curvatura de los rayos de luz"]
+```

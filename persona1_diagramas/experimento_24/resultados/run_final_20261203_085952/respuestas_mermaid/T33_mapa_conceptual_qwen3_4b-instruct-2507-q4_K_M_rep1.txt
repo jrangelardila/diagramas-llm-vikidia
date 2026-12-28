@@ -1,0 +1,17 @@
+```mermaid
+flowchart TD
+    C01["mezcla"] -->|está compuesta de| C02["sustancia más simple"]
+    C01["mezcla"] -->|es tipo| C06["mezcla heterogénea"]
+    C01["mezcla"] -->|es tipo| C07["mezcla homogénea"]
+    C01["mezcla"] -->|se convierte en| C08["disolución"]
+    C01["mezcla"] -->|se convierte en| C09["suspensión"]
+    C01["mezcla"] -->|es una| C10["aleación"]
+    C01["mezcla"] -->|es una| C11["roca"]
+    C01["mezcla"] -->|no se combinan| C15["no se combinan químicamente"]
+    C03["elemento químico"] -->|es una| C02["sustancia más simple"]
+    C04["compuesto"] -->|está formado por| C05["amoníaco"]
+    C08["disolución"] -->|se llama| C02["sustancia más simple"]
+    C12["líquido"] -->|puede ser| C01["mezcla"]
+    C13["gas"] -->|puede ser| C01["mezcla"]
+    C14["sólido"] -->|puede ser| C01["mezcla"]
+```

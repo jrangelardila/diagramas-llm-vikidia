@@ -1,0 +1,29 @@
+flowchart TD
+    C01["Civilización incaica"]
+    C02["Andes"]
+    C03["Cusco"]
+    C04["Tahuantinsuyo o Tawantinsuyu"]
+    C05["Cordillera de los Andes"]
+    C06["Economía"]
+    C07["Red de caminos"]
+    C08["Quipus"]
+    C09["Sociedades anteriores"]
+    C10["Chavín, Nazca, Moche, Wari, Tiwanaku y Chimú"]
+
+    C01 -- localización --> C02
+    C01 -- localización --> C03
+    C04 -- propiedad --> C01
+    C04 -- localización --> C05
+    C05 -- inclusión --> C04
+    C01 -- composición --> C06
+    C01 -- producción --> C07
+    C01 -- producción --> C07
+    C01 -- producción --> C07
+    C01 -- producción --> C07
+    C01 -- producción --> C08
+    C09 -- asociación --> C01
+    C10 -- destacaron --> C09
+    C09 -- asociación --> C01
+    C09 -- influencia --> C01
+    C01 -- orden temporal --> C01
+    C04 -- causa --> C01

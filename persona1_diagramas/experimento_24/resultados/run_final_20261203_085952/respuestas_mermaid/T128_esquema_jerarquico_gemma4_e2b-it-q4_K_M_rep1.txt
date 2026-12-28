@@ -1,0 +1,45 @@
+mindmap
+  root((Impresora))
+    clasificaciones
+      Impresoras láser
+        propiedades
+          impresión de alta calidad
+          buena velocidad de impresión
+          bajo costo por copia
+        tipos
+          color
+          monocromo
+      Impresoras de inyección de tinta
+        componentes
+          inyectores
+          burbujas de tinta
+        características
+          imprimir textos y gráficos de alta calidad
+          imprimir casi silenciosa
+    tipos de funcionamiento
+      Tecnología láser
+        proceso
+          adhiriendo tóner a tambor
+          uso de electricidad estática
+          transferencia de tóner al medio
+      Inyección de tinta
+        proceso
+          inyectores producen burbujas
+          burbujas se convierten en gotitas
+    componentes
+      Cartuchos de tinta o tecnología láser
+      Tóner
+        naturaleza
+          polvo fino
+          color negro
+        función
+          se deposita en el papel
+        fijación
+          fijación por presión o calor
+    tipos de conexión
+      Periférico de ordenador
+        conexión
+          cable
+      Impresoras de red
+        función
+          imprimir para cualquier usuario de la red

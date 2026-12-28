@@ -1,0 +1,42 @@
+flowchart TD
+
+C01["Sistema nervioso"]
+C02["Neuronas"]
+C03["Sistema nervioso central"]
+C04["Sistema nervioso periférico"]
+C05["Encéfalo"]
+C06["Médula espinal"]
+C07["Meninges"]
+C08["Ventrículos"]
+C09["Líquido cefalorraquídeo"]
+C10["Señales químicas"]
+C11["Señales eléctricas"]
+C12["Órganos"]
+C13["Vías neurales"]
+C14["Animales"]
+C15["Vegetales"]
+C16["Hongos"]
+C17["Mohos"]
+C18["Algas"]
+C19["Medio ambiente"]
+C20["Respuestas"]
+
+C01 -->|composición| C02
+C01 -->|composición| C03
+C01 -->|composición| C04
+C03 -->|composición| C05
+C03 -->|composición| C06
+C04 -->|composición| C12
+C05 -->|protegido por| C07
+C06 -->|protegido por| C07
+C03 -->|contiene| C08
+C03 -->|contiene| C09
+C02 -->|envían| C10
+C02 -->|envían| C11
+C14 -->|poseen| C01
+C15 -->|no poseen| C01
+C16 -->|no poseen| C01
+C17 -->|no poseen| C01
+C18 -->|no poseen| C01
+C01 -->|interactúa| C19
+C01 -->|proporciona| C20

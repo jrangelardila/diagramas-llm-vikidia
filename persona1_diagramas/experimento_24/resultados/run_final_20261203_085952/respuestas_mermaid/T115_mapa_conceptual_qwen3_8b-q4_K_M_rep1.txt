@@ -1,0 +1,19 @@
+```mermaid
+flowchart TD
+    C01["Civilización incaica"] -->|pertenece a| C02["América precolombina"]
+    C01["Civilización incaica"] -->|se desarrolló en| C03["Andes"]
+    C01["Civilización incaica"] -->|tiene como Estado| C04["Tahuantinsuyo"]
+    C01["Civilización incaica"] -->|tiene como centro político| C05["Cusco"]
+    C01["Civilización incaica"] -->|se basa en| C07["Agricultura"]
+    C01["Civilización incaica"] -->|desarrolló| C08["Red de caminos"]
+    C01["Civilización incaica"] -->|heredó de| C09["Culturas anteriores"]
+    C09["Culturas anteriores"] -->|incluye| C10["Chavín"]
+    C09["Culturas anteriores"] -->|incluye| C11["Nazca"]
+    C09["Culturas anteriores"] -->|incluye| C12["Moche"]
+    C09["Culturas anteriores"] -->|incluye| C13["Wari"]
+    C09["Culturas anteriores"] -->|incluye| C14["Tiwanaku"]
+    C09["Culturas anteriores"] -->|incluye| C15["Chimú"]
+    C01["Civilización incaica"] -->|influenciado por| C16["Influencia de culturas anteriores"]
+    C01["Civilización incaica"] -->|fue resultado de| C17["Imperio inca"]
+    C13["Wari"] -->|influenció| C18["Redes políticas y económicas"]
+```

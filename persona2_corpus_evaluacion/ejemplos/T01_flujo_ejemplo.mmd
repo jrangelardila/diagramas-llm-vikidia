@@ -1,0 +1,13 @@
+%% EJEMPLO SINTÉTICO escrito a mano para probar metricas_fidelidad.py (NO es salida de un modelo).
+%% Errores introducidos a propósito: omite almidón, agua y hojas verdes; inventa "oxígeno --> raíces".
+flowchart TD
+    A[Fotosíntesis] -->|tiene| B[Fase luminosa]
+    A -->|tiene| C["Fase oscura (ciclo de Calvin)"]
+    L((Luz solar)) --> CL[Clorofila]
+    CL -->|capta| B
+    B -->|produce| E[ATP y NADPH]
+    B -->|libera| O[Oxígeno O2]
+    E -->|energía para| C
+    CO2[Dióxido de carbono] --> C
+    C -->|produce| AZ[Azúcares]
+    O --> R[Raíces]

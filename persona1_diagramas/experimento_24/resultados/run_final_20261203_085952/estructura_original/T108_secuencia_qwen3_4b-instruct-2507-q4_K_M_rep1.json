@@ -1,0 +1,191 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Vasco de Gama",
+      "evidencia": "Vasco de Gamma fue un navegante y explorador portugués"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Sines (Portugal)",
+      "evidencia": "nació en Sines (Portugal)"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "cabo de Buena Esperanza",
+      "evidencia": "fue el primer europeo que llegó a la India a través del cabo de Buena Esperanza"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "India",
+      "evidencia": "Fue a la India tres veces en barco"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Lisboa",
+      "evidencia": "zarpó de Lisboa con cuatro barcos"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Sudáfrica",
+      "evidencia": "Ningún explorador europeo antes que él había navegado más allá del lugar que hoy se llama Sudáfrica"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Natal",
+      "evidencia": "La tripulación de Da Gama dio a la costa sudafricana que atravesaban el nombre de Natal"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Mozambique",
+      "evidencia": "la tripulación de da Gama llegó a la actual Mozambique"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "árabes",
+      "evidencia": "Mozambique estaba controlado por los árabes"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Kenia",
+      "evidencia": "la tripulación continuó hacia el norte, hasta Kenia"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Malindi",
+      "evidencia": "Allí, en Malindi, da Gama contrató a un piloto de la India"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Calicut",
+      "evidencia": "llevó a los portugueses a la ciudad de Calicut"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "gobernante de Calicut",
+      "evidencia": "Vasco da Gama estuvo en peligro debido a un conflicto con el gobernante de Calicut"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Portugal",
+      "evidencia": "regresó a Portugal en septiembre de 1499"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "red de comercio del océano Índico",
+      "evidencia": "formaba parte de la red de comercio del océano Índico"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "presencia comercial y militar portuguesa",
+      "evidencia": "Es conocido por establecer la presencia comercial y militar portuguesa"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "propiedad",
+      "destino": "C02",
+      "etiqueta": "nació en",
+      "evidencia": "nació en Sines (Portugal)"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "llegó a",
+      "evidencia": "fue el primer europeo que llegó a la India a través del cabo de Buena Esperanza"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C04",
+      "etiqueta": "fue a",
+      "evidencia": "Fue a la India tres veces en barco"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C05",
+      "etiqueta": "zarpó de",
+      "evidencia": "El 4 de julio de 1497, Vasco de Gamma zarpó de Lisboa con cuatro barcos"
+    },
+    {
+      "origen": "C01",
+      "tipo": "transformación",
+      "destino": "C06",
+      "etiqueta": "navegó más allá de",
+      "evidencia": "Ningún explorador europeo antes que él había navegado más allá del lugar que hoy se llama Sudáfrica"
+    },
+    {
+      "origen": "C01",
+      "tipo": "localización",
+      "destino": "C07",
+      "etiqueta": "dijo que la costa se llamaba",
+      "evidencia": "La tripulación de Da Gama dio a la costa sudafricana que atravesaban el nombre de Natal"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C08",
+      "etiqueta": "llegó a",
+      "evidencia": "En enero, la tripulación de da Gama llegó a la actual Mozambique"
+    },
+    {
+      "origen": "C08",
+      "tipo": "condición",
+      "destino": "C09",
+      "etiqueta": "estaba controlado por",
+      "evidencia": "Mozambique estaba controlado por los árabes"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C10",
+      "etiqueta": "continuó hacia",
+      "evidencia": "la tripulación continuó hacia el norte, hasta Kenia"
+    },
+    {
+      "origen": "C01",
+      "tipo": "asociación",
+      "destino": "C11",
+      "etiqueta": "contrató a",
+      "evidencia": "Allí, en Malindi, da Gama contrató a un piloto de la India"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C12",
+      "etiqueta": "llevó a",
+      "evidencia": "llevó a los portugueses a la ciudad de Calicut"
+    },
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C13",
+      "etiqueta": "estuvo en peligro debido a",
+      "evidencia": "Vasco da Gama estuvo en peligro debido a un conflicto con el gobernante de Calicut"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C14",
+      "etiqueta": "regresó a",
+      "evidencia": "regresó a Portugal en septiembre de 1499"
+    },
+    {
+      "origen": "C08",
+      "tipo": "asociación",
+      "destino": "C15",
+      "etiqueta": "formaba parte de",
+      "evidencia": "formaba parte de la red de comercio del océano Índico"
+    },
+    {
+      "origen": "C01",
+      "tipo": "producción",
+      "destino": "C16",
+      "etiqueta": "estableció",
+      "evidencia": "Es conocido por establecer la presencia comercial y militar portuguesa"
+    }
+  ]
+}

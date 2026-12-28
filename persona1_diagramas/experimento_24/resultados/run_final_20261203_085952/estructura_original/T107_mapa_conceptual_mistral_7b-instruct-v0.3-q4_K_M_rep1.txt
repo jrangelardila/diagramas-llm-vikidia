@@ -1,0 +1,36 @@
+ {
+"conceptos": [
+  {"id": "C01", "etiqueta": "Guerra de Troya", "evidencia": "La guerra de Troya fue un conflicto entre los griegos y los troyanos, ocurrido posiblemente hacia el siglo XIII o XII a. C."},
+  {"id": "C02", "etiqueta": "Griegos", "evidencia": "La guerra de Troya fue un conflicto entre los griegos y los troyanos"},
+  {"id": "C03", "etiqueta": "Troyanos", "evidencia": "La guerra de Troya fue un conflicto entre los griegos y los troyanos"},
+  {"id": "C04", "etiqueta": "Ilíada", "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"},
+  {"id": "C05", "etiqueta": "Odisea", "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"},
+  {"id": "C06", "etiqueta": "Homero", "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea, dos poemas épicos atribuidos al poeta griego Homero"},
+  {"id": "C07", "etiqueta": "Troya", "evidencia": "Troya era una antigua ciudad situada en Hisarlik, en la actual Turquía, cerca del estrecho de los Dardanelos"},
+  {"id": "C08", "etiqueta": "Hisarlik", "evidencia": "Troya era una antigua ciudad situada en Hisarlik"},
+  {"id": "C09", "etiqueta": "Estreno de los Dardanelos", "evidencia": "Troya estaba cerca del estrecho de los Dardanelos"},
+  {"id": "C10", "etiqueta": "Comercio", "evidencia": "Troya fue una ciudad importante por su comercio"},
+  {"id": "C11", "etiqueta": "Heinrich Schliemann", "evidencia": "En el siglo XIX, el arqueólogo Heinrich Schliemann comenzó las excavaciones que permitieron descubrir los restos de la antigua Troya."},
+  {"id": "C12", "etiqueta": "Afrodita", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"},
+  {"id": "C13", "etiqueta": "Paris", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"},
+  {"id": "C14", "etiqueta": "Helena", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris se llevó a Helena a Troya"},
+  {"id": "C15", "etiqueta": "Menelao", "evidencia": "Así comenzó el enfrentamiento entre griegos y troyanos, cuando Menelao declaró la guerra para recuperarla."},
+  {"id": "C16", "etiqueta": "Aquiles", "evidencia": "La guerra duró diez años. Entre sus principales héroes destacaron Aquiles, Héctor y Paris."},
+  {"id": "C17", "etiqueta": "Héctor", "evidencia": "La guerra duró diez años. Entre sus principales héroes destacaron Aquiles, Héctor y Paris."},
+  {"id": "C18", "etiqueta": "Caballo de madera", "evidencia": "Finalmente, los griegos construyeron un enorme caballo de madera en cuyo interior escondieron soldados."},
+  {"id": "C19", "etiqueta": "Odiseo", "evidencia": "Esta estrategia fue ideada por Odiseo, rey de Ítaca."}
+],
+"relaciones": [
+  {"origen": "C01", "tipo": "causa", "destino": "C12", "etiqueta": "Paris entregó una manzana de oro a Afrodita", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"},
+  {"origen": "C12", "tipo": "producción", "destino": "C01", "etiqueta": "Paris provocó la guerra de Troya", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"},
+  {"origen": "C01", "tipo": "causa", "destino": "C13", "etiqueta": "Paris llevó a Helena a Troya", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris se llevó a Helena a Troya"},
+  {"origen": "C13", "tipo": "condición", "destino": "C01", "etiqueta": "Helena fue el motivo de la guerra de Troya", "evidencia": "Según la mitología griega, la guerra comenzó cuando Paris se llevó a Helena a Troya"},
+  {"origen": "C01", "tipo": "causa", "destino": "C14", "etiqueta": "Menelao declaró la guerra a Troya", "evidencia": "Así comenzó el enfrentamiento entre griegos y troyanos, cuando Menelao declaró la guerra para recuperarla."},
+  {"origen": "C14", "tipo": "condición", "destino": "C01", "etiqueta": "Menelao fue el motivo de la guerra de Troya", "evidencia": "Así comenzó el enfrentamiento entre griegos y troyanos, cuando Menelao declaró la guerra para recuperarla."},
+  {"origen": "C01", "tipo": "etapa", "destino": "C16", "etiqueta": "La guerra de Troya duró diez años", "evidencia": "La guerra duró diez años."},
+  {"origen": "C16", "tipo": "composición", "destino": "C01", "etiqueta": "Aquiles, Héctor y Paris fueron héroes de la guerra de Troya", "evidencia": "La guerra duró diez años. Entre sus principales héroes destacaron Aquiles, Héctor y Paris."},
+  {"origen": "C01", "tipo": "producción", "destino": "C18", "etiqueta": "Los griegos construyeron un caballo de madera", "evidencia": "Finalmente, los griegos construyeron un enorme caballo de madera en cuyo interior escondieron soldados."},
+  {"origen": "C18", "tipo": "uso", "destino": "C01", "etiqueta": "Los griegos utilizaron el caballo de madera para conquistar Troya", "evidencia": "Finalmente, los griegos construyeron un enorme caballo de madera en cuyo interior escondieron soldados."},
+  {"origen": "C19", "tipo": "producción", "destino": "C01", "etiqueta": "Odiseo ideó la estrategia del caballo de madera", "evidencia": "Esta estrategia fue ideada por Odiseo, rey de Ítaca."}
+]
+}

@@ -1,0 +1,20 @@
+```mermaid
+mindmap
+    nodo central Central eléctrica
+        subnodo Electricidad y energía eléctrica
+        subnodo Generador
+            subsubnodo Produce electricidad
+        subnodo Turbina
+            subsubnodo Utilizada en Centrales hidroeléctricas
+            subsubnodo Utilizada en Centrales eólicas
+            subsubnodo Utilizada en Centrales térmicas
+            subsubnodo Utilizada en Centrales nucleares
+            subsubnodo Utilizada en Centrales solares térmicas
+            subsubnodo Utilizada en Centrales solares fotovoltaicas
+            subsubnodo Utilizada en Centrales geotermoeléctricas
+        subnodo Energía producida
+            subnodo Se transporta
+                subnodo Se transmite a través de tendidos eléctricos
+                subnodo Se transmite a través de Torres de alta tensión
+            subnodo Corriente eléctrica
+```

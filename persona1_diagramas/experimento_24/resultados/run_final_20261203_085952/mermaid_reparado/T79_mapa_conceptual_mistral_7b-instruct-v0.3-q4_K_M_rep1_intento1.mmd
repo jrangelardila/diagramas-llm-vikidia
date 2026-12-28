@@ -1,0 +1,40 @@
+subgraph Hoja
+    Hoja(Hoja)
+    Fotosíntesis(Fotosíntesis)
+    Intercambio(Intercambio de gases)
+end
+
+subgraph Clasificación
+    Clasificación(Clasificación de hojas)
+    Perenne(Plantas de hoja perenne)
+    Caduca(Plantas de hoja caduca)
+end
+
+subgraph Árboles y arbustos
+    Árboles(Árboles y arbustos de hoja caduca)
+    Otoño(Otoño)
+    Cambio(Cambio de color)
+end
+
+subgraph Partes de la hoja
+    Limbo(Limbo)
+    Pecíolo(Pecíolo)
+    Estípulas(Estípulas)
+end
+
+subgraph Venas
+    Nervios(Nervios)
+end
+
+Hoja --> Fotosíntesis
+Hoja --> Intercambio
+Clasificación --> Hoja
+Perenne --> Hoja
+Caduca --> Hoja
+Árboles --> Caduca
+Árboles --> Otoño
+Árboles --> Cambio
+Limbo --> Hoja
+Pecíolo --> Limbo
+Estípulas --> Hoja
+Nervios --> Limbo

@@ -1,0 +1,12 @@
+{
+  "mermaid_cli": "12.0.0",
+  "puppeteer_config_path": "C:\\Users\\fabir\\OneDrive\\Escritorio\\automatizacion\\nuevos diagramas\\puppeteer_config.json",
+  "puppeteer_config_sha256": "BA91C70470870D39EDF72607A84D33D9F03AD8A8227693AF92D435790E53DA4F",
+  "browser_executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "puppeteer_args": [
+    "--no-sandbox",
+    "--disable-gpu",
+    "--disable-dev-shm-usage"
+  ],
+  "reason": "Configuración usada porque el Chromium predeterminado de Mermaid CLI no pudo iniciar desde la sesión de automatización."
+}

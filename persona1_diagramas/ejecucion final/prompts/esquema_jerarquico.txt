@@ -1,0 +1,16 @@
+Genera un esquema jerárquico educativo en Mermaid con `mindmap`.
+
+Reglas de sintaxis y estructura obligatorias:
+- La primera línea debe ser `mindmap`.
+- Debe existir un único nodo raíz: el título del texto. Todas las demás líneas deben ser descendientes indentados de esa raíz; no escribas otros nodos en el nivel raíz.
+- Usa indentación consistente de dos espacios por nivel. No uses flechas ni sintaxis `flowchart` dentro del mindmap.
+- Mantén las etiquetas cortas y simples. Evita comillas, corchetes, paréntesis, dos puntos y saltos de línea dentro de las etiquetas; reformula esos textos de forma breve.
+- Representa solo clasificación, composición y detalles que formen una jerarquía respaldada. No conviertas relaciones causales, temporales o de transformación en ramas jerárquicas.
+- Evita duplicados y no agregues conocimiento externo.
+- Devuelve únicamente código Mermaid, sin bloque Markdown, comentarios ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

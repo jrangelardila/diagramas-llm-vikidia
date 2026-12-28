@@ -1,0 +1,14 @@
+```mermaid
+mindmap
+    id1
+    Cuenca Hidrográfica
+    - Se llama cuenca hidrográfica al área o superficie que recoge las precipitaciones (lluvia, nieve...) que alimentan una corriente fluvial: arroyo, río, lago, o glaciar.
+    - Los límites de la cuenca o divisoria de aguas son las zonas más elevadas de la cuenca que encierran un río.
+    - La cuenca principal se divide en cuencas más pequeñas, formadas por los afluentes del río principal.
+    - Cuencas más pequeñas, formadas por los afluentes del río principal.
+    - Cuencas Cerradas o Endorréicas: no tienen salida al mar.
+        - Cuenca Cerrada o Endorréica es una Cuenca que no tiene Salida al Mar.
+        - Ejemplo: El valle de México es una Cuenca Cerrada o Endorréica.
+    - Cuenca Cerrada o Endorréica es una Cuenca que no tiene Salida al Mar.
+        - Localización: Cuenca Cerrada o Endorréica es una Cuenca que no tiene Salida al Mar.
+```

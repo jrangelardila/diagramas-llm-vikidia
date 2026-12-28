@@ -1,0 +1,19 @@
+flowchart
+    C01["Hoja"] -->|especializarse en|> C02["Fotosíntesis"]
+    C01 -->|consta de|> C03["Lámina plana (limbo)"]
+    C01 -->|consta de|> C04["Pecíolo"]
+    C01 -->|consta de|> C05["Estípulas"]
+    C03 -->|suministra|> C02
+    C04 -->|une|> C03
+    C05 -->|es similar a|> C03
+    C02 -->|produce|> C06["Azúcares"]
+    C03 -->|tiene|> C07["Nervios"]
+    C07 -->|suministra|> C02
+    C07 -->|conduce|> C06
+    C01 -->|es|> C08["Perenne"]
+    C01 -->|es|> C09["Caduca"]
+    C09 -->|pierde|> C10["Hoja"]
+    C10 -->|cambia de color|> C11["Color"]
+    C11 -->|ocurre|> C12["Otoño"]
+    C12 -->|ocurre|> C13["Primavera"]
+    C13 -->|vuelve a crecer|> C10

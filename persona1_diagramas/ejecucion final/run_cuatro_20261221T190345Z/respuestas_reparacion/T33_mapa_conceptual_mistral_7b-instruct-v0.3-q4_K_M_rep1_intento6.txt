@@ -1,0 +1,4 @@
+ flowchart TD
+F["F"] --> A["constituido por"]
+A -->|por| D["D"]
+A -->|por| E["E"]

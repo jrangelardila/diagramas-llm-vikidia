@@ -1,0 +1,17 @@
+{
+  "conceptos":[{"id":"C01","etiqueta":"Telescopio","evidencia":"Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista."},
+ {"id":"C02","etiqueta":"Astronomía","evidencia":"Es una herramienta fundamental para la astronomía."},
+ {"id":"C03","etiqueta":"Astrónomos","evidencia":"Los astrónomos usan para ver objetos lejanos."},
+ {"id":"C04","etiqueta":"Telescopio refractor","evidencia":"Una clase de telescopios que utilizan lentes para enfocar la luz."},
+ {"id":"C05","etiqueta":"Telescopio reflector","evidencia":"Una clase de telescopios que funcionan con espejos en lugar de lentes."},
+ {"id":"C06","etiqueta":"Telescopio catadióptrico","evidencia":"Una clase de telescopios que combinan lentes y espejos."}],
+ "relaciones":[{"origen":"C01","tipo":"composición","destino":"C04","etiqueta":"producción","evidencia":"Telescopio se compone de diferentes tipos, como telescopios refractores."},
+ {"origen":"C01","tipo":"composición","destino":"C05","etiqueta":"producción","evidencia":"Telescopio se compone de diferentes tipos, como telescopios reflectores."},
+ {"origen":"C01","tipo":"composición","destino":"C06","etiqueta":"producción","evidencia":"Telescopio se compone de diferentes tipos, como telescopios catadióptricos."},
+ {"origen":"C04","tipo":"clasificación","destino":"C04","etiqueta":"clasificación","evidencia":"Telescopios refractores se clasifican como una clase de telescopios."},
+ {"origen":"C05","tipo":"clasificación","destino":"C05","etiqueta":"clasificación","evidencia":"Telescopios reflectores se clasifican como una clase de telescopios."},
+ {"origen":"C06","tipo":"clasificación","destino":"C06","etiqueta":"clasificación","evidencia":"Telescopios catadióptricos se clasifican como una clase de telescopios."},
+ {"origen":"C04","tipo":"uso","destino":"C03","etiqueta":"uso","evidencia":"Astrónomos usan telescopios refractores para observar detalles de planetas y la Luna."},
+ {"origen":"C05","tipo":"uso","destino":"C03","etiqueta":"uso","evidencia":"Astrónomos usan telescopios reflectores para observar objetos lejanos y débiles."},
+ {"origen":"C06","tipo":"uso","destino":"C03","etiqueta":"uso","evidencia":"Astrónomos usan telescopios catadióptricos para astrofotografía."}}]
+}

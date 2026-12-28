@@ -1,0 +1,76 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Lavadora",
+      "evidencia": "Una lavadora, también conocida como lavarropas, es un electrodoméstico destinado a limpiar el ropa mediante el uso de agua caliente o fría y detergentes."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Electrodoméstico",
+      "evidencia": "Está compuesto por un tambor en el cual se introduce la ropa, una puerta para su introducción y un panel de control para seleccionar diferentes programas de lavado."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Proceso de lavado",
+      "evidencia": "A través de un proceso de llenado, agitación, drenaje y centrifugado, estas máquinas eliminan la suciedad y las manchas de nuestra ropa, ahorrándonos tiempo y esfuerzo."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Inventor",
+      "evidencia": "La historia de la lavadora se remonta al año 1782, cuando Henry Sidgier patentó su invención: una máquina para lavar ropa."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Diseño original",
+      "evidencia": "Esta máquina era básicamente un tambor con un mecanismo de paletas dentro, que removían la suciedad de la ropa mediante el movimiento del agua y jabón."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Avance en diseño",
+      "evidencia": "A partir de entonces, las innovaciones en el diseño y la tecnología hicieron que las lavadoras se volvieran cada vez más populares entre los hogares estadounidenses durante el siglo XX."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Avance en tecnología",
+      "evidencia": "La tecnología moderna permitió a los fabricantes incorporar nuevas características como temporizadores, pantallas LCD y botones programables para configurar programas diferentes para diferentes tipos de prendas."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "es",
+      "evidencia": "Una lavadora es un electrodoméstico."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "se utiliza para",
+      "evidencia": "Lavadoras se utilizan para limpiar la ropa."
+    },
+    {
+      "origen": "C04",
+      "tipo": "producción",
+      "destino": "C05",
+      "etiqueta": "patentado",
+      "evidencia": "La invención de Henry Sidgier patentó la primera lavadora mecánica en uso común."
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C06",
+      "etiqueta": "se transformó en",
+      "evidencia": "Los diseños de las lavadoras se transformaron con el tiempo."
+    },
+    {
+      "origen": "C06",
+      "tipo": "transformación",
+      "destino": "C07",
+      "etiqueta": "se transformó en",
+      "evidencia": "Las lavadoras se transformaron con la incorporación de nuevas características."
+    }
+  ]
+}

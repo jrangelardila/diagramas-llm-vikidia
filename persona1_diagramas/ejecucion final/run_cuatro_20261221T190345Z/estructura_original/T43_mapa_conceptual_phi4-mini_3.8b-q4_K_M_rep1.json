@@ -1,0 +1,98 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Electricidad",
+      "evidencia": "Electricidad es un fenómeno físico que está relacionado con las propiedades de la materia."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Carga Eléctrica",
+      "evidencia": "Su origen son las cargas eléctricas."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Energía Eléctrica",
+      "evidencia": "Su energía se manifiesta en fenómenos mecánicos, térmicos, luminosos y químicos."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Generador de Electricidad",
+      "evidencia": "Se produce en los generadores de electricidad o alternadores."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Movimiento de Imanes",
+      "evidencia": "Al moverse unos imanes alrededor de unas bobinas de cables conductores, se produce la corriente eléctrica."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Circuito Eléctrico",
+      "evidencia": "Un circuito eléctrico es un medio de transportar la energía producida por un generador."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Transformación de Energía",
+      "evidencia": "Un generador hace lo contrario: es un objeto que transforma una forma cualquiera de energía en energía eléctrica."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Protón",
+      "evidencia": "El protón, que tiene una carga positiva, se encuentra dentro del núcleo de los átomos."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Electrón",
+      "evidencia": "El electrón, que tiene una carga negativa, se encuentra alrededor del núcleo atómico."
+    },
+    {
+      "id": "C010",
+      "etiqueta": "Movimiento de Electrones",
+      "evidencia": "Algunos de los electrones pueden fluir libremente, lo que permite que haya un movimiento de electrones, es decir, una corriente eléctrica."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C02",
+      "tipo": "causa",
+      "destino": "C01",
+      "etiqueta": "Las cargas eléctricas causan electricidad."
+    },
+    {
+      "origen": "C03",
+      "tipo": "producción",
+      "destino": "C04",
+      "etiqueta": "La energía eléctrica se produce en los generadores de electricidad."
+    },
+    {
+      "origen": "C04",
+      "tipo": "producción",
+      "destino": "C05",
+      "etiqueta": "Los generadores producen electricidad moviendo imanes."
+    },
+    {
+      "origen": "C06",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "Un circuito eléctrico transporta energía eléctrica."
+    },
+    {
+      "origen": "C07",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "Los protones son una parte de la electricidad."
+    },
+    {
+      "origen": "C08",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "Los electrones son una parte de la electricidad."
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "Los electrones contribuyen a la electricidad."
+    }
+  ]
+}

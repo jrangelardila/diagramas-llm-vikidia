@@ -1,0 +1,137 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Guerra de Troya",
+      "evidencia": "un conflicto entre los griegos y los troyanos, ocurrido posiblemente hacia el siglo XIII o XII a. C."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Ilíada",
+      "evidence": "un poema épico atribuido al poeta griego Homero"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Odisea",
+      "evidence": "un poema épico atribuido al poeta griego Homero"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Troya",
+      "evidence": "una antigua ciudad situada en Hisarlik, en la actual Turquía, cerca del estrecho de los Dardanelos."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Heinrich Schliemann",
+      "evidence": "el arqueólogo que comenzó las excavaciones que permitieron descubrir los restos de la antigua Troya."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Paris",
+      "evidence": "príncipe de Troya que entregó una manzana de oro a la diosa Afrodita."
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Helena",
+      "evidence": "mujer más bella del mundo prometida a Paris por Afrodita."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Menelao",
+      "evidence": "rey de Esparta, esposo de Helena."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Aquiles",
+      "evidence": "uno de los principales héroes de la guerra de Troya."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Héctor",
+      "evidence": "uno de los principales héroes de la guerra de Troya."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Odiseo",
+      "evidence": "el que ideó la estrategia de la gran balsa."
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Gran balsa",
+      "evidence": "una estrategia para conquistar Troya."
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Excavaciones arqueológicas",
+      "evidence": "han demostrado que Troya existió y que algunas de sus ciudades fueron destruidas violentamente."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Destrucción violenta de las ciudades de Troya",
+      "evidence": "no hay pruebas definitivas de que esa destrucción fuera causada por una guerra contra los griegos."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C04",
+      "tipo": "localización",
+      "destino": "C01",
+      "etiqueta": "situación",
+      "evidencia": "Troya era una ciudad importante por su comercio y su posición estratégica."
+    },
+    {
+      "origen": "C06",
+      "tipo": "acción",
+      "destino": "C07",
+      "etencia": "Paris entregó una manzana de oro a la diosa Afrodita."
+    },
+    {
+      "origen": "C07",
+      "tipo": "acción",
+      "destino": "C06",
+      "etencia": "Afrodita prometió el amor de Helena al Paris."
+    },
+    {
+      "origen": "C08",
+      "tipo": "acción",
+      "destino": "C01",
+      "etencia": "Menelao declaró la guerra para recuperar a Helena."
+    },
+    {
+      "origen": "C09",
+      "tipo": "composición",
+      "destino": "C01",
+      "etencia": "Aquiles fue uno de los principales héroes de la guerra de Troya."
+    },
+    {
+      "origen": "C10",
+      "tipo": "composición",
+      "destino": "C01",
+      "etencia": "Héctor fue uno de los principales héroes de la guerra de Troya."
+    },
+    {
+      "origen": "C11",
+      "tipo": "producción",
+      "destino": "C01",
+      "etencia": "Odiseo ideó la estrategia de la gran balsa."
+    },
+    {
+      "origen": "C12",
+      "tipo": "transformación",
+      "destino": "C01",
+      "etencia": "La gran balsa fue una estrategia para conquistar Troya."
+    },
+    {
+      "origen": "C13",
+      "tipo": "producción",
+      "destino": "C01",
+      "etencia": "Excavaciones arqueológicas han demostrado que Troya existió."
+    },
+    {
+      "origen": "C14",
+      "tipo": "condición",
+      "destino": "C01",
+      "etencia": "No hay pruebas definitivas de que la destrucción de Troya fuera causada por una guerra contra los griegos."
+    }
+  ]
+}

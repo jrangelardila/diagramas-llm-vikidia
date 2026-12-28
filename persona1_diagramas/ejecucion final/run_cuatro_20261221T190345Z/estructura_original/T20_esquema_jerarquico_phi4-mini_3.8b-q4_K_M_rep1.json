@@ -1,0 +1,158 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Sistema nervioso",
+      "evidencia": "El sistema nervioso es una red de tejidos"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "neuronas",
+      "evidencia": "su unidad básica son las neuronas"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "función",
+      "evidencia": "carga principal es la de captar y procesar señales"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "propósito",
+      "evidencia": "ejerciendo control y coordinación"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "interacción",
+      "evidencia": "con el medio ambiente cambiante"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "comparación",
+      "evidencia": "distancia a los vegetales, hongos, mohos o algas"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "neuronas",
+      "evidencia": "son células especializadas"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "acción",
+      "evidencia": "coordinando las acciones de los animales"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "medio",
+      "evidencia": "mediante señales químicas y eléctricas"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "viaje",
+      "evidencia": "enviadas de un extremo al otro del organismo"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "sistema nervioso central",
+      "evidencia": "se encuentra formado por el encéfalo y la médula espinal"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "membresas",
+      "evidencia": "protegido por tres membranas"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "membresas",
+      "evidencia": "las meninges"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "sistema nervioso central",
+      "evidencia": "contiene un sistema de cavidades"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "cavidades",
+      "evidencia": "conocidas como ventrículos"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "líquido",
+      "evidencia": "líquido cefalorraquídeo"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "El sistema nervioso está compuesto por neuronas"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propósito",
+      "destino": "C03",
+      "etiqueta": "El sistema nervioso tiene la función de captar señales"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propósito",
+      "destino": "C04",
+      "etiqueta": "El sistema nervioso ejerce control para coordinación"
+    },
+    {
+      "origen": "C01",
+      "tipo": "propósito",
+      "destino": "C05",
+      "etiqueta": "El sistema nervioso permite interacción con el medio ambiente"
+    },
+    {
+      "origen": "C01",
+      "tipo": "comparación",
+      "destino": "C06",
+      "etiqueta": "El sistema nervioso es más rápido que vegetales, hongos, mohos o algas"
+    },
+    {
+      "origen": "C07",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "Las neuronas son parte del sistema nervioso"
+    },
+    {
+      "origen": "C07",
+      "tipo": "función",
+      "destino": "C03",
+      "etiqueta": "Las neuronas captan y procesan señales"
+    },
+    {
+      "origen": "C07",
+      "tipo": "acción",
+      "destino": "C04",
+      "etiqueta": "Las neuronas coordinan acciones"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C01",
+      "etiqueta": "El sistema nervioso central está formado por el encéfalo y la médula espinal"
+    },
+    {
+      "origen": "C11",
+      "tipo": "protección",
+      "destino": "C12",
+      "etiqueta": "El sistema nervioso central está protegido por las meninges"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C13",
+      "etiqueta": "El sistema nervioso central contiene los ventrículos"
+    },
+    {
+      "origen": "C13",
+      "tipo": "contiene",
+      "destino": "C14",
+      "etiqueta": "Los ventrículos contienen el líquido cefalorraquídeo"
+    }
+  ]
+}

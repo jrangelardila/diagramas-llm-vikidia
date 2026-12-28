@@ -1,0 +1,21 @@
+```mermaid
+flowchart TD
+    C01["polis"] -->|es| C02["ciudad-Estado"];
+    C03["imperios"] -->|se organizaba en| C01;
+    C01 -->|incluía| C08["parte baja"];
+    C01 -->|tenía| C04["moneda"];
+    C01 -->|tenía| C05["ejército"];
+    C01 -->|tenía| C06["gobierno"];
+    C01 -->|tenía| C07["leyes"];
+    C01 -->|se diferenciaban dos zonas| C08;
+    C08 -->|se situaban alrededor de| C10["ágora"];
+    C01 -->|se situaban| C09["parte alta o acrópolis"];
+    C11["acrópolis"] -->|se sitúa| C11;
+    C12["aristocráticas"] -->|fueron| C13["gobierno oligárquico"];
+    C13 -->|compuesto por| C14["élite"];
+    C14 -->|gobernaban| C12;
+    C15["revueltas sociales"] -->|se produjeron| C15;
+    C16["esclavizar a los ciudadanos"] -->|obligó a| C18["emigrar"];
+    C19["economía"] -->|permitió a| C19;
+    C19 -->|permitió a| C19;
+```

@@ -1,0 +1,35 @@
+ El error se encuentra en la línea 21 del código original, donde se espera un tipo de elemento diferente. En Mermaid, el símbolo `note` no puede seguir directamente a un elemento de tipo `participant`. Para corregir el error, se puede agregar un elemento `rect` (rectángulo) entre `Griegos` y el símbolo `note`. El código corregido sería:
+
+```
+sequenceDiagram
+participant Homero as Homero
+participant Griegos as Griegos
+participant Troyanos as Troyanos
+participant Afrodita as Afrodita
+participant Paris as Paris
+participant Helena as Helena
+participant Menelao as Menelao
+participant Aquiles as Aquiles
+participant Hector as Hector
+participant Odiseo as Odiseo
+
+Homero->>Griegos: Ilíada y Odisea
+Griegos->>Troyanos: Guerra de Troya
+Troyanos->>Afrodita: Manzana de oro
+Afrodita->>Paris: Amor de Helena
+Paris->>Troyanos: Helena
+Troyanos->>Menelao: Helena
+Menelao->>Griegos: Guerra para recuperar Helena
+
+rect Griegos,10,10,100,100
+note over Griegos, 10 años: La guerra duró diez años
+
+Griegos->>Odiseo: Idear estrategia
+Odiseo->>Griegos: Caballo de madera
+Griegos->>Troyanos: Caballo de madera
+Troyanos->>Griegos: Introducido en la ciudad
+Griegos->>Griegos: Salir del caballo
+Griegos->>Troyanos: Conquistar Troya
+```
+
+El rectángulo `Griegos,10,10,100,100` se utiliza para definir el tamaño y la posición del rectángulo. En este caso, el rectángulo tiene un ancho de 100 unidades y una altura de 100 unidades, y se encuentra posicionado en las coordenadas (10,10).

@@ -1,0 +1,10 @@
+graph LR
+    C01["cuenca hidrográfica"] -->|recoge|> C02["precipitaciones"]
+    C01 -->|alimentan|> C03["corriente fluvial"]
+    C04["límites de la cuenca"] -->|encierran|> C01
+    C01 -->|se divide|> C05["cuenca principal"]
+    C05 -->|formadas por|> C06["afluentes"]
+    C05 -->|formadas por|> C07["río principal"]
+    C01 -->|tienen|> C08["salida al mar"]
+    C01 -->|no tienen|> C09["cuencas cerradas"]
+    C09 -->|es|> C10["valle de México"]

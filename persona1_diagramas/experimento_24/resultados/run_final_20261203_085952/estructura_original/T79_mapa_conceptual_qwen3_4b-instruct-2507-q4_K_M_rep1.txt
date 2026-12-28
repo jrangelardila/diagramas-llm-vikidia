@@ -1,0 +1,177 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "hoja",
+      "evidencia": "La hoja es un órgano de las plantas."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "fotosíntesis",
+      "evidencia": "Se especializa en realizar la fotosíntesis"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "intercambio de gases",
+      "evidencia": "procesos de intercambio de gases (dióxido de carbono, oxígeno y vapor de agua) con la atmósfera."
+    },
+    {
+      "id": "C04",
+      "etiqueta": "forma de las hojas",
+      "evidencia": "La forma de las hojas puede variar mucho entre distintas especies de planta."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "sistema de clasificación de hojas",
+      "evidencia": "Existe todo un sistema de clasificación de hojas dependiendo de sus características."
+    },
+    {
+      "id": "C06",
+      "etiqueta": "planta de hoja perenne",
+      "evidencia": "Las plantas con hojas durante todo el año son llamadas plantas de hoja perennes"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "planta de hoja caduca",
+      "evidencia": "las que pierden sus hojas son llamadas de hoja caduca."
+    },
+    {
+      "-than": "C08",
+      "etiqueta": "pérdida de hojas en otoño",
+      "evidencia": "Los árboles y arbustos de hoja caduca generalmente pierden sus hojas en otoño."
+    },
+    {
+      "id": "C09",
+      "etiqueta": "cambio de color de las hojas",
+      "evidencia": "Antes de que esto ocurra, las hojas cambian de color."
+    },
+    {
+      "id": "C10",
+      "etiqueta": "recrecimiento de hojas en primavera",
+      "evidencia": "Las hojas vuelven a crecer en primavera."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "limbo",
+      "evidencia": "Una hoja consta usualmente de una lámina plana llamada limbo"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "pecíolo",
+      "evidencia": "de un corto tallito llamado pecíolo que une la lámina al tallo"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "estípulas",
+      "evidencia": "en su base, de un par de apéndices similares a hojas — llamados estípulas —."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "nervios",
+      "evidencia": "El limbo tiene unas venas ramificadas, llamadas nervios"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "suministro de agua",
+      "evidencia": "que suministran el agua necesaria para la fotosíntesis"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "transporte de azúcares",
+      "evidencia": "que se lleva los azúcares producidos por la fotosíntesis"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C02",
+      "etiqueta": "realiza",
+      "evidencia": "Se especializa en realizar la fotosíntesis"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "realiza",
+      "evidencia": "procesos de intercambio de gases (dióxido de carbono, oxígeno y vapor de agua) con la atmósfera."
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C11",
+      "etiqueta": "consta de",
+      "evidencia": "Una hoja consta usualmente de una lámina plana llamada limbo"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C14",
+      "etiqueta": "tiene",
+      "evidencia": "El limbo tiene unas venas ramificadas, llamadas nervios"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C12",
+      "etiqueta": "une",
+      "evidencia": "de un corto tallito llamado pecíolo que une la lámina al tallo"
+    },
+    {
+      "origen": "C11",
+      "tipo": "composición",
+      "destino": "C13",
+      "etiqueta": "tiene",
+      "evidencia": "en su base, de un par de apéndices similares a hojas — llamados estípulas —."
+    },
+    {
+      "origen": "C14",
+      "tipo": "producción",
+      "destino": "C15",
+      "etiqueta": "suministra",
+      "evidencia": "que suministran el agua necesaria para la fotosíntesis"
+    },
+    {
+      "origen": "C14",
+      "tipo": "transformación",
+      "destino": "C16",
+      "etiqueta": "lleva",
+      "evidencia": "que se lleva los azúcares producidos por la fotosíntesis"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C06",
+      "etiqueta": "es",
+      "evidencia": "Las plantas con hojas durante todo el año son llamadas plantas de hoja perennes"
+    },
+    {
+      "origen": "C01",
+      "tipo": "condición",
+      "destino": "C07",
+      "etiqueta": "es",
+      "evidencia": "las que pierden sus hojas son llamadas de hoja caduca."
+    },
+    {
+      "origen": "C07",
+      "tipo": "etapa",
+      "destino": "C08",
+      "etiqueta": "pierde",
+      "evidencia": "Los árboles y arbustos de hoja caduca generalmente pierden sus hojas en otoño."
+    },
+    {
+      "origen": "C07",
+      "tipo": "etapa",
+      "destino": "C09",
+      "etiqueta": "cambia",
+      "evidencia": "Antes de que esto ocurra, las hojas cambian de color."
+    },
+    {
+      "origen": "C07",
+      "tipo": "etapa",
+      "destino": "C10",
+      "etiqueta": "vuelve a crecer",
+      "evidencia": "Las hojas vuelven a crecer en primavera."
+    }
+  ]
+}

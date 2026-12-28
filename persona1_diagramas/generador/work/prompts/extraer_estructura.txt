@@ -1,0 +1,6 @@
+A partir del texto fuente, extrae conceptos y relaciones explícitos y necesarios para representar su contenido. No añadas conocimiento externo. Cada concepto y relación debe tener una cita literal breve que lo respalde. Conserva el sentido de origen y destino. Clasifica cada relación con el tipo más adecuado entre: clasificación, composición, etapa, orden temporal, causa, producción, uso, propiedad, localización, transformación, intercambio, condición, asociación, otro. Si no hay evidencia suficiente, omite el elemento. Devuelve exclusivamente JSON válido, sin Markdown, con esta estructura:
+{"conceptos":[{"id":"C01","etiqueta":"...","evidencia":"..."}],"relaciones":[{"origen":"C01","tipo":"...","destino":"C02","etiqueta":"verbo breve","evidencia":"..."}]}
+
+Título: {titulo}
+Texto fuente:
+{texto}

@@ -1,0 +1,19 @@
+```mermaid
+flowchart TD
+    A["lavadora"] -->|realiza| B["proceso de llenado"]
+    A["lavadora"] -->|realiza| C["agitación"]
+    A["lavadora"] -->|realiza| D["drenaje"]
+    A["lavadora"] -->|realiza| E["centrifugado"]
+    A["lavadora"] -->|compuesto por| F["tambor"]
+    A["lavadora"] -->|compuesto por| G["puerta"]
+    A["lavadora"] -->|compuesto por| H["panel de control"]
+    A["lavadora"] -->|inventor de| I["Henry Sidgier"]
+    A["lavadora"] -->|invento de| J["máquina para lavar ropa"]
+    A["lavadora"] -->|tipo de| K["mecánica"]
+    A["lavadora"] -->|inventor de| L["Alva Fisher"]
+    A["lavadora"] -->|tipo de| M["modelo motorizado"]
+    A["lavadora"] -->|tipo de| N["autodirigido"]
+    A["lavadora"] -->|incorpora| O["temporizador"]
+    A["lavadora"] -->|incorpora| P["pantalla LCD"]
+    A["lavadora"] -->|incorpora| Q["botones programables"]
+```

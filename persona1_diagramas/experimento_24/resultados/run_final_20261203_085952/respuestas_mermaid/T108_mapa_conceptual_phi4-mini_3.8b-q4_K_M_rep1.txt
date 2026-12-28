@@ -1,0 +1,52 @@
+```mermaid
+flowchart LR
+    subV1(Vasco da Gama) --> subV2{nació en Sines (Portugal) alrededor de 1460.}
+    subV2 --> subV1{un navegante y explorador portugués}
+    subV1 --> subV3{el primer europeo que llegó a la India a través del cabo de Buena Esperanza.}
+    subV3 --> subV4{navegó hacia la India tres veces.}
+    subV4 --> subV5[4 de julio de 1497, zarpó de Lisboa.]
+    subV5 --> subV6{navegar hacia la India.}
+    subV6 --> subV7{navegar más allá del lugar que hoy se llama Sudáfrica.}
+    subV7 --> subV8{La tripulación de Da Gama dio a la costa sudafricana el nombre de Natal.}
+    subV8 --> subV9{Natal significa 'Navidad' en portugués.}
+    subV9 --> subV10{La costa sigue llamándose Natal.}
+    subV10 --> subV11{Vasco da Gama llegó a la actual Mozambique en enero.}
+    subV11 --> subV12{Mozambique estaba controlado por los árabes.}
+    subV12 --> subV13{La tripulación continuó hacia el norte, hasta Kenia.}
+    subV13 --> subV14{da Gama contrató a un piloto en Malindi.}
+    subV14 --> subV15{El piloto llevó a los portugueses a la ciudad de Calicut.}
+    subV15 --> subV16{Vasco da Gama estuvo en peligro debido a un conflicto con el gobernante de Calicut.}
+    subV16 --> subV17{Vasco da Gama escapó y regresó a Portugal en septiembre de 1499.}
+    subV17 --> subV18{Algunos de sus marineros portugueses se quedaron en Calicut.}
+    subV18 --> subV19{estableció la presencia comercial y militar portuguesa, y más ampliamente europea, en África Oriental y en la India.}
+    
+    subV1 -.-> subV2[ser]
+    subV1 -.-> subV4[navegar]
+    subV1 -.-> subV5[viajar]
+    subV1 -.-> subV6[navegar]
+    subV1 -.-> subV7[navegar]
+    subV1 -.-> subV9[condición]
+    subV1 -.-> subV10[condición]
+    subV1 -.-> subV11[llegar]
+    subV1 -.-> subV12[localización]
+    subV1 -.-> subV13[localización]
+    subV1 -.-> subV14[contrato]
+    subV1 -.-> subV15[decidirse]
+    subV2 -.-> subV3[logro]
+    subV3 -.-> subV7[logro]
+    subV4 -.-> subV6[logro]
+    subV5 -.-> subV6[fecha]
+    subV6 -.-> subV7[intención]
+    subV7 -.-> subV8[localización]
+    subV8 -.-> subV9[condición]
+    subV9 -.-> subV10[localización]
+    subV10 -.-> subV11[llegar]
+    subV11 -.-> subV12[localización]
+    subV12 -.-> subV13[localización]
+    subV13 -.-> subV14[localización]
+    subV14 -.-> subV15[localización]
+    subV15 -.-> subV16[causa]
+    subV16 -.-> subV17[evadir]
+    subV17 -.-> subV18[decidirse]
+    subV18 -.-> subV19[logro]
+```

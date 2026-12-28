@@ -1,0 +1,14 @@
+flowchart TD
+    A["Panel o módulo solar fotovoltaico"] -->|está formado por| B["Celdas (células fotovoltaicas)"]
+    A -->|permite producir electricidad gracias al| A
+    A -->|se puede instalar en| A
+    A -->|es más rentable si está orientado hacia el sur| A
+    A -->|el rendimiento disminuye en aproximadamente un 10 %| A
+    A -->|cuidando de que no le den las sombras| A
+    A -->|produce| C["Corriente continua"]
+    C -->|convierte| D["Corriente alterna"]
+    D -->|es la que se usa en| E["Instalaciones eléctricas domésticas de las casa y ciudades"]
+    A -->|puede ser consumida enteramente por| F["Productor"]
+    A -->|puede ser vendida a| G["Distribuidor de electricidad"]
+    A -->|puede optar por vender toda la electricidad producida| G
+    A -->|rendimiento de corriente máxima es aproximadamente del| H["Rendimiento de corriente máxima"]

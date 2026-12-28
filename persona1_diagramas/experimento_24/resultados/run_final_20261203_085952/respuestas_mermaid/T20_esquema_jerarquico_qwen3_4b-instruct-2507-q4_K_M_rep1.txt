@@ -1,0 +1,20 @@
+mindmap
+  root((Sistema nervioso))
+    composición
+      neuronas
+    función principal
+      captar y procesar señales
+      coordinar acciones
+    diferencia
+      diferencia entre animales y otros seres pluricelulares
+    clasificación
+      sistema nervioso central
+        encéfalo
+        médula espinal
+        protegido por meninges
+        contiene ventrículos
+      sistema nervioso periférico
+        vías neurales
+    detalles
+      líquido cefalorraquídeo
+        circula por ventrículos

@@ -1,0 +1,180 @@
+ {
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "Polis",
+      "evidencia": "Una polis era una ciudad-Estado de la antigua Grecia."
+    },
+    {
+      "id": "C02",
+      "etiqueta": "Ciudad",
+      "evidencia": "La polis incluía la ciudad propiamente dicha,"
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Pueblos y campos",
+      "evidencia": "una serie de pueblos y campos de alrededor"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Muralla",
+      "evidencia": "y la muralla que la protegía."
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Moneda",
+      "evidencia": "Tiene su propia moneda,"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Ejército",
+      "evidencia": "ejército,"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Gobierno",
+      "evidencia": "gobierno y leyes."
+    },
+    {
+      "id": "C08",
+      "etiqueta": "Parte baja",
+      "evidencia": "En la parte baja se edificaban las viviendas,"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "Parte alta",
+      "evidencia": "En la parte alta o acrópolis,"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "Ágora",
+      "evidencia": "se situaban los principales edificios religiosos. Por ejemplo, en la acrópolis de Atenas, se sitúa el famoso Parteón, dedicado a la Diosa Atenea."
+    },
+    {
+      "id": "C11",
+      "etiqueta": "Gobierno aristocrático",
+      "evidencia": "En un principio, todas las polis fueron aristocráticas,"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Revueltas sociales",
+      "evidencia": "Ellos eran los que gobernaban la ciudad y su autoridad era incontestable. En siglos VI a.C, se produjeron graves revueltas sociales en algunas polis contra el poder de los aristócratas,"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Esclavizar a los ciudadanos",
+      "evidencia": " especialmente por la costumbre de esclavizar a los ciudadanos que no podían pagar sus deudas."
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Miseria",
+      "evidencia": "La miseria en la que vivían muchos campesinos,"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Emigrar",
+      "evidencia": "obligó a muchos ciudadanos, entre los siglos VIII a VI a.C a emigrar a diferentes lugares de las costa mediterráneas y del mar Negro."
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Hoplitas",
+      "evidencia": "En Atenas, el desarrollo de la economía, la agricultura, la artesanía y el comerció, permitió a muchos ciudadanos a disponer del dinero suficiente para poder comprar su propio equipo militar y participar en la defensa de la ciudad (hoplitas)."
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C02",
+      "etiqueta": "incluir",
+      "evidencia": "La polis incluía la ciudad propiamente dicha,"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C03",
+      "etiqueta": "incluir",
+      "evidencia": "una serie de pueblos y campos de alrededor"
+    },
+    {
+      "origen": "C01",
+      "tipo": "composición",
+      "destino": "C04",
+      "etiqueta": "proteger",
+      "evidencia": "y la muralla que la protegía."
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C05",
+      "etiqueta": "tener",
+      "evidencia": "Tiene su propia moneda,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C06",
+      "etiqueta": "tener",
+      "evidencia": "ejército,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "propiedad",
+      "destino": "C07",
+      "etiqueta": "tener",
+      "evidencia": "gobierno y leyes."
+    },
+    {
+      "origen": "C02",
+      "tipo": "localización",
+      "destino": "C08",
+      "etiqueta": "contener",
+      "evidencia": "En la parte baja se edificaban las viviendas,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "localización",
+      "destino": "C10",
+      "etiqueta": "contener",
+      "evidencia": "se situaban los principales edificios religiosos. Por ejemplo, en la acrópolis de Atenas, se sitúa el famoso Parteón, dedicado a la Diosa Atenea."
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C11",
+      "etiqueta": "ser",
+      "evidencia": "En un principio, todas las polis fueron aristocráticas,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C12",
+      "etiqueta": "sufrir",
+      "evidencia": "Ellos eran los que gobernaban la ciudad y su autoridad era incontestable. En siglos VI a.C, se produjeron graves revueltas sociales en algunas polis contra el poder de los aristócratas,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C13",
+      "etiqueta": "esclavizar",
+      "evidencia": " especialmente por la costumbre de esclavizar a los ciudadanos que no podían pagar sus deudas."
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C14",
+      "etiqueta": "vivir",
+      "evidencia": "La miseria en la que vivían muchos campesinos,"
+    },
+    {
+      "origen": "C02",
+      "tipo": "condición",
+      "destino": "C15",
+      "etiqueta": "emigrar",
+      "evidencia": "obligó a muchos ciudadanos, entre los siglos VIII a VI a.C a emigrar a diferentes lugares de las costa mediterráneas y del mar Negro."
+    },
+    {
+      "origen": "C02",
+      "tipo": "uso",
+      "destino": "C16",
+      "et

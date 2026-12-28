@@ -1,0 +1,21 @@
+ {
+  "conceptos": [
+    {"id": "C01", "etiqueta": "telescopio", "evidencia": "Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista."},
+    {"id": "C02", "etiqueta": "astrónomo", "evidencia": "Es una herramienta que los astrónomos usan para ver objetos lejanos."},
+    {"id": "C03", "etiqueta": "espejo curvo", "evidencia": "La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno."},
+    {"id": "C04", "etiqueta": "lente", "evidencia": "Telescopios refractores: Utilizan lentes para enfocar la luz."},
+    {"id": "C05", "etiqueta": "espejo principal", "evidencia": "Telescopios reflectores: Funcionan con espejos en lugar de lentes. El espejo principal capta la luz y la refleja hacia un punto focal."},
+    {"id": "C06", "etiqueta": "Schmidt-Cassegrain", "evidencia": "Telescopios catadióptricos: Combinan lentes y espejos para aprovechar lo mejor de ambos diseños. Dos tipos comunes son el Schmidt-Cassegrain."},
+    {"id": "C07", "etiqueta": "Maksutov-Cassegrain", "evidencia": "Telescopios catadióptricos: Combinan lentes y espejos para aprovechar lo mejor de ambos diseños. Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."},
+    {"id": "C08", "etiqueta": "aberración cromática", "evidencia": "Sin embargo, suelen ser menos efectivos para captar objetos muy lejanos o débiles, ya que los lentes pueden generar aberraciones cromáticas (descomposición de la luz en colores)."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "propiedad", "destino": "C02", "etiqueta": "utilización", "evidencia": "Es una herramienta que los astrónomos usan para ver objetos lejanos."},
+    {"origen": "C01", "tipo": "propiedad", "destino": "C03", "etiqueta": "funcionamiento", "evidencia": "La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno."},
+    {"origen": "C04", "tipo": "composición", "destino": "C01", "etiqueta": "enfocamiento", "evidencia": "Telescopios refractores: Utilizan lentes para enfocar la luz."},
+    {"origen": "C05", "tipo": "funcionamiento", "destino": "C01", "etiqueta": "captura de luz", "evidencia": "Telescopios reflectores: Funcionan con espejos en lugar de lentes. El espejo principal capta la luz y la refleja hacia un punto focal."},
+    {"origen": "C06", "tipo": "composición", "destino": "C01", "etiqueta": "diseño", "evidencia": "Telescopios catadióptricos: Combinan lentes y espejos para aprovechar lo mejor de ambos diseños."},
+    {"origen": "C07", "tipo": "asociación", "destino": "C06", "etiqueta": "tipo", "evidencia": "Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."},
+    {"origen": "C08", "tipo": "condición", "destino": "C04", "etiqueta": "efectividad", "evidencia": "Sin embargo, suelen ser menos efectivos para captar objetos muy lejanos o débiles, ya que los lentes pueden generar aberraciones cromáticas (descomposición de la luz en colores)."}
+  ]
+}

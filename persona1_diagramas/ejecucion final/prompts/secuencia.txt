@@ -1,0 +1,14 @@
+Genera un diagrama de secuencia educativo en Mermaid `sequenceDiagram`. Usa participantes solo cuando el texto describa entidades que interactúan; representa eventos mediante mensajes etiquetados. No inventes interacciones. Conserva el orden temporal y la dirección descritos.
+
+Reglas de sintaxis obligatorias:
+- La primera línea debe ser `sequenceDiagram`.
+- Declara participantes con alias ASCII cortos y únicos: `participant A as Etiqueta breve`.
+- Cada mensaje debe ocupar una línea y usar una flecha válida, por ejemplo `A->>B: etiqueta breve`.
+- No pongas saltos de línea dentro de una declaración o mensaje; evita comillas y dos puntos adicionales en etiquetas.
+- Devuelve únicamente código Mermaid, sin bloque Markdown ni explicaciones.
+
+Título: {titulo}
+Texto fuente:
+{texto}
+Estructura extraída:
+{estructura}

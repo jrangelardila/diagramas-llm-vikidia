@@ -1,0 +1,37 @@
+```mermaid
+mindmap
+    title: Sistema Nervioso
+    root:: 
+      title: Sistema Nervioso
+      children:: 
+        title: Neuronas
+        title: Sistema Nervioso Central
+        title: Sistema Nervioso Periférico
+        title: Encéfalo
+        title: Médula Espinal
+        title: Meninges
+        title: Ventriculos
+        title: Líquido Cefalorraquídeo
+    Neuronas::
+        title: Células especializadas
+        title: Coordinan acciones de los animales
+        title: Señales químicas y eléctricas
+    Sistema Nervioso Central::
+        title: Encéfalo
+        title: Médula Espinal
+        title: Meninges
+        title: Ventrículos
+        title: Líquido Cefalorraquídeo
+    Encéfalo::
+        title: Composición del Sistema Nervioso Central
+    Médula Espinal::
+        title: Composición del Sistema Nervioso Central
+    Meninges::
+        title: Protegen el Sistema Nervioso Central
+    Ventriculos::
+        title: Contienen el Líquido Cefalorraquídeo
+    Líquido Cefalorraquídeo::
+        title: Fluye a través de los Ventrículos
+    Sistema Nervioso Periférico::
+        title: Composición del Sistema Nervioso Periférico
+```

@@ -1,0 +1,18 @@
+```mermaid
+mindmap
+    nodo raíz: Telescopio
+        subnodo1: Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista.
+        subnodo2: Es una herramienta fundamental para la astronomía.
+        subnodo3: Es una herramienta que los astrónomos usan para ver objetos lejanos.
+        subnodo4: La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno.
+        subnodo5: Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz.
+        subnodo6: Telescopios refractores: Utilizan lentes para enfocar la luz.
+        subnodo7: Telescopios reflectores: Funcionan con espejos en lugar de lentes.
+        subnodo8: Telescopios catadióptricos: Combinan lentes y espejos para aprovechar lo mejor de ambos diseños.
+        subnodo9: Telescopios refractores: Ideales para observar detalles de planetas y la Luna.
+        subnodo10: Telescopios reflectores: Populares en astronomía debido a su capacidad para observar objetos lejanos y débiles sin aberraciones cromáticas.
+        subnodo11: Telescopios catadióptricos: Ideales tanto para observación como para astrofotografía.
+        subnodo12: Telescopios refractores se clasifican como una clase de telescopios.
+        subnodo13: Telescopios reflectores se clasifican como una clase de telescopios.
+        subnodo14: Telescopios catadióptricos se clasifican como una clase de telescopios.
+```

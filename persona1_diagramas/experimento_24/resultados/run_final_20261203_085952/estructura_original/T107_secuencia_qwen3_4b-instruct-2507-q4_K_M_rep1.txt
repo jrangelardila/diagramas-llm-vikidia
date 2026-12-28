@@ -1,0 +1,208 @@
+{
+  "conceptos": [
+    {
+      "id": "C01",
+      "etiqueta": "guerra de Troya",
+      "evidencia": "La guerra de Troya fue un conflicto entre los griegos y los troyanos"
+    },
+    {
+      "id": "C02",
+      "etiqueta": "siglo XIII o XII a. C.",
+      "evidencia": "ocurrió posiblemente hacia el siglo XIII o XII a. C."
+    },
+    {
+      "id": "C03",
+      "etiqueta": "Ilíada",
+      "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"
+    },
+    {
+      "id": "C04",
+      "etiqueta": "Odisea",
+      "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"
+    },
+    {
+      "id": "C05",
+      "etiqueta": "Troya",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik"
+    },
+    {
+      "id": "C06",
+      "etiqueta": "Hisarlik",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik"
+    },
+    {
+      "id": "C07",
+      "etiqueta": "Turquía",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik, en la actual Turquía"
+    },
+    {
+      "id": "C08",
+      "etiqueta": "estrecho de los Dardanelos",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik, en la actual Turquía, cerca del estrecho de los Dardanelos"
+    },
+    {
+      "id": "C09",
+      "etiqueta": "comercio",
+      "evidencia": "Fue una ciudad importante por su comercio"
+    },
+    {
+      "id": "C10",
+      "etiqueta": "posición estratégica",
+      "evidencia": "Fue una ciudad importante por su posición estratégica"
+    },
+    {
+      "id": "C11",
+      "etiqueta": "excavaciones",
+      "evidencia": "En el siglo XIX, el arqueólogo Heinrich Schliemann comenzó las excavaciones"
+    },
+    {
+      "id": "C12",
+      "etiqueta": "Heinrich Schliemann",
+      "evidencia": "En el siglo XIX, el arqueólogo Heinrich Schliemann comenzó las excavaciones"
+    },
+    {
+      "id": "C13",
+      "etiqueta": "Paris",
+      "evidencia": "Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"
+    },
+    {
+      "id": "C14",
+      "etiqueta": "Afrodita",
+      "evidencia": "Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"
+    },
+    {
+      "id": "C15",
+      "etiqueta": "Helena",
+      "evidencia": "la diosa Afrodita, que le había prometido el amor de la mujer más bella del mundo: Helena"
+    },
+    {
+      "id": "C16",
+      "etiqueta": "Menelao",
+      "evidencia": "esposa del rey Menelao de Esparta"
+    },
+    {
+      "id": "C17",
+      "etiqueta": "diez años",
+      "evidencia": "La guerra duró diez años"
+    },
+    {
+      "id": "C18",
+      "etiqueta": "Aquiles",
+      "evidencia": "Entre sus principales héroes destacaron Aquiles, Héctor y Paris"
+    },
+    {
+      "id": "C19",
+      "etiqueta": "Héctor",
+      "evidencia": "Entre sus principales héroes destacaron Aquiles, Héctor y Paris"
+    },
+    {
+      "id": "C20",
+      "etiqueta": "caballo de madera",
+      "evidencia": "Finalmente, los griegos construyeron un enorme caballo de madera en cuyo interior escondieron soldados"
+    },
+    {
+      "id": "C21",
+      "etiqueta": "Odiseo",
+      "evidencia": "Esta estrategia fue ideada por Odiseo, rey de Ítaca"
+    },
+    {
+      "id": "C22",
+      "etiqueta": "destrucción violenta",
+      "evidencia": "las excavaciones arqueológicas han demostrado que Troya existió y que algunas de sus ciudades fueron destruidas violentamente"
+    },
+    {
+      "id": "C23",
+      "etiqueta": "guerra contra los griegos",
+      "evidencia": "no hay pruebas definitivas de que esa destrucción fuera causada por una guerra contra los griegos"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C01",
+      "tipo": "causa",
+      "destino": "C13",
+      "etiqueta": "entregó",
+      "evidencia": "Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"
+    },
+    {
+      "origen": "C01",
+      "tipo": "orden temporal",
+      "destino": "C02",
+      "etiqueta": "ocurrió",
+      "evidencia": "ocurrió posiblemente hacia el siglo XIII o XII a. C."
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C03",
+      "etiqueta": "se conoce",
+      "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"
+    },
+    {
+      "origen": "C01",
+      "tipo": "uso",
+      "destino": "C04",
+      "etiqueta": "se conoce",
+      "evidencia": "Su historia se conoce principalmente a través de la Ilíada y la Odisea"
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C06",
+      "etiqueta": "estaba situada",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik"
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C07",
+      "etiqueta": "estaba situada",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik, en la actual Turquía"
+    },
+    {
+      "origen": "C05",
+      "tipo": "localización",
+      "destino": "C08",
+      "etiqueta": "estaba cerca",
+      "evidencia": "Troya era una antigua ciudad situada en Hisarlik, en la actual Turquía, cerca del estrecho de los Dardanelos"
+    },
+    {
+      "origen": "C05",
+      "tipo": "propiedad",
+      "destino": "C09",
+      "etiqueta": "era importante por",
+      "evidencia": "Fue una ciudad importante por su comercio"
+    },
+    {
+      "origen": "C05",
+      "tipo": "propiedad",
+      "destino": "C10",
+      "etiqueta": "era importante por",
+      "evidencia": "Fue una ciudad importante por su posición estratégica"
+    },
+    {
+      "origen": "C05",
+      "tipo": "transformación",
+      "destino": "C10",
+      "etiqueta": "se construyeron",
+      "evidencia": "se construyeron diferentes ciudades unas sobre otras"
+    },
+    {
+      "origen": "C11",
+      "tipo": "producción",
+      "destino": "C12",
+      "etiqueta": "comenzó",
+      "evidencia": "En el siglo XIX, el arqueólogo Heinrich Schliemann comenzó las excavaciones"
+    },
+    {
+      "origen": "C13",
+      "tipo": "asociación",
+      "destino": "C14",
+      "etiqueta": "entregó",
+      "evidencia": "Paris, príncipe de Troya, entregó una manzana de oro a la diosa Afrodita"
+    },
+    {
+      "origen": "C14",
+      "tipo": "asociación",
+      "destino": "C15",
+      "etiqueta": "prometió

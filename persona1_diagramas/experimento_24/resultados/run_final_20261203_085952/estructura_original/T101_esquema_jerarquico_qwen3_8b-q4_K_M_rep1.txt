@@ -1,0 +1,35 @@
+{
+  "conceptos": [
+    {"id": "C01", "etiqueta": "Telescopio", "evidencia": "Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista."},
+    {"id": "C02", "etiqueta": "Herramienta óptica", "evidencia": "Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista."},
+    {"id": "C03", "etiqueta": "Astronomía", "evidencia": "Es una herramienta fundamental para la astronomía."},
+    {"id": "C04", "etiqueta": "Astrónomos", "evidencia": "Es una herramienta que los astrónomos usan para ver objetos lejanos."},
+    {"id": "C05", "etiqueta": "Lentes", "evidencia": "Utilizan lentes para enfocar la luz."},
+    {"id": "C06", "etiqueta": "Espejos curvos", "evidencia": "La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno."},
+    {"id": "C07", "etiqueta": "Telescopios refractores", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"id": "C08", "etiqueta": "Telescopios reflectores", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"id": "C09", "etiqueta": "Telescopios catadióptricos", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"id": "C10", "etiqueta": "Aberraciones cromáticas", "evidencia": "Sin embargo, suelen ser menos efectivos para captar objetos muy lejanos o débiles, ya que los lentes pueden generar aberraciones cromáticas (descomposición de la luz en colores)."},
+    {"id": "C11", "etiqueta": "Diseño newtoniano", "evidencia": "El diseño más común es el reflector newtoniano."},
+    {"id": "C12", "etquierda": "Schmidt-Cassegrain", "evidencia": "Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."},
+    {"id": "C13", "etiqueta": "Maksutov-Cassegrain", "evidencia": "Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."}
+  ],
+  "relaciones": [
+    {"origen": "C01", "tipo": "clasificación", "destino": "C02", "etiqueta": "es", "evidencia": "Se denomina telescopio a cualquier herramienta o instrumento óptico que permite ver objetos lejanos con mucho más detalle que a simple vista."},
+    {"origen": "C01", "tipo": "propiedad", "destino": "C03", "etiqueta": "es fundamental para", "evidencia": "Es una herramienta fundamental para la astronomía."},
+    {"origen": "C01", "tipo": "uso", "destino": "C04", "etiqueta": "usan", "evidencia": "Es una herramienta que los astrónomos usan para ver objetos lejanos."},
+    {"origen": "C01", "tipo": "propiedad", "destino": "C05", "etiqueta": "utilizan", "evidencia": "La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno."},
+    {"origen": "C01", "tipo": "propiedad", "destino": "C06", "etiqueta": "utilizan", "evidencia": "La mayor de los telescopios funcionan utilizando espejos curvos para captar y enfocar la luz del cielo nocturno."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C07", "etiqueta": "son", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C08", "etiqueta": "son", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"origen": "C01", "tipo": "clasificación", "destino": "C09", "etiqueta": "son", "evidencia": "Existen diferentes tipos de telescopios, que se clasifican principalmente según cómo captan y enfocan la luz."},
+    {"origen": "C07", "tipo": "propiedad", "destino": "C05", "etiqueta": "utilizan", "evidencia": "Utilizan lentes para enfocar la luz."},
+    {"origen": "C07", "tipo": "propiedad", "destino": "C010", "etiqueta": "generan", "evidencia": "Sin embargo, suelen ser menos efectivos para captar objetos muy lejanos o débiles, ya que los lentes pueden generar aberraciones cromáticas (descomposición de la luz en colores)."},
+    {"origen": "C08", "tipo": "propiedad", "destino": "C06", "etiqueta": "utilizan", "evidencia": "Funcionan con espejos en lugar de lentes."},
+    {"origen": "C09", "tipo": "composición", "destino": "C05", "etiqueta": "combinan", "evidencia": "Combinan lentes y espejos para aprovechar lo mejor de ambos diseños."},
+    {"origen": "C09", "tipo": "composición", "destino": "C06", "etiqueta": "combinan", "evidencia": "Combinan lentes y espejos para aprovechar lo mejor de ambos diseños."},
+    {"origen": "C08", "tipo": "propiedad", "destino": "C011", "etiqueta": "son", "evidencia": "El diseño más común es el reflector newtoniano."},
+    {"origen": "C09", "tipo": "propiedad", "destino": "C12", "etiqueta": "son", "evidencia": "Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."},
+    {"origen": "C09", "tipo": "propiedad", "destino": "C13", "etiqueta": "son", "evidencia": "Dos tipos comunes son el Schmidt-Cassegrain y el Maksutov-Cassegrain."}
+  ]
+}

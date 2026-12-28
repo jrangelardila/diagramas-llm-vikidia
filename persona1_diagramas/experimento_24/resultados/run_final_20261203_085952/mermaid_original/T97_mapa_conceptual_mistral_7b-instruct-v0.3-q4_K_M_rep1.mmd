@@ -1,0 +1,25 @@
+flowchart LR
+subgraph Panel solar fotovoltaico[C01]
+    C02(Células fotovoltaicas)
+end
+subgraph Corriente eléctrica
+    C04(Corriente continua)
+    C05(Corriente alterna)
+end
+subgraph Uso
+    C08(Instalación eléctrica doméstica)
+end
+subgraph Intercambio
+    C07(Distributor de electricidad)
+end
+C06(Autoconsumo)
+C09(Rendimiento de corriente máxima)
+
+C01 --> C02 : está formado por
+C01 --> C04 : produce
+C04 --> C05 : convierte
+C01 --> C08 : se usa en
+C01 --> C06 : puede ser consumido
+C06 --> C07 : puede ser vendido
+C01 --> C09 : se puede instalar
+C01 --> C09 : el rendimiento de corriente máxima es aproximadamente

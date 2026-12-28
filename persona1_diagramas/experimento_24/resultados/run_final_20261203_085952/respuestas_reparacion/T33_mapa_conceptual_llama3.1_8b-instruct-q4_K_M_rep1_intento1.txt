@@ -1,0 +1,17 @@
+```mermaid
+graph LR
+    C01["Mezcla"] -->|está compuesta de|> C02["Sustancia"]
+    C02 -->|puede ser|> C03["Elemento químico"]
+    C02 -->|puede ser|> C04["Compuesto"]
+    C04 -->|está formado por|> C05["Amoníaco"]
+    C01 -->|se llama|> C06["Heterogénea"]
+    C01 -->|se llama|> C07["Homogénea"]
+    C01 -->|se llama|> C08["Disolución"]
+    C09["Sustancia"] -->|se llama|> C08
+    C01 -->|se llama|> C10["Suspensión"]
+    C11["Aleación"] -->|son|> C01
+    C12["Roca"] -->|son|> C01
+    C01 -->|está formada de|> C13["Mineral"]
+    C01 -->|está formada de|> C14["Elemento"]
+    C01 -->|está formada de|> C15["Compuesto"]
+```
