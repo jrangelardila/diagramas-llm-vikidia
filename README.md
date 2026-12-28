@@ -92,6 +92,7 @@ diagramas-llm-vikidia/
 │   │   ├── seleccion_24_textos.json        Los 24 textos del experimento
 │   │   └── resultados/run_final_20261203_085952/   Ejecución principal (240 casos)
 │   └── ejecucion final/
+│       ├── run_four_texts.mjs              Generador de la ejecución complementaria (Node.js)
 │       ├── prompts/                        Instrucciones de la ejecución complementaria
 │       └── run_cuatro_20261221T190345Z/    Ejecución complementaria (36 casos)
 │
@@ -341,7 +342,7 @@ Parámetros de generación: temperatura 0,2, *top-p* 0,9, contexto de 8192 token
 Conviene conocerlas antes de reutilizar el material:
 
 - **Generador de la ejecución principal.** Las huellas SHA-256 del generador y de sus utilidades guardadas en `generador/work/` no coinciden con las que registró la ejecución (`cf69f687…` y `3afb6564…` en `configuracion.json`). Además, el lanzador publicado solo ejecuta el protocolo completo (120 textos × 3), no el de 24 textos con una repetición. Las instrucciones y el corpus sí coinciden con lo registrado. Por eso los **resultados** son verificables, y el análisis se reproduce exactamente a partir de ellos, pero la **generación** no se puede repetir idéntica con este código.
-- **Generador de la ejecución complementaria.** Se hizo con un script distinto (`run_four_texts.mjs`, SHA-256 `2140c032…`), que no se incluye. Sus instrucciones están en `ejecucion final/prompts/`, y sus parámetros, en `configuracion.json`. Tres diagramas de esa ejecución se construyeron después a partir del JSON intermedio; no son salidas del modelo y el análisis los cuenta como no válidos.
+- **Generador de la ejecución complementaria.** Se hizo con un script distinto, `ejecucion final/run_four_texts.mjs`, cuya huella coincide con la registrada (SHA-256 `2140c032…`). También coinciden sus instrucciones (`extraer_estructura`, `mapa_conceptual` y `esquema_jerarquico` de `ejecucion final/prompts/`), el corpus corregido (`corpus_eso_v1.json`) y el esquema. Está escrito para Windows: llama a `mmdc.cmd` desde PowerShell y espera, junto a él, `inputs/corpus_eso_v1_corregido.json`, `inputs/corpus.schema.json`, `work/prompts/` y `puppeteer_config.json`. Para volver a ejecutarlo hay que reproducir esa estructura de carpetas sin modificar el script, porque cualquier cambio altera su huella. Tres diagramas de esa ejecución se construyeron después a partir del JSON intermedio; no son salidas del modelo y el análisis los cuenta como no válidos.
 - **Versión de la referencia.** El generador recibió `corpus_eso_v2.json`, una copia del corpus anterior a la revisión por consenso. El análisis usa la referencia revisada (`corpus_eso_v1.json`, que solo cambia siete relaciones de cuatro textos). Ninguna conclusión estadística cambia por ello.
 - **No determinismo.** Aun con la misma semilla y temperatura baja, Ollama puede dar salidas distintas en otro equipo, con otra versión o con otra GPU.
 - **Recursos.** Los tiempos, la memoria y la energía se midieron en un único portátil, con una RTX 4060 Laptop de 8 GB y 32 GB de RAM. La memoria de vídeo registrada para Gemma 4 E2B no es fiable y no se usa.
