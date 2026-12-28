@@ -151,7 +151,7 @@ Las versiones exactas están en [`DEPENDENCIAS.md`](DEPENDENCIAS.md).
 ## Inicio rápido
 
 ```bash
-git clone <URL-del-repositorio> diagramas-llm-vikidia
+git clone https://github.com/jrangelardila/diagramas-llm-vikidia.git
 cd diagramas-llm-vikidia
 
 # Entorno virtual e instalación de paquetes
